@@ -37,9 +37,9 @@ data/
     2026-2027/
       season.json
       team_seasons.json
-      player_registrations.json   # 1R 기록지 기반 초안 (미출전 팀 로스터 미완)
-      division/fk1/matches.json   # 45경기
-      division/fk2/matches.json   # 42경기
+      player_registrations.json   # 1~2R 기록지 기반 (미출전 팀 로스터 미완)
+      division/fk1/matches.json   # 45경기 (1~2R FINISHED)
+      division/fk2/matches.json   # 42경기 (1~2R FINISHED)
 ```
 
 ---
@@ -108,9 +108,13 @@ data/
 node scripts/migration/migrate-all.mjs --dry-run
 node scripts/migration/migrate-all.mjs
 node scripts/validation/validate-all.mjs
+
+cd scripts/sync-matches && pnpm install
+node sync-matches.js fk1 --write   # 날짜 지난 SCHEDULED 크롤
 ```
 
-백업: `backups/` (gitignore)
+백업: `backups/` (gitignore)  
+자동 동기화: `.github/workflows/sync-matches.yml` (월요일 18:00 KST)
 
 ---
 
@@ -118,4 +122,5 @@ node scripts/validation/validate-all.mjs
 
 - [ADMIN_DATA_FORMAT.md](./ADMIN_DATA_FORMAT.md)
 - [MIGRATION_PLAN.md](./MIGRATION_PLAN.md)
+- [MIGRATION_RESULT.md](./MIGRATION_RESULT.md)
 - [TODO.md](./TODO.md)

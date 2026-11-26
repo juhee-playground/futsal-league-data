@@ -1,7 +1,8 @@
 # 마이그레이션 계획 (조사 보고)
 
 > 상태: **적용 완료** (data + public)  
-> **최신 결과 요약:** [MIGRATION_RESULT.md](./MIGRATION_RESULT.md) · 현재 구조: [DATA_STRUCTURE.md](./DATA_STRUCTURE.md)  
+> **최신 결과 요약:** [MIGRATION_RESULT.md](./MIGRATION_RESULT.md) · 현재 구조: [DATA_STRUCTURE.md](./DATA_STRUCTURE.md) · 할 일: [TODO.md](./TODO.md)  
+
 > 백업: `backups/20261117-185823/`  
 >  
 > ⚠️ 아래 §1~§3 본문은 **마이그레이션 직전 조사 스냅샷**이다.  
