@@ -381,12 +381,53 @@
     "place": "파주NFC",
     "homeTeamId": "t_hwaseong",
     "awayTeamId": "t_gangwon",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "youtube_url": "",
-    "goals": [],
+    "goals": [
+      {
+        "id": "fa602d7e-c6c4-4aad-8a0f-754108b8418d",
+        "playerId": "pl_0258",
+        "teamId": "t_gangwon",
+        "half": 2,
+        "minute": 13,
+        "isOwnGoal": false
+      },
+      {
+        "id": "4d29ca77-99a9-451c-900c-f4955182ca89",
+        "playerId": "pl_0089",
+        "teamId": "t_gangwon",
+        "half": 1,
+        "minute": 5,
+        "isOwnGoal": false
+      },
+      {
+        "id": "d6fd869a-b47e-4251-9df0-58dea221b79a",
+        "playerId": "pl_0124",
+        "teamId": "t_gangwon",
+        "half": 1,
+        "minute": 16,
+        "isOwnGoal": false
+      },
+      {
+        "id": "c5b5163f-898b-4f19-a2e1-352a461770f5",
+        "playerId": "pl_0124",
+        "teamId": "t_gangwon",
+        "half": 1,
+        "minute": 19,
+        "isOwnGoal": false
+      },
+      {
+        "id": "ef7fe0e3-a40c-4087-b7ca-85d529831847",
+        "playerId": "pl_0367",
+        "teamId": "t_gangwon",
+        "half": 2,
+        "minute": 18,
+        "isOwnGoal": false
+      }
+    ],
     "score": {
       "home": 0,
-      "away": 0
+      "away": 5
     }
   },
   {
@@ -397,12 +438,37 @@
     "place": "파주NFC",
     "homeTeamId": "t_nowon",
     "awayTeamId": "t_yongin",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "youtube_url": "",
-    "goals": [],
+    "goals": [
+      {
+        "id": "af38ebb2-6463-4054-9fbc-e9eaf26de7d2",
+        "playerId": "pl_0098",
+        "teamId": "t_nowon",
+        "half": 2,
+        "minute": 20,
+        "isOwnGoal": false
+      },
+      {
+        "id": "eab47de5-1c89-476a-9d94-35fcd5540c2e",
+        "playerId": "pl_0341",
+        "teamId": "t_nowon",
+        "half": 1,
+        "minute": 7,
+        "isOwnGoal": false
+      },
+      {
+        "id": "5df7041b-149c-4e28-b03d-4777ef5034ec",
+        "playerId": "pl_0370",
+        "teamId": "t_yongin",
+        "half": 1,
+        "minute": 13,
+        "isOwnGoal": false
+      }
+    ],
     "score": {
-      "home": 0,
-      "away": 0
+      "home": 2,
+      "away": 1
     }
   },
   {

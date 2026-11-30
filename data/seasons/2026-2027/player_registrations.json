@@ -1528,5 +1528,32 @@
     "shirtNumber": 13,
     "startDate": "2026-11-22",
     "endDate": null
+  },
+  {
+    "id": "pr_pl_0446_2026-2027_gunsan",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0446",
+    "teamId": "t_gunsan",
+    "shirtNumber": 14,
+    "startDate": "2026-11-29",
+    "endDate": null
+  },
+  {
+    "id": "pr_pl_0447_2026-2027_gunsan",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0447",
+    "teamId": "t_gunsan",
+    "shirtNumber": 31,
+    "startDate": "2026-11-29",
+    "endDate": null
+  },
+  {
+    "id": "pr_pl_0448_2026-2027_gunsan",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0448",
+    "teamId": "t_gunsan",
+    "shirtNumber": 6,
+    "startDate": "2026-11-29",
+    "endDate": null
   }
 ]

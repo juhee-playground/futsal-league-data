@@ -429,12 +429,53 @@
     "place": "인천동남스포피아",
     "homeTeamId": "t_incheon",
     "awayTeamId": "t_daegu",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "youtube_url": "",
-    "goals": [],
+    "goals": [
+      {
+        "id": "a203d7ea-cde5-4851-98d0-a783d26edd8b",
+        "playerId": "pl_0442",
+        "teamId": "t_daegu",
+        "half": 1,
+        "minute": 5,
+        "isOwnGoal": false
+      },
+      {
+        "id": "989e6832-8962-41c3-a7a7-12642a3001d3",
+        "playerId": "pl_0044",
+        "teamId": "t_daegu",
+        "half": 1,
+        "minute": 20,
+        "isOwnGoal": false
+      },
+      {
+        "id": "16df5e4a-eed8-4893-a129-a18a1296058b",
+        "playerId": "pl_0044",
+        "teamId": "t_daegu",
+        "half": 2,
+        "minute": 19,
+        "isOwnGoal": false
+      },
+      {
+        "id": "29aa0e8f-5ddb-4bb5-9737-dfcef271b1e7",
+        "playerId": "pl_0171",
+        "teamId": "t_daegu",
+        "half": 2,
+        "minute": 7,
+        "isOwnGoal": false
+      },
+      {
+        "id": "fbb701ff-52b9-4750-b706-d59a041a62ec",
+        "playerId": "pl_0092",
+        "teamId": "t_daegu",
+        "half": 2,
+        "minute": 4,
+        "isOwnGoal": false
+      }
+    ],
     "score": {
       "home": 0,
-      "away": 0
+      "away": 5
     }
   },
   {
@@ -445,12 +486,45 @@
     "place": "청주공고체육관",
     "homeTeamId": "t_cheongju",
     "awayTeamId": "t_jecheon",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "youtube_url": "",
-    "goals": [],
+    "goals": [
+      {
+        "id": "b7b6ab23-8bd4-4743-8f1a-7b54d8d8aa8c",
+        "playerId": "pl_0017",
+        "teamId": "t_cheongju",
+        "half": 2,
+        "minute": 17,
+        "isOwnGoal": false
+      },
+      {
+        "id": "e19f71c4-06bb-453c-a1a6-edf22ea0113b",
+        "playerId": "pl_0437",
+        "teamId": "t_cheongju",
+        "half": 2,
+        "minute": 5,
+        "isOwnGoal": false
+      },
+      {
+        "id": "c4188aad-2b8a-4a82-ba24-0f2bc44d7f0c",
+        "playerId": "pl_0439",
+        "teamId": "t_cheongju",
+        "half": 2,
+        "minute": 4,
+        "isOwnGoal": false
+      },
+      {
+        "id": "3279702e-bebf-49a4-b13a-8755c82a94c1",
+        "playerId": "pl_0270",
+        "teamId": "t_jecheon",
+        "half": 1,
+        "minute": 16,
+        "isOwnGoal": false
+      }
+    ],
     "score": {
-      "home": 0,
-      "away": 0
+      "home": 3,
+      "away": 1
     }
   },
   {
@@ -461,12 +535,45 @@
     "place": "군산대학교체육관",
     "homeTeamId": "t_gunsan",
     "awayTeamId": "t_incheon_zd",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "youtube_url": "",
-    "goals": [],
+    "goals": [
+      {
+        "id": "caf918ee-ccf0-42f1-8a5c-dbc307d91faa",
+        "playerId": "pl_0446",
+        "teamId": "t_gunsan",
+        "half": 1,
+        "minute": 5,
+        "isOwnGoal": false
+      },
+      {
+        "id": "8076517d-9849-48f8-9e08-95a1ebf36c3c",
+        "playerId": "pl_0447",
+        "teamId": "t_gunsan",
+        "half": 1,
+        "minute": 12,
+        "isOwnGoal": false
+      },
+      {
+        "id": "eece19cf-7601-41e2-92e7-1b14845528b4",
+        "playerId": "pl_0448",
+        "teamId": "t_gunsan",
+        "half": 1,
+        "minute": 8,
+        "isOwnGoal": false
+      },
+      {
+        "id": "587dcd86-b0b3-42c1-bb2b-412878c9b80f",
+        "playerId": "pl_0277",
+        "teamId": "t_gunsan",
+        "half": 2,
+        "minute": 12,
+        "isOwnGoal": false
+      }
+    ],
     "score": {
-      "home": 0,
-      "away": 0
+      "home": 4,
+      "away": 4
     }
   },
   {
