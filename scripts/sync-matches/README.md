@@ -18,14 +18,12 @@ node sync-matches.js fk2 --ids "[m_167]" --write
 node test-own-goal-parse.mjs
 
 # 기존 불일치 31경기 재크롤 비교 (data/ 미수정, 리포트만)
-node recrawl-mismatch-31.mjs
 ```
 
 파싱 핵심: `record-parser.js`
 - 득점 셀 `12(og` / `12(og)` → `isOwnGoal: true`
 - 비고 행(`비고`) 원문 추출
 
-재크롤 리포트: `migration/stage-masters/reports/recrawl-mismatch-31/`
 
 설정: `sync-matches-config.js` (`SEASON_ID`, `league_seq`, `TEAM_CLUB_IDS`)
 
