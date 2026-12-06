@@ -2,11 +2,18 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import {
+  MATCH_ID_SEQ_PATH,
+  isGlobalMatchId,
+  parseLegacyGameNumber,
+} from "../lib/match-id.mjs";
+import { MATCHES_INDEX_PATH } from "../lib/matches-index.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, "../..");
 const DATA = path.join(ROOT, "data");
 const REPORTS = path.join(ROOT, "reports");
+const MATCH_ID_MAP_PATH = path.join(DATA, "migrations", "match-id-map.json");
 
 function readJson(filePath) {
   return JSON.parse(fs.readFileSync(filePath, "utf8"));
@@ -63,6 +70,11 @@ function main() {
   let goalCount = 0;
   const goalIds = new Set();
   const scoreMismatches = [];
+  const globalMatchIds = new Set();
+  let maxIssuedMatchNumber = 0;
+  const matchLookup = new Map();
+  /** @type {Map<string, { seasonId: string, divisionId: string }>} */
+  const matchLocations = new Map();
 
   for (const seasonId of listSeasonDirs()) {
     const seasonPath = path.join(DATA, "seasons", seasonId, "season.json");
@@ -168,14 +180,35 @@ function main() {
       }
 
       const matches = readJson(matchesPath);
-      const matchIds = new Set();
       matchCount += matches.length;
 
       for (const match of matches) {
-        if (matchIds.has(match.id)) {
-          errors.push(`duplicate match id ${match.id}`);
+        if (!isGlobalMatchId(match.id)) {
+          errors.push(
+            `match id format invalid ${seasonId}/${divisionId}/${match.id}`
+          );
         }
-        matchIds.add(match.id);
+        if (globalMatchIds.has(match.id)) {
+          errors.push(`duplicate global match id ${match.id}`);
+        }
+        globalMatchIds.add(match.id);
+        matchLocations.set(match.id, { seasonId, divisionId });
+
+        const issuedNumber = Number(String(match.id).replace(/^m_/, ""));
+        if (Number.isFinite(issuedNumber) && issuedNumber > maxIssuedMatchNumber) {
+          maxIssuedMatchNumber = issuedNumber;
+        }
+
+        if (
+          !Number.isInteger(match.gameNumber) ||
+          match.gameNumber < 1
+        ) {
+          errors.push(
+            `match ${match.id} missing/invalid gameNumber (${match.gameNumber})`
+          );
+        }
+
+        matchLookup.set(`${seasonId}|${divisionId}|${match.id}`, match);
 
         if (!teamIds.has(match.homeTeamId) || !teamIds.has(match.awayTeamId)) {
           errors.push(`match ${match.id} unknown team`);
@@ -255,8 +288,167 @@ function main() {
   }
 
   summary.matches = matchCount;
+  summary.uniqueMatchIds = globalMatchIds.size;
   summary.goals = goalCount;
   summary.scoreMismatchCount = scoreMismatches.length;
+  summary.maxIssuedMatchNumber = maxIssuedMatchNumber;
+
+  const seqPath = path.join(ROOT, MATCH_ID_SEQ_PATH);
+  if (!fs.existsSync(seqPath)) {
+    errors.push(`missing match id sequence file: ${MATCH_ID_SEQ_PATH}`);
+  } else {
+    const seq = readJson(seqPath);
+    summary.matchIdSeq = seq;
+    if (!Number.isInteger(seq.lastIssued) || seq.lastIssued < 0) {
+      errors.push("match-id-seq.lastIssued must be a non-negative integer");
+    } else if (seq.lastIssued < maxIssuedMatchNumber) {
+      errors.push(
+        `match-id-seq.lastIssued (${seq.lastIssued}) < max match number (${maxIssuedMatchNumber})`
+      );
+    } else if (seq.lastIssued > maxIssuedMatchNumber) {
+      warnings.push(
+        `match-id-seq.lastIssued (${seq.lastIssued}) > max match number (${maxIssuedMatchNumber}) — deleted ids not reused`
+      );
+    }
+  }
+
+  if (fs.existsSync(MATCH_ID_MAP_PATH)) {
+    const mapDoc = readJson(MATCH_ID_MAP_PATH);
+    const mapKeys = new Set();
+    const mapNewIds = new Set();
+    let mapOk = 0;
+
+    for (const entry of mapDoc.entries ?? []) {
+      const key = `${entry.seasonId}|${entry.divisionId}|${entry.oldId}`;
+      if (mapKeys.has(key)) {
+        errors.push(`duplicate migration map key ${key}`);
+      }
+      mapKeys.add(key);
+
+      if (mapNewIds.has(entry.newId)) {
+        errors.push(`duplicate migration map newId ${entry.newId}`);
+      }
+      mapNewIds.add(entry.newId);
+
+      const parsed = parseLegacyGameNumber(entry.oldId);
+      if (parsed !== entry.gameNumber) {
+        errors.push(
+          `migration map gameNumber mismatch ${key}: map=${entry.gameNumber} parsed=${parsed}`
+        );
+      }
+
+      const match = matchLookup.get(
+        `${entry.seasonId}|${entry.divisionId}|${entry.newId}`
+      );
+      if (!match) {
+        errors.push(
+          `migration map newId missing in data: ${entry.seasonId}/${entry.divisionId}/${entry.newId}`
+        );
+      } else if (match.gameNumber !== entry.gameNumber) {
+        errors.push(
+          `migration map gameNumber != data for ${entry.newId}: map=${entry.gameNumber} data=${match.gameNumber}`
+        );
+      } else {
+        mapOk += 1;
+      }
+    }
+
+    if ((mapDoc.entries ?? []).length !== matchCount) {
+      errors.push(
+        `migration map size ${(mapDoc.entries ?? []).length} != match count ${matchCount}`
+      );
+    }
+
+    summary.matchIdMap = {
+      entries: (mapDoc.entries ?? []).length,
+      verified: mapOk,
+    };
+  } else {
+    warnings.push("match-id-map.json missing — skip migration map checks");
+  }
+
+  if (!fs.existsSync(MATCHES_INDEX_PATH)) {
+    errors.push(
+      `missing matches index: ${path.relative(ROOT, MATCHES_INDEX_PATH)}`
+    );
+  } else {
+    const indexDoc = readJson(MATCHES_INDEX_PATH);
+    const indexMatches =
+      indexDoc.matches && typeof indexDoc.matches === "object"
+        ? indexDoc.matches
+        : null;
+
+    if (!indexMatches) {
+      errors.push("matches-index.json missing matches object");
+    } else {
+      const indexIds = new Set(Object.keys(indexMatches));
+      const dataIds = globalMatchIds;
+      let locationOk = 0;
+
+      for (const id of dataIds) {
+        if (!indexIds.has(id)) {
+          errors.push(`matches-index missing id ${id}`);
+        }
+      }
+      for (const id of indexIds) {
+        if (!dataIds.has(id)) {
+          errors.push(`matches-index has unknown id ${id}`);
+        }
+        if (!isGlobalMatchId(id)) {
+          errors.push(`matches-index invalid id format ${id}`);
+        }
+
+        const loc = indexMatches[id];
+        const actual = matchLocations.get(id);
+        if (
+          !loc ||
+          typeof loc.seasonId !== "string" ||
+          typeof loc.divisionId !== "string"
+        ) {
+          errors.push(`matches-index ${id} missing seasonId/divisionId`);
+          continue;
+        }
+        if (!actual) {
+          continue;
+        }
+        if (
+          loc.seasonId !== actual.seasonId ||
+          loc.divisionId !== actual.divisionId
+        ) {
+          errors.push(
+            `matches-index location mismatch ${id}: index=${loc.seasonId}/${loc.divisionId} data=${actual.seasonId}/${actual.divisionId}`
+          );
+          continue;
+        }
+        if (
+          !matchLookup.has(`${loc.seasonId}|${loc.divisionId}|${id}`)
+        ) {
+          errors.push(
+            `matches-index ${id} not found in ${loc.seasonId}/${loc.divisionId}/matches.json`
+          );
+          continue;
+        }
+        locationOk += 1;
+      }
+
+      if (indexDoc.count !== matchCount) {
+        errors.push(
+          `matches-index.count (${indexDoc.count}) != match count (${matchCount})`
+        );
+      }
+      if (indexDoc.count !== indexIds.size) {
+        errors.push(
+          `matches-index.count (${indexDoc.count}) != keys (${indexIds.size})`
+        );
+      }
+
+      summary.matchesIndex = {
+        count: indexDoc.count,
+        keys: indexIds.size,
+        locationOk,
+      };
+    }
+  }
 
   const report = {
     ok: errors.length === 0,
