@@ -1,0 +1,78 @@
+[
+  {
+    "legacyId": "ts_2025-2026_apro",
+    "id": 15
+  },
+  {
+    "legacyId": "ts_2025-2026_cheongju",
+    "id": 13
+  },
+  {
+    "legacyId": "ts_2025-2026_daegu",
+    "id": 8
+  },
+  {
+    "legacyId": "ts_2025-2026_eunpyeong",
+    "id": 3
+  },
+  {
+    "legacyId": "ts_2025-2026_gangwon",
+    "id": 4
+  },
+  {
+    "legacyId": "ts_2025-2026_goyang",
+    "id": 6
+  },
+  {
+    "legacyId": "ts_2025-2026_goyang_wfs",
+    "id": 18
+  },
+  {
+    "legacyId": "ts_2025-2026_gumi",
+    "id": 7
+  },
+  {
+    "legacyId": "ts_2025-2026_gunsan",
+    "id": 9
+  },
+  {
+    "legacyId": "ts_2025-2026_gyeonggi",
+    "id": 1
+  },
+  {
+    "legacyId": "ts_2025-2026_hwaseong",
+    "id": 14
+  },
+  {
+    "legacyId": "ts_2025-2026_hwaseong_wfs",
+    "id": 17
+  },
+  {
+    "legacyId": "ts_2025-2026_jecheon",
+    "id": 12
+  },
+  {
+    "legacyId": "ts_2025-2026_jeonju",
+    "id": 5
+  },
+  {
+    "legacyId": "ts_2025-2026_namdong",
+    "id": 11
+  },
+  {
+    "legacyId": "ts_2025-2026_namdong_wfs",
+    "id": 19
+  },
+  {
+    "legacyId": "ts_2025-2026_nowon",
+    "id": 2
+  },
+  {
+    "legacyId": "ts_2025-2026_yongin",
+    "id": 10
+  },
+  {
+    "legacyId": "ts_2025-2026_yongin_wfs",
+    "id": 16
+  }
+]

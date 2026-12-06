@@ -1,0 +1,23 @@
+{
+  "t_apro": 1,
+  "t_cheongju": 2,
+  "t_daegu": 3,
+  "t_eunpyeong": 4,
+  "t_gangwon": 5,
+  "t_goyang": 6,
+  "t_goyang_wfs": 7,
+  "t_gumi": 8,
+  "t_gunsan": 9,
+  "t_gyeonggi": 10,
+  "t_hwaseong": 11,
+  "t_hwaseong_wfs": 12,
+  "t_incheon": 13,
+  "t_incheon_zd": 14,
+  "t_jecheon": 15,
+  "t_jeonju": 16,
+  "t_namdong": 17,
+  "t_namdong_wfs": 18,
+  "t_nowon": 19,
+  "t_yongin": 20,
+  "t_yongin_wfs": 21
+}

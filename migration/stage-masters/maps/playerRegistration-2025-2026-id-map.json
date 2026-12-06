@@ -1,0 +1,1610 @@
+[
+  {
+    "legacyId": "pr_pl_0001_2025-2026_apro",
+    "id": 312
+  },
+  {
+    "legacyId": "pr_pl_0002_2025-2026_apro",
+    "id": 313
+  },
+  {
+    "legacyId": "pr_pl_0003_2025-2026_apro",
+    "id": 314
+  },
+  {
+    "legacyId": "pr_pl_0004_2025-2026_apro",
+    "id": 315
+  },
+  {
+    "legacyId": "pr_pl_0005_2025-2026_apro",
+    "id": 316
+  },
+  {
+    "legacyId": "pr_pl_0006_2025-2026_apro",
+    "id": 317
+  },
+  {
+    "legacyId": "pr_pl_0007_2025-2026_apro",
+    "id": 318
+  },
+  {
+    "legacyId": "pr_pl_0008_2025-2026_apro",
+    "id": 319
+  },
+  {
+    "legacyId": "pr_pl_0009_2025-2026_apro",
+    "id": 320
+  },
+  {
+    "legacyId": "pr_pl_0010_2025-2026_apro",
+    "id": 321
+  },
+  {
+    "legacyId": "pr_pl_0011_2025-2026_apro",
+    "id": 322
+  },
+  {
+    "legacyId": "pr_pl_0012_2025-2026_apro",
+    "id": 323
+  },
+  {
+    "legacyId": "pr_pl_0013_2025-2026_apro",
+    "id": 324
+  },
+  {
+    "legacyId": "pr_pl_0014_2025-2026_apro",
+    "id": 325
+  },
+  {
+    "legacyId": "pr_pl_0015_2025-2026_apro",
+    "id": 326
+  },
+  {
+    "legacyId": "pr_pl_0016_2025-2026_apro",
+    "id": 327
+  },
+  {
+    "legacyId": "pr_pl_0017_2025-2026_cheongju",
+    "id": 134
+  },
+  {
+    "legacyId": "pr_pl_0018_2025-2026_cheongju",
+    "id": 135
+  },
+  {
+    "legacyId": "pr_pl_0019_2025-2026_cheongju",
+    "id": 136
+  },
+  {
+    "legacyId": "pr_pl_0020_2025-2026_cheongju",
+    "id": 137
+  },
+  {
+    "legacyId": "pr_pl_0021_2025-2026_cheongju",
+    "id": 138
+  },
+  {
+    "legacyId": "pr_pl_0022_2025-2026_cheongju",
+    "id": 139
+  },
+  {
+    "legacyId": "pr_pl_0023_2025-2026_cheongju",
+    "id": 140
+  },
+  {
+    "legacyId": "pr_pl_0024_2025-2026_cheongju",
+    "id": 141
+  },
+  {
+    "legacyId": "pr_pl_0025_2025-2026_cheongju",
+    "id": 142
+  },
+  {
+    "legacyId": "pr_pl_0026_2025-2026_cheongju",
+    "id": 143
+  },
+  {
+    "legacyId": "pr_pl_0027_2025-2026_cheongju",
+    "id": 144
+  },
+  {
+    "legacyId": "pr_pl_0028_2025-2026_cheongju",
+    "id": 145
+  },
+  {
+    "legacyId": "pr_pl_0029_2025-2026_cheongju",
+    "id": 146
+  },
+  {
+    "legacyId": "pr_pl_0030_2025-2026_cheongju",
+    "id": 147
+  },
+  {
+    "legacyId": "pr_pl_0031_2025-2026_cheongju",
+    "id": 148
+  },
+  {
+    "legacyId": "pr_pl_0032_2025-2026_cheongju",
+    "id": 149
+  },
+  {
+    "legacyId": "pr_pl_0033_2025-2026_cheongju",
+    "id": 150
+  },
+  {
+    "legacyId": "pr_pl_0034_2025-2026_cheongju",
+    "id": 151
+  },
+  {
+    "legacyId": "pr_pl_0035_2025-2026_cheongju",
+    "id": 152
+  },
+  {
+    "legacyId": "pr_pl_0036_2025-2026_cheongju",
+    "id": 153
+  },
+  {
+    "legacyId": "pr_pl_0037_2025-2026_cheongju",
+    "id": 154
+  },
+  {
+    "legacyId": "pr_pl_0038_2025-2026_cheongju",
+    "id": 155
+  },
+  {
+    "legacyId": "pr_pl_0039_2025-2026_daegu",
+    "id": 156
+  },
+  {
+    "legacyId": "pr_pl_0040_2025-2026_daegu",
+    "id": 157
+  },
+  {
+    "legacyId": "pr_pl_0041_2025-2026_daegu",
+    "id": 158
+  },
+  {
+    "legacyId": "pr_pl_0042_2025-2026_daegu",
+    "id": 159
+  },
+  {
+    "legacyId": "pr_pl_0043_2025-2026_daegu",
+    "id": 160
+  },
+  {
+    "legacyId": "pr_pl_0044_2025-2026_daegu",
+    "id": 161
+  },
+  {
+    "legacyId": "pr_pl_0045_2025-2026_daegu",
+    "id": 162
+  },
+  {
+    "legacyId": "pr_pl_0046_2025-2026_daegu",
+    "id": 163
+  },
+  {
+    "legacyId": "pr_pl_0047_2025-2026_daegu",
+    "id": 164
+  },
+  {
+    "legacyId": "pr_pl_0048_2025-2026_daegu",
+    "id": 165
+  },
+  {
+    "legacyId": "pr_pl_0049_2025-2026_daegu",
+    "id": 166
+  },
+  {
+    "legacyId": "pr_pl_0050_2025-2026_daegu",
+    "id": 167
+  },
+  {
+    "legacyId": "pr_pl_0051_2025-2026_daegu",
+    "id": 168
+  },
+  {
+    "legacyId": "pr_pl_0052_2025-2026_daegu",
+    "id": 169
+  },
+  {
+    "legacyId": "pr_pl_0053_2025-2026_daegu",
+    "id": 170
+  },
+  {
+    "legacyId": "pr_pl_0054_2025-2026_daegu",
+    "id": 171
+  },
+  {
+    "legacyId": "pr_pl_0055_2025-2026_daegu",
+    "id": 172
+  },
+  {
+    "legacyId": "pr_pl_0056_2025-2026_eunpyeong",
+    "id": 1
+  },
+  {
+    "legacyId": "pr_pl_0057_2025-2026_eunpyeong",
+    "id": 2
+  },
+  {
+    "legacyId": "pr_pl_0058_2025-2026_eunpyeong",
+    "id": 3
+  },
+  {
+    "legacyId": "pr_pl_0059_2025-2026_eunpyeong",
+    "id": 4
+  },
+  {
+    "legacyId": "pr_pl_0060_2025-2026_eunpyeong",
+    "id": 5
+  },
+  {
+    "legacyId": "pr_pl_0061_2025-2026_eunpyeong",
+    "id": 6
+  },
+  {
+    "legacyId": "pr_pl_0062_2025-2026_eunpyeong",
+    "id": 7
+  },
+  {
+    "legacyId": "pr_pl_0063_2025-2026_eunpyeong",
+    "id": 8
+  },
+  {
+    "legacyId": "pr_pl_0064_2025-2026_eunpyeong",
+    "id": 9
+  },
+  {
+    "legacyId": "pr_pl_0065_2025-2026_eunpyeong",
+    "id": 10
+  },
+  {
+    "legacyId": "pr_pl_0066_2025-2026_eunpyeong",
+    "id": 11
+  },
+  {
+    "legacyId": "pr_pl_0067_2025-2026_eunpyeong",
+    "id": 12
+  },
+  {
+    "legacyId": "pr_pl_0068_2025-2026_eunpyeong",
+    "id": 13
+  },
+  {
+    "legacyId": "pr_pl_0069_2025-2026_eunpyeong",
+    "id": 14
+  },
+  {
+    "legacyId": "pr_pl_0070_2025-2026_eunpyeong",
+    "id": 15
+  },
+  {
+    "legacyId": "pr_pl_0071_2025-2026_eunpyeong",
+    "id": 16
+  },
+  {
+    "legacyId": "pr_pl_0072_2025-2026_eunpyeong",
+    "id": 17
+  },
+  {
+    "legacyId": "pr_pl_0073_2025-2026_eunpyeong",
+    "id": 18
+  },
+  {
+    "legacyId": "pr_pl_0074_2025-2026_eunpyeong",
+    "id": 19
+  },
+  {
+    "legacyId": "pr_pl_0075_2025-2026_eunpyeong",
+    "id": 20
+  },
+  {
+    "legacyId": "pr_pl_0076_2025-2026_eunpyeong",
+    "id": 21
+  },
+  {
+    "legacyId": "pr_pl_0077_2025-2026_eunpyeong",
+    "id": 22
+  },
+  {
+    "legacyId": "pr_pl_0078_2025-2026_eunpyeong",
+    "id": 23
+  },
+  {
+    "legacyId": "pr_pl_0079_2025-2026_eunpyeong",
+    "id": 24
+  },
+  {
+    "legacyId": "pr_pl_0080_2025-2026_eunpyeong",
+    "id": 25
+  },
+  {
+    "legacyId": "pr_pl_0081_2025-2026_eunpyeong",
+    "id": 26
+  },
+  {
+    "legacyId": "pr_pl_0082_2025-2026_eunpyeong",
+    "id": 27
+  },
+  {
+    "legacyId": "pr_pl_0083_2025-2026_eunpyeong",
+    "id": 28
+  },
+  {
+    "legacyId": "pr_pl_0084_2025-2026_eunpyeong",
+    "id": 29
+  },
+  {
+    "legacyId": "pr_pl_0085_2025-2026_gangwon",
+    "id": 30
+  },
+  {
+    "legacyId": "pr_pl_0086_2025-2026_gangwon",
+    "id": 31
+  },
+  {
+    "legacyId": "pr_pl_0087_2025-2026_gangwon",
+    "id": 32
+  },
+  {
+    "legacyId": "pr_pl_0088_2025-2026_gangwon",
+    "id": 33
+  },
+  {
+    "legacyId": "pr_pl_0089_2025-2026_gangwon",
+    "id": 34
+  },
+  {
+    "legacyId": "pr_pl_0090_2025-2026_gangwon",
+    "id": 35
+  },
+  {
+    "legacyId": "pr_pl_0091_2025-2026_gangwon",
+    "id": 36
+  },
+  {
+    "legacyId": "pr_pl_0092_2025-2026_gangwon",
+    "id": 37
+  },
+  {
+    "legacyId": "pr_pl_0093_2025-2026_gangwon",
+    "id": 38
+  },
+  {
+    "legacyId": "pr_pl_0094_2025-2026_gangwon",
+    "id": 39
+  },
+  {
+    "legacyId": "pr_pl_0095_2025-2026_gangwon",
+    "id": 40
+  },
+  {
+    "legacyId": "pr_pl_0096_2025-2026_gangwon",
+    "id": 41
+  },
+  {
+    "legacyId": "pr_pl_0097_2025-2026_gangwon",
+    "id": 42
+  },
+  {
+    "legacyId": "pr_pl_0098_2025-2026_gangwon",
+    "id": 43
+  },
+  {
+    "legacyId": "pr_pl_0099_2025-2026_gangwon",
+    "id": 44
+  },
+  {
+    "legacyId": "pr_pl_0100_2025-2026_gangwon",
+    "id": 45
+  },
+  {
+    "legacyId": "pr_pl_0101_2025-2026_gangwon",
+    "id": 46
+  },
+  {
+    "legacyId": "pr_pl_0102_2025-2026_gangwon",
+    "id": 47
+  },
+  {
+    "legacyId": "pr_pl_0103_2025-2026_goyang",
+    "id": 48
+  },
+  {
+    "legacyId": "pr_pl_0104_2025-2026_goyang",
+    "id": 49
+  },
+  {
+    "legacyId": "pr_pl_0105_2025-2026_goyang",
+    "id": 50
+  },
+  {
+    "legacyId": "pr_pl_0106_2025-2026_goyang",
+    "id": 51
+  },
+  {
+    "legacyId": "pr_pl_0107_2025-2026_goyang",
+    "id": 52
+  },
+  {
+    "legacyId": "pr_pl_0108_2025-2026_goyang",
+    "id": 53
+  },
+  {
+    "legacyId": "pr_pl_0109_2025-2026_goyang",
+    "id": 54
+  },
+  {
+    "legacyId": "pr_pl_0110_2025-2026_goyang",
+    "id": 55
+  },
+  {
+    "legacyId": "pr_pl_0111_2025-2026_goyang",
+    "id": 56
+  },
+  {
+    "legacyId": "pr_pl_0112_2025-2026_goyang",
+    "id": 57
+  },
+  {
+    "legacyId": "pr_pl_0113_2025-2026_goyang",
+    "id": 58
+  },
+  {
+    "legacyId": "pr_pl_0114_2025-2026_goyang",
+    "id": 59
+  },
+  {
+    "legacyId": "pr_pl_0115_2025-2026_goyang",
+    "id": 60
+  },
+  {
+    "legacyId": "pr_pl_0116_2025-2026_goyang",
+    "id": 61
+  },
+  {
+    "legacyId": "pr_pl_0117_2025-2026_goyang",
+    "id": 62
+  },
+  {
+    "legacyId": "pr_pl_0118_2025-2026_goyang",
+    "id": 63
+  },
+  {
+    "legacyId": "pr_pl_0119_2025-2026_goyang",
+    "id": 64
+  },
+  {
+    "legacyId": "pr_pl_0120_2025-2026_goyang",
+    "id": 65
+  },
+  {
+    "legacyId": "pr_pl_0121_2025-2026_goyang",
+    "id": 66
+  },
+  {
+    "legacyId": "pr_pl_0122_2025-2026_goyang",
+    "id": 67
+  },
+  {
+    "legacyId": "pr_pl_0123_2025-2026_goyang",
+    "id": 68
+  },
+  {
+    "legacyId": "pr_pl_0124_2025-2026_goyang",
+    "id": 69
+  },
+  {
+    "legacyId": "pr_pl_0125_2025-2026_goyang",
+    "id": 70
+  },
+  {
+    "legacyId": "pr_pl_0126_2025-2026_goyang",
+    "id": 71
+  },
+  {
+    "legacyId": "pr_pl_0127_2025-2026_goyang",
+    "id": 72
+  },
+  {
+    "legacyId": "pr_pl_0128_2025-2026_goyang",
+    "id": 73
+  },
+  {
+    "legacyId": "pr_pl_0129_2025-2026_goyang",
+    "id": 74
+  },
+  {
+    "legacyId": "pr_pl_0130_2025-2026_goyang",
+    "id": 75
+  },
+  {
+    "legacyId": "pr_pl_0131_2025-2026_goyang_wfs",
+    "id": 328
+  },
+  {
+    "legacyId": "pr_pl_0132_2025-2026_goyang_wfs",
+    "id": 329
+  },
+  {
+    "legacyId": "pr_pl_0133_2025-2026_goyang_wfs",
+    "id": 330
+  },
+  {
+    "legacyId": "pr_pl_0134_2025-2026_goyang_wfs",
+    "id": 331
+  },
+  {
+    "legacyId": "pr_pl_0135_2025-2026_goyang_wfs",
+    "id": 332
+  },
+  {
+    "legacyId": "pr_pl_0136_2025-2026_goyang_wfs",
+    "id": 333
+  },
+  {
+    "legacyId": "pr_pl_0137_2025-2026_goyang_wfs",
+    "id": 334
+  },
+  {
+    "legacyId": "pr_pl_0138_2025-2026_goyang_wfs",
+    "id": 335
+  },
+  {
+    "legacyId": "pr_pl_0139_2025-2026_goyang_wfs",
+    "id": 336
+  },
+  {
+    "legacyId": "pr_pl_0140_2025-2026_goyang_wfs",
+    "id": 337
+  },
+  {
+    "legacyId": "pr_pl_0141_2025-2026_goyang_wfs",
+    "id": 338
+  },
+  {
+    "legacyId": "pr_pl_0142_2025-2026_goyang_wfs",
+    "id": 339
+  },
+  {
+    "legacyId": "pr_pl_0143_2025-2026_goyang_wfs",
+    "id": 340
+  },
+  {
+    "legacyId": "pr_pl_0144_2025-2026_goyang_wfs",
+    "id": 341
+  },
+  {
+    "legacyId": "pr_pl_0145_2025-2026_goyang_wfs",
+    "id": 342
+  },
+  {
+    "legacyId": "pr_pl_0146_2025-2026_goyang_wfs",
+    "id": 343
+  },
+  {
+    "legacyId": "pr_pl_0147_2025-2026_goyang_wfs",
+    "id": 344
+  },
+  {
+    "legacyId": "pr_pl_0148_2025-2026_goyang_wfs",
+    "id": 345
+  },
+  {
+    "legacyId": "pr_pl_0149_2025-2026_goyang_wfs",
+    "id": 346
+  },
+  {
+    "legacyId": "pr_pl_0150_2025-2026_gumi",
+    "id": 173
+  },
+  {
+    "legacyId": "pr_pl_0151_2025-2026_gumi",
+    "id": 174
+  },
+  {
+    "legacyId": "pr_pl_0152_2025-2026_gumi",
+    "id": 175
+  },
+  {
+    "legacyId": "pr_pl_0153_2025-2026_gumi",
+    "id": 176
+  },
+  {
+    "legacyId": "pr_pl_0154_2025-2026_gumi",
+    "id": 177
+  },
+  {
+    "legacyId": "pr_pl_0155_2025-2026_gumi",
+    "id": 178
+  },
+  {
+    "legacyId": "pr_pl_0156_2025-2026_gumi",
+    "id": 179
+  },
+  {
+    "legacyId": "pr_pl_0157_2025-2026_gumi",
+    "id": 180
+  },
+  {
+    "legacyId": "pr_pl_0158_2025-2026_gumi",
+    "id": 181
+  },
+  {
+    "legacyId": "pr_pl_0159_2025-2026_gumi",
+    "id": 182
+  },
+  {
+    "legacyId": "pr_pl_0160_2025-2026_gumi",
+    "id": 183
+  },
+  {
+    "legacyId": "pr_pl_0161_2025-2026_gumi",
+    "id": 184
+  },
+  {
+    "legacyId": "pr_pl_0162_2025-2026_gumi",
+    "id": 185
+  },
+  {
+    "legacyId": "pr_pl_0163_2025-2026_gumi",
+    "id": 186
+  },
+  {
+    "legacyId": "pr_pl_0164_2025-2026_gumi",
+    "id": 187
+  },
+  {
+    "legacyId": "pr_pl_0165_2025-2026_gumi",
+    "id": 188
+  },
+  {
+    "legacyId": "pr_pl_0166_2025-2026_gumi",
+    "id": 189
+  },
+  {
+    "legacyId": "pr_pl_0167_2025-2026_gumi",
+    "id": 190
+  },
+  {
+    "legacyId": "pr_pl_0168_2025-2026_gumi",
+    "id": 191
+  },
+  {
+    "legacyId": "pr_pl_0169_2025-2026_gumi",
+    "id": 192
+  },
+  {
+    "legacyId": "pr_pl_0170_2025-2026_gumi",
+    "id": 193
+  },
+  {
+    "legacyId": "pr_pl_0171_2025-2026_gumi",
+    "id": 194
+  },
+  {
+    "legacyId": "pr_pl_0172_2025-2026_gumi",
+    "id": 195
+  },
+  {
+    "legacyId": "pr_pl_0173_2025-2026_gumi",
+    "id": 196
+  },
+  {
+    "legacyId": "pr_pl_0174_2025-2026_gumi",
+    "id": 197
+  },
+  {
+    "legacyId": "pr_pl_0175_2025-2026_gumi",
+    "id": 198
+  },
+  {
+    "legacyId": "pr_pl_0176_2025-2026_gumi",
+    "id": 199
+  },
+  {
+    "legacyId": "pr_pl_0177_2025-2026_gumi",
+    "id": 200
+  },
+  {
+    "legacyId": "pr_pl_0178_2025-2026_gumi",
+    "id": 201
+  },
+  {
+    "legacyId": "pr_pl_0179_2025-2026_gunsan",
+    "id": 202
+  },
+  {
+    "legacyId": "pr_pl_0180_2025-2026_gunsan",
+    "id": 203
+  },
+  {
+    "legacyId": "pr_pl_0181_2025-2026_gunsan",
+    "id": 204
+  },
+  {
+    "legacyId": "pr_pl_0182_2025-2026_gunsan",
+    "id": 205
+  },
+  {
+    "legacyId": "pr_pl_0183_2025-2026_gunsan",
+    "id": 206
+  },
+  {
+    "legacyId": "pr_pl_0184_2025-2026_gunsan",
+    "id": 207
+  },
+  {
+    "legacyId": "pr_pl_0185_2025-2026_gunsan",
+    "id": 208
+  },
+  {
+    "legacyId": "pr_pl_0186_2025-2026_gunsan",
+    "id": 209
+  },
+  {
+    "legacyId": "pr_pl_0187_2025-2026_gunsan",
+    "id": 210
+  },
+  {
+    "legacyId": "pr_pl_0188_2025-2026_gunsan",
+    "id": 211
+  },
+  {
+    "legacyId": "pr_pl_0189_2025-2026_gunsan",
+    "id": 212
+  },
+  {
+    "legacyId": "pr_pl_0190_2025-2026_gunsan",
+    "id": 213
+  },
+  {
+    "legacyId": "pr_pl_0191_2025-2026_gunsan",
+    "id": 214
+  },
+  {
+    "legacyId": "pr_pl_0192_2025-2026_gunsan",
+    "id": 215
+  },
+  {
+    "legacyId": "pr_pl_0193_2025-2026_gunsan",
+    "id": 216
+  },
+  {
+    "legacyId": "pr_pl_0194_2025-2026_gunsan",
+    "id": 217
+  },
+  {
+    "legacyId": "pr_pl_0195_2025-2026_gunsan",
+    "id": 218
+  },
+  {
+    "legacyId": "pr_pl_0196_2025-2026_gunsan",
+    "id": 219
+  },
+  {
+    "legacyId": "pr_pl_0197_2025-2026_gunsan",
+    "id": 220
+  },
+  {
+    "legacyId": "pr_pl_0198_2025-2026_gunsan",
+    "id": 221
+  },
+  {
+    "legacyId": "pr_pl_0199_2025-2026_gunsan",
+    "id": 222
+  },
+  {
+    "legacyId": "pr_pl_0200_2025-2026_gyeonggi",
+    "id": 76
+  },
+  {
+    "legacyId": "pr_pl_0201_2025-2026_gyeonggi",
+    "id": 77
+  },
+  {
+    "legacyId": "pr_pl_0202_2025-2026_gyeonggi",
+    "id": 78
+  },
+  {
+    "legacyId": "pr_pl_0203_2025-2026_gyeonggi",
+    "id": 79
+  },
+  {
+    "legacyId": "pr_pl_0204_2025-2026_gyeonggi",
+    "id": 80
+  },
+  {
+    "legacyId": "pr_pl_0205_2025-2026_gyeonggi",
+    "id": 81
+  },
+  {
+    "legacyId": "pr_pl_0206_2025-2026_gyeonggi",
+    "id": 82
+  },
+  {
+    "legacyId": "pr_pl_0207_2025-2026_gyeonggi",
+    "id": 83
+  },
+  {
+    "legacyId": "pr_pl_0208_2025-2026_gyeonggi",
+    "id": 84
+  },
+  {
+    "legacyId": "pr_pl_0209_2025-2026_gyeonggi",
+    "id": 85
+  },
+  {
+    "legacyId": "pr_pl_0210_2025-2026_gyeonggi",
+    "id": 86
+  },
+  {
+    "legacyId": "pr_pl_0211_2025-2026_gyeonggi",
+    "id": 87
+  },
+  {
+    "legacyId": "pr_pl_0212_2025-2026_gyeonggi",
+    "id": 88
+  },
+  {
+    "legacyId": "pr_pl_0213_2025-2026_gyeonggi",
+    "id": 89
+  },
+  {
+    "legacyId": "pr_pl_0214_2025-2026_gyeonggi",
+    "id": 90
+  },
+  {
+    "legacyId": "pr_pl_0215_2025-2026_gyeonggi",
+    "id": 91
+  },
+  {
+    "legacyId": "pr_pl_0216_2025-2026_gyeonggi",
+    "id": 92
+  },
+  {
+    "legacyId": "pr_pl_0217_2025-2026_gyeonggi",
+    "id": 93
+  },
+  {
+    "legacyId": "pr_pl_0218_2025-2026_hwaseong",
+    "id": 223
+  },
+  {
+    "legacyId": "pr_pl_0219_2025-2026_hwaseong",
+    "id": 224
+  },
+  {
+    "legacyId": "pr_pl_0220_2025-2026_hwaseong",
+    "id": 225
+  },
+  {
+    "legacyId": "pr_pl_0221_2025-2026_hwaseong",
+    "id": 226
+  },
+  {
+    "legacyId": "pr_pl_0222_2025-2026_hwaseong",
+    "id": 227
+  },
+  {
+    "legacyId": "pr_pl_0223_2025-2026_hwaseong",
+    "id": 228
+  },
+  {
+    "legacyId": "pr_pl_0224_2025-2026_hwaseong",
+    "id": 229
+  },
+  {
+    "legacyId": "pr_pl_0225_2025-2026_hwaseong",
+    "id": 230
+  },
+  {
+    "legacyId": "pr_pl_0226_2025-2026_hwaseong",
+    "id": 231
+  },
+  {
+    "legacyId": "pr_pl_0227_2025-2026_hwaseong",
+    "id": 232
+  },
+  {
+    "legacyId": "pr_pl_0228_2025-2026_hwaseong",
+    "id": 233
+  },
+  {
+    "legacyId": "pr_pl_0229_2025-2026_hwaseong",
+    "id": 234
+  },
+  {
+    "legacyId": "pr_pl_0230_2025-2026_hwaseong",
+    "id": 235
+  },
+  {
+    "legacyId": "pr_pl_0231_2025-2026_hwaseong",
+    "id": 236
+  },
+  {
+    "legacyId": "pr_pl_0232_2025-2026_hwaseong",
+    "id": 237
+  },
+  {
+    "legacyId": "pr_pl_0233_2025-2026_hwaseong",
+    "id": 238
+  },
+  {
+    "legacyId": "pr_pl_0234_2025-2026_hwaseong",
+    "id": 239
+  },
+  {
+    "legacyId": "pr_pl_0235_2025-2026_hwaseong",
+    "id": 240
+  },
+  {
+    "legacyId": "pr_pl_0236_2025-2026_hwaseong",
+    "id": 241
+  },
+  {
+    "legacyId": "pr_pl_0237_2025-2026_hwaseong",
+    "id": 242
+  },
+  {
+    "legacyId": "pr_pl_0238_2025-2026_hwaseong_wfs",
+    "id": 347
+  },
+  {
+    "legacyId": "pr_pl_0239_2025-2026_hwaseong_wfs",
+    "id": 348
+  },
+  {
+    "legacyId": "pr_pl_0240_2025-2026_hwaseong_wfs",
+    "id": 349
+  },
+  {
+    "legacyId": "pr_pl_0241_2025-2026_hwaseong_wfs",
+    "id": 350
+  },
+  {
+    "legacyId": "pr_pl_0242_2025-2026_hwaseong_wfs",
+    "id": 351
+  },
+  {
+    "legacyId": "pr_pl_0243_2025-2026_hwaseong_wfs",
+    "id": 352
+  },
+  {
+    "legacyId": "pr_pl_0244_2025-2026_hwaseong_wfs",
+    "id": 353
+  },
+  {
+    "legacyId": "pr_pl_0245_2025-2026_hwaseong_wfs",
+    "id": 354
+  },
+  {
+    "legacyId": "pr_pl_0246_2025-2026_hwaseong_wfs",
+    "id": 355
+  },
+  {
+    "legacyId": "pr_pl_0247_2025-2026_hwaseong_wfs",
+    "id": 356
+  },
+  {
+    "legacyId": "pr_pl_0248_2025-2026_hwaseong_wfs",
+    "id": 357
+  },
+  {
+    "legacyId": "pr_pl_0249_2025-2026_hwaseong_wfs",
+    "id": 358
+  },
+  {
+    "legacyId": "pr_pl_0250_2025-2026_hwaseong_wfs",
+    "id": 359
+  },
+  {
+    "legacyId": "pr_pl_0251_2025-2026_hwaseong_wfs",
+    "id": 360
+  },
+  {
+    "legacyId": "pr_pl_0252_2025-2026_hwaseong_wfs",
+    "id": 361
+  },
+  {
+    "legacyId": "pr_pl_0253_2025-2026_hwaseong_wfs",
+    "id": 362
+  },
+  {
+    "legacyId": "pr_pl_0254_2025-2026_hwaseong_wfs",
+    "id": 363
+  },
+  {
+    "legacyId": "pr_pl_0255_2025-2026_hwaseong_wfs",
+    "id": 364
+  },
+  {
+    "legacyId": "pr_pl_0256_2025-2026_hwaseong_wfs",
+    "id": 365
+  },
+  {
+    "legacyId": "pr_pl_0257_2025-2026_hwaseong_wfs",
+    "id": 366
+  },
+  {
+    "legacyId": "pr_pl_0258_2025-2026_jecheon",
+    "id": 243
+  },
+  {
+    "legacyId": "pr_pl_0259_2025-2026_jecheon",
+    "id": 244
+  },
+  {
+    "legacyId": "pr_pl_0260_2025-2026_jecheon",
+    "id": 245
+  },
+  {
+    "legacyId": "pr_pl_0261_2025-2026_jecheon",
+    "id": 246
+  },
+  {
+    "legacyId": "pr_pl_0262_2025-2026_jecheon",
+    "id": 247
+  },
+  {
+    "legacyId": "pr_pl_0263_2025-2026_jecheon",
+    "id": 248
+  },
+  {
+    "legacyId": "pr_pl_0264_2025-2026_jecheon",
+    "id": 249
+  },
+  {
+    "legacyId": "pr_pl_0265_2025-2026_jecheon",
+    "id": 250
+  },
+  {
+    "legacyId": "pr_pl_0266_2025-2026_jecheon",
+    "id": 251
+  },
+  {
+    "legacyId": "pr_pl_0267_2025-2026_jecheon",
+    "id": 252
+  },
+  {
+    "legacyId": "pr_pl_0268_2025-2026_jecheon",
+    "id": 253
+  },
+  {
+    "legacyId": "pr_pl_0269_2025-2026_jecheon",
+    "id": 254
+  },
+  {
+    "legacyId": "pr_pl_0270_2025-2026_jecheon",
+    "id": 255
+  },
+  {
+    "legacyId": "pr_pl_0271_2025-2026_jecheon",
+    "id": 256
+  },
+  {
+    "legacyId": "pr_pl_0272_2025-2026_jecheon",
+    "id": 257
+  },
+  {
+    "legacyId": "pr_pl_0273_2025-2026_jecheon",
+    "id": 258
+  },
+  {
+    "legacyId": "pr_pl_0274_2025-2026_jecheon",
+    "id": 259
+  },
+  {
+    "legacyId": "pr_pl_0275_2025-2026_jeonju",
+    "id": 94
+  },
+  {
+    "legacyId": "pr_pl_0276_2025-2026_jeonju",
+    "id": 95
+  },
+  {
+    "legacyId": "pr_pl_0277_2025-2026_jeonju",
+    "id": 96
+  },
+  {
+    "legacyId": "pr_pl_0278_2025-2026_jeonju",
+    "id": 97
+  },
+  {
+    "legacyId": "pr_pl_0279_2025-2026_jeonju",
+    "id": 98
+  },
+  {
+    "legacyId": "pr_pl_0280_2025-2026_jeonju",
+    "id": 99
+  },
+  {
+    "legacyId": "pr_pl_0281_2025-2026_jeonju",
+    "id": 100
+  },
+  {
+    "legacyId": "pr_pl_0282_2025-2026_jeonju",
+    "id": 101
+  },
+  {
+    "legacyId": "pr_pl_0283_2025-2026_jeonju",
+    "id": 102
+  },
+  {
+    "legacyId": "pr_pl_0284_2025-2026_jeonju",
+    "id": 103
+  },
+  {
+    "legacyId": "pr_pl_0285_2025-2026_jeonju",
+    "id": 104
+  },
+  {
+    "legacyId": "pr_pl_0286_2025-2026_jeonju",
+    "id": 105
+  },
+  {
+    "legacyId": "pr_pl_0287_2025-2026_jeonju",
+    "id": 106
+  },
+  {
+    "legacyId": "pr_pl_0288_2025-2026_jeonju",
+    "id": 107
+  },
+  {
+    "legacyId": "pr_pl_0289_2025-2026_jeonju",
+    "id": 108
+  },
+  {
+    "legacyId": "pr_pl_0290_2025-2026_jeonju",
+    "id": 109
+  },
+  {
+    "legacyId": "pr_pl_0291_2025-2026_jeonju",
+    "id": 110
+  },
+  {
+    "legacyId": "pr_pl_0292_2025-2026_jeonju",
+    "id": 111
+  },
+  {
+    "legacyId": "pr_pl_0293_2025-2026_jeonju",
+    "id": 112
+  },
+  {
+    "legacyId": "pr_pl_0294_2025-2026_jeonju",
+    "id": 113
+  },
+  {
+    "legacyId": "pr_pl_0295_2025-2026_namdong",
+    "id": 260
+  },
+  {
+    "legacyId": "pr_pl_0296_2025-2026_namdong",
+    "id": 261
+  },
+  {
+    "legacyId": "pr_pl_0297_2025-2026_namdong",
+    "id": 262
+  },
+  {
+    "legacyId": "pr_pl_0298_2025-2026_namdong",
+    "id": 263
+  },
+  {
+    "legacyId": "pr_pl_0299_2025-2026_namdong",
+    "id": 264
+  },
+  {
+    "legacyId": "pr_pl_0300_2025-2026_namdong",
+    "id": 265
+  },
+  {
+    "legacyId": "pr_pl_0301_2025-2026_namdong",
+    "id": 266
+  },
+  {
+    "legacyId": "pr_pl_0302_2025-2026_namdong",
+    "id": 267
+  },
+  {
+    "legacyId": "pr_pl_0303_2025-2026_namdong",
+    "id": 268
+  },
+  {
+    "legacyId": "pr_pl_0304_2025-2026_namdong",
+    "id": 269
+  },
+  {
+    "legacyId": "pr_pl_0305_2025-2026_namdong",
+    "id": 270
+  },
+  {
+    "legacyId": "pr_pl_0306_2025-2026_namdong",
+    "id": 271
+  },
+  {
+    "legacyId": "pr_pl_0307_2025-2026_namdong",
+    "id": 272
+  },
+  {
+    "legacyId": "pr_pl_0308_2025-2026_namdong",
+    "id": 273
+  },
+  {
+    "legacyId": "pr_pl_0309_2025-2026_namdong",
+    "id": 274
+  },
+  {
+    "legacyId": "pr_pl_0310_2025-2026_namdong",
+    "id": 275
+  },
+  {
+    "legacyId": "pr_pl_0311_2025-2026_namdong",
+    "id": 276
+  },
+  {
+    "legacyId": "pr_pl_0312_2025-2026_namdong",
+    "id": 277
+  },
+  {
+    "legacyId": "pr_pl_0313_2025-2026_namdong",
+    "id": 278
+  },
+  {
+    "legacyId": "pr_pl_0314_2025-2026_namdong",
+    "id": 279
+  },
+  {
+    "legacyId": "pr_pl_0315_2025-2026_namdong",
+    "id": 280
+  },
+  {
+    "legacyId": "pr_pl_0316_2025-2026_namdong",
+    "id": 281
+  },
+  {
+    "legacyId": "pr_pl_0317_2025-2026_namdong",
+    "id": 282
+  },
+  {
+    "legacyId": "pr_pl_0318_2025-2026_namdong",
+    "id": 283
+  },
+  {
+    "legacyId": "pr_pl_0319_2025-2026_namdong",
+    "id": 284
+  },
+  {
+    "legacyId": "pr_pl_0320_2025-2026_namdong",
+    "id": 285
+  },
+  {
+    "legacyId": "pr_pl_0321_2025-2026_namdong",
+    "id": 286
+  },
+  {
+    "legacyId": "pr_pl_0322_2025-2026_namdong_wfs",
+    "id": 367
+  },
+  {
+    "legacyId": "pr_pl_0323_2025-2026_namdong_wfs",
+    "id": 368
+  },
+  {
+    "legacyId": "pr_pl_0324_2025-2026_namdong_wfs",
+    "id": 369
+  },
+  {
+    "legacyId": "pr_pl_0325_2025-2026_namdong_wfs",
+    "id": 370
+  },
+  {
+    "legacyId": "pr_pl_0326_2025-2026_namdong_wfs",
+    "id": 371
+  },
+  {
+    "legacyId": "pr_pl_0327_2025-2026_namdong_wfs",
+    "id": 372
+  },
+  {
+    "legacyId": "pr_pl_0328_2025-2026_namdong_wfs",
+    "id": 373
+  },
+  {
+    "legacyId": "pr_pl_0329_2025-2026_namdong_wfs",
+    "id": 374
+  },
+  {
+    "legacyId": "pr_pl_0330_2025-2026_namdong_wfs",
+    "id": 375
+  },
+  {
+    "legacyId": "pr_pl_0331_2025-2026_namdong_wfs",
+    "id": 376
+  },
+  {
+    "legacyId": "pr_pl_0332_2025-2026_namdong_wfs",
+    "id": 377
+  },
+  {
+    "legacyId": "pr_pl_0333_2025-2026_namdong_wfs",
+    "id": 378
+  },
+  {
+    "legacyId": "pr_pl_0334_2025-2026_namdong_wfs",
+    "id": 379
+  },
+  {
+    "legacyId": "pr_pl_0335_2025-2026_namdong_wfs",
+    "id": 380
+  },
+  {
+    "legacyId": "pr_pl_0336_2025-2026_namdong_wfs",
+    "id": 381
+  },
+  {
+    "legacyId": "pr_pl_0337_2025-2026_namdong_wfs",
+    "id": 382
+  },
+  {
+    "legacyId": "pr_pl_0338_2025-2026_nowon",
+    "id": 114
+  },
+  {
+    "legacyId": "pr_pl_0339_2025-2026_nowon",
+    "id": 115
+  },
+  {
+    "legacyId": "pr_pl_0340_2025-2026_nowon",
+    "id": 116
+  },
+  {
+    "legacyId": "pr_pl_0341_2025-2026_nowon",
+    "id": 117
+  },
+  {
+    "legacyId": "pr_pl_0342_2025-2026_nowon",
+    "id": 118
+  },
+  {
+    "legacyId": "pr_pl_0343_2025-2026_nowon",
+    "id": 119
+  },
+  {
+    "legacyId": "pr_pl_0344_2025-2026_nowon",
+    "id": 120
+  },
+  {
+    "legacyId": "pr_pl_0345_2025-2026_nowon",
+    "id": 121
+  },
+  {
+    "legacyId": "pr_pl_0346_2025-2026_nowon",
+    "id": 122
+  },
+  {
+    "legacyId": "pr_pl_0347_2025-2026_nowon",
+    "id": 123
+  },
+  {
+    "legacyId": "pr_pl_0348_2025-2026_nowon",
+    "id": 124
+  },
+  {
+    "legacyId": "pr_pl_0349_2025-2026_nowon",
+    "id": 125
+  },
+  {
+    "legacyId": "pr_pl_0350_2025-2026_nowon",
+    "id": 126
+  },
+  {
+    "legacyId": "pr_pl_0351_2025-2026_nowon",
+    "id": 127
+  },
+  {
+    "legacyId": "pr_pl_0352_2025-2026_nowon",
+    "id": 128
+  },
+  {
+    "legacyId": "pr_pl_0353_2025-2026_nowon",
+    "id": 129
+  },
+  {
+    "legacyId": "pr_pl_0354_2025-2026_nowon",
+    "id": 130
+  },
+  {
+    "legacyId": "pr_pl_0355_2025-2026_nowon",
+    "id": 131
+  },
+  {
+    "legacyId": "pr_pl_0356_2025-2026_nowon",
+    "id": 132
+  },
+  {
+    "legacyId": "pr_pl_0357_2025-2026_nowon",
+    "id": 133
+  },
+  {
+    "legacyId": "pr_pl_0358_2025-2026_yongin",
+    "id": 287
+  },
+  {
+    "legacyId": "pr_pl_0359_2025-2026_yongin",
+    "id": 288
+  },
+  {
+    "legacyId": "pr_pl_0360_2025-2026_yongin",
+    "id": 289
+  },
+  {
+    "legacyId": "pr_pl_0361_2025-2026_yongin",
+    "id": 290
+  },
+  {
+    "legacyId": "pr_pl_0362_2025-2026_yongin",
+    "id": 291
+  },
+  {
+    "legacyId": "pr_pl_0363_2025-2026_yongin",
+    "id": 292
+  },
+  {
+    "legacyId": "pr_pl_0364_2025-2026_yongin",
+    "id": 293
+  },
+  {
+    "legacyId": "pr_pl_0365_2025-2026_yongin",
+    "id": 294
+  },
+  {
+    "legacyId": "pr_pl_0366_2025-2026_yongin",
+    "id": 295
+  },
+  {
+    "legacyId": "pr_pl_0367_2025-2026_yongin",
+    "id": 296
+  },
+  {
+    "legacyId": "pr_pl_0368_2025-2026_yongin",
+    "id": 297
+  },
+  {
+    "legacyId": "pr_pl_0369_2025-2026_yongin",
+    "id": 298
+  },
+  {
+    "legacyId": "pr_pl_0370_2025-2026_yongin",
+    "id": 299
+  },
+  {
+    "legacyId": "pr_pl_0371_2025-2026_yongin",
+    "id": 300
+  },
+  {
+    "legacyId": "pr_pl_0372_2025-2026_yongin",
+    "id": 301
+  },
+  {
+    "legacyId": "pr_pl_0373_2025-2026_yongin",
+    "id": 302
+  },
+  {
+    "legacyId": "pr_pl_0374_2025-2026_yongin",
+    "id": 303
+  },
+  {
+    "legacyId": "pr_pl_0375_2025-2026_yongin",
+    "id": 304
+  },
+  {
+    "legacyId": "pr_pl_0376_2025-2026_yongin",
+    "id": 305
+  },
+  {
+    "legacyId": "pr_pl_0377_2025-2026_yongin",
+    "id": 306
+  },
+  {
+    "legacyId": "pr_pl_0378_2025-2026_yongin",
+    "id": 307
+  },
+  {
+    "legacyId": "pr_pl_0379_2025-2026_yongin",
+    "id": 308
+  },
+  {
+    "legacyId": "pr_pl_0380_2025-2026_yongin",
+    "id": 309
+  },
+  {
+    "legacyId": "pr_pl_0381_2025-2026_yongin",
+    "id": 310
+  },
+  {
+    "legacyId": "pr_pl_0382_2025-2026_yongin",
+    "id": 311
+  },
+  {
+    "legacyId": "pr_pl_0383_2025-2026_yongin_wfs",
+    "id": 383
+  },
+  {
+    "legacyId": "pr_pl_0384_2025-2026_yongin_wfs",
+    "id": 384
+  },
+  {
+    "legacyId": "pr_pl_0385_2025-2026_yongin_wfs",
+    "id": 385
+  },
+  {
+    "legacyId": "pr_pl_0386_2025-2026_yongin_wfs",
+    "id": 386
+  },
+  {
+    "legacyId": "pr_pl_0387_2025-2026_yongin_wfs",
+    "id": 387
+  },
+  {
+    "legacyId": "pr_pl_0388_2025-2026_yongin_wfs",
+    "id": 388
+  },
+  {
+    "legacyId": "pr_pl_0389_2025-2026_yongin_wfs",
+    "id": 389
+  },
+  {
+    "legacyId": "pr_pl_0390_2025-2026_yongin_wfs",
+    "id": 390
+  },
+  {
+    "legacyId": "pr_pl_0391_2025-2026_yongin_wfs",
+    "id": 391
+  },
+  {
+    "legacyId": "pr_pl_0392_2025-2026_yongin_wfs",
+    "id": 392
+  },
+  {
+    "legacyId": "pr_pl_0393_2025-2026_yongin_wfs",
+    "id": 393
+  },
+  {
+    "legacyId": "pr_pl_0394_2025-2026_yongin_wfs",
+    "id": 394
+  },
+  {
+    "legacyId": "pr_pl_0395_2025-2026_yongin_wfs",
+    "id": 395
+  },
+  {
+    "legacyId": "pr_pl_0396_2025-2026_yongin_wfs",
+    "id": 396
+  },
+  {
+    "legacyId": "pr_pl_0397_2025-2026_yongin_wfs",
+    "id": 397
+  },
+  {
+    "legacyId": "pr_pl_0398_2025-2026_yongin_wfs",
+    "id": 398
+  },
+  {
+    "legacyId": "pr_pl_0399_2025-2026_yongin_wfs",
+    "id": 399
+  },
+  {
+    "legacyId": "pr_pl_0400_2025-2026_yongin_wfs",
+    "id": 400
+  },
+  {
+    "legacyId": "pr_pl_0401_2025-2026_yongin_wfs",
+    "id": 401
+  },
+  {
+    "legacyId": "pr_pl_0446_2025-2026_cheongju",
+    "id": 572
+  }
+]

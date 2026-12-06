@@ -1,0 +1,38 @@
+[
+  {
+    "id": 4,
+    "seasonId": 2,
+    "divisionId": 1,
+    "name": "2026-2027 FK 1부 리그",
+    "startDate": "2026-11-15",
+    "endDate": "2027-03-28",
+    "rounds": 15,
+    "pointsWin": 3,
+    "pointsDraw": 1,
+    "pointsLoss": 0,
+    "forfeitScoreWinner": 3,
+    "forfeitScoreLoser": 0,
+    "createdAt": "2026-11-28T15:14:01Z",
+    "createdBy": null,
+    "updatedAt": "2026-11-28T15:14:01Z",
+    "updatedBy": null
+  },
+  {
+    "id": 5,
+    "seasonId": 2,
+    "divisionId": 2,
+    "name": "2026-2027 FK 2부 리그",
+    "startDate": "2026-11-15",
+    "endDate": "2027-03-21",
+    "rounds": 14,
+    "pointsWin": 3,
+    "pointsDraw": 1,
+    "pointsLoss": 0,
+    "forfeitScoreWinner": 3,
+    "forfeitScoreLoser": 0,
+    "createdAt": "2026-11-28T15:14:01Z",
+    "createdBy": null,
+    "updatedAt": "2026-11-28T15:14:01Z",
+    "updatedBy": null
+  }
+]

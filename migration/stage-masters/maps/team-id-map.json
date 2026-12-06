@@ -1,0 +1,86 @@
+[
+  {
+    "legacyId": "t_apro",
+    "id": 1
+  },
+  {
+    "legacyId": "t_cheongju",
+    "id": 2
+  },
+  {
+    "legacyId": "t_daegu",
+    "id": 3
+  },
+  {
+    "legacyId": "t_eunpyeong",
+    "id": 4
+  },
+  {
+    "legacyId": "t_gangwon",
+    "id": 5
+  },
+  {
+    "legacyId": "t_goyang",
+    "id": 6
+  },
+  {
+    "legacyId": "t_goyang_wfs",
+    "id": 7
+  },
+  {
+    "legacyId": "t_gumi",
+    "id": 8
+  },
+  {
+    "legacyId": "t_gunsan",
+    "id": 9
+  },
+  {
+    "legacyId": "t_gyeonggi",
+    "id": 10
+  },
+  {
+    "legacyId": "t_hwaseong",
+    "id": 11
+  },
+  {
+    "legacyId": "t_hwaseong_wfs",
+    "id": 12
+  },
+  {
+    "legacyId": "t_incheon",
+    "id": 13
+  },
+  {
+    "legacyId": "t_incheon_zd",
+    "id": 14
+  },
+  {
+    "legacyId": "t_jecheon",
+    "id": 15
+  },
+  {
+    "legacyId": "t_jeonju",
+    "id": 16
+  },
+  {
+    "legacyId": "t_namdong",
+    "id": 17
+  },
+  {
+    "legacyId": "t_namdong_wfs",
+    "id": 18
+  },
+  {
+    "legacyId": "t_nowon",
+    "id": 19
+  },
+  {
+    "legacyId": "t_yongin",
+    "id": 20
+  },
+  {
+    "legacyId": "t_yongin_wfs",
+    "id": 21
+  }
+]

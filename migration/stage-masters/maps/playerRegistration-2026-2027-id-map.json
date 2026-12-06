@@ -1,0 +1,682 @@
+[
+  {
+    "legacyId": "pr_pl_0017_2026-2027_cheongju",
+    "id": 528
+  },
+  {
+    "legacyId": "pr_pl_0023_2026-2027_jecheon",
+    "id": 485
+  },
+  {
+    "legacyId": "pr_pl_0028_2026-2027_cheongju",
+    "id": 531
+  },
+  {
+    "legacyId": "pr_pl_0030_2026-2027_cheongju",
+    "id": 539
+  },
+  {
+    "legacyId": "pr_pl_0037_2026-2027_cheongju",
+    "id": 534
+  },
+  {
+    "legacyId": "pr_pl_0040_2026-2027_daegu",
+    "id": 555
+  },
+  {
+    "legacyId": "pr_pl_0041_2026-2027_daegu",
+    "id": 562
+  },
+  {
+    "legacyId": "pr_pl_0044_2026-2027_daegu",
+    "id": 563
+  },
+  {
+    "legacyId": "pr_pl_0046_2026-2027_daegu",
+    "id": 564
+  },
+  {
+    "legacyId": "pr_pl_0047_2026-2027_daegu",
+    "id": 559
+  },
+  {
+    "legacyId": "pr_pl_0054_2026-2027_daegu",
+    "id": 560
+  },
+  {
+    "legacyId": "pr_pl_0056_2026-2027_nowon",
+    "id": 415
+  },
+  {
+    "legacyId": "pr_pl_0068_2026-2027_eunpyeong",
+    "id": 420
+  },
+  {
+    "legacyId": "pr_pl_0071_2026-2027_gangwon",
+    "id": 439
+  },
+  {
+    "legacyId": "pr_pl_0074_2026-2027_eunpyeong",
+    "id": 423
+  },
+  {
+    "legacyId": "pr_pl_0078_2026-2027_incheon",
+    "id": 518
+  },
+  {
+    "legacyId": "pr_pl_0079_2026-2027_incheon_zd",
+    "id": 509
+  },
+  {
+    "legacyId": "pr_pl_0081_2026-2027_eunpyeong",
+    "id": 416
+  },
+  {
+    "legacyId": "pr_pl_0085_2026-2027_nowon",
+    "id": 405
+  },
+  {
+    "legacyId": "pr_pl_0087_2026-2027_daegu",
+    "id": 567
+  },
+  {
+    "legacyId": "pr_pl_0089_2026-2027_gangwon",
+    "id": 432
+  },
+  {
+    "legacyId": "pr_pl_0090_2026-2027_gangwon",
+    "id": 442
+  },
+  {
+    "legacyId": "pr_pl_0092_2026-2027_daegu",
+    "id": 557
+  },
+  {
+    "legacyId": "pr_pl_0093_2026-2027_daegu",
+    "id": 556
+  },
+  {
+    "legacyId": "pr_pl_0096_2026-2027_goyang",
+    "id": 471
+  },
+  {
+    "legacyId": "pr_pl_0098_2026-2027_nowon",
+    "id": 408
+  },
+  {
+    "legacyId": "pr_pl_0099_2026-2027_gangwon",
+    "id": 430
+  },
+  {
+    "legacyId": "pr_pl_0100_2026-2027_daegu",
+    "id": 558
+  },
+  {
+    "legacyId": "pr_pl_0102_2026-2027_gangwon",
+    "id": 437
+  },
+  {
+    "legacyId": "pr_pl_0103_2026-2027_goyang",
+    "id": 463
+  },
+  {
+    "legacyId": "pr_pl_0104_2026-2027_goyang",
+    "id": 458
+  },
+  {
+    "legacyId": "pr_pl_0105_2026-2027_goyang",
+    "id": 467
+  },
+  {
+    "legacyId": "pr_pl_0106_2026-2027_goyang",
+    "id": 468
+  },
+  {
+    "legacyId": "pr_pl_0107_2026-2027_goyang",
+    "id": 466
+  },
+  {
+    "legacyId": "pr_pl_0108_2026-2027_cheongju",
+    "id": 530
+  },
+  {
+    "legacyId": "pr_pl_0109_2026-2027_goyang",
+    "id": 464
+  },
+  {
+    "legacyId": "pr_pl_0113_2026-2027_eunpyeong",
+    "id": 428
+  },
+  {
+    "legacyId": "pr_pl_0114_2026-2027_yongin",
+    "id": 446
+  },
+  {
+    "legacyId": "pr_pl_0115_2026-2027_goyang",
+    "id": 460
+  },
+  {
+    "legacyId": "pr_pl_0119_2026-2027_goyang",
+    "id": 470
+  },
+  {
+    "legacyId": "pr_pl_0122_2026-2027_goyang",
+    "id": 461
+  },
+  {
+    "legacyId": "pr_pl_0124_2026-2027_gangwon",
+    "id": 438
+  },
+  {
+    "legacyId": "pr_pl_0125_2026-2027_incheon_zd",
+    "id": 511
+  },
+  {
+    "legacyId": "pr_pl_0127_2026-2027_eunpyeong",
+    "id": 425
+  },
+  {
+    "legacyId": "pr_pl_0128_2026-2027_incheon",
+    "id": 512
+  },
+  {
+    "legacyId": "pr_pl_0129_2026-2027_goyang",
+    "id": 462
+  },
+  {
+    "legacyId": "pr_pl_0150_2026-2027_gumi",
+    "id": 545
+  },
+  {
+    "legacyId": "pr_pl_0151_2026-2027_gumi",
+    "id": 541
+  },
+  {
+    "legacyId": "pr_pl_0152_2026-2027_gumi",
+    "id": 542
+  },
+  {
+    "legacyId": "pr_pl_0153_2026-2027_gumi",
+    "id": 548
+  },
+  {
+    "legacyId": "pr_pl_0155_2026-2027_gumi",
+    "id": 549
+  },
+  {
+    "legacyId": "pr_pl_0161_2026-2027_gumi",
+    "id": 543
+  },
+  {
+    "legacyId": "pr_pl_0167_2026-2027_gumi",
+    "id": 540
+  },
+  {
+    "legacyId": "pr_pl_0171_2026-2027_daegu",
+    "id": 566
+  },
+  {
+    "legacyId": "pr_pl_0172_2026-2027_gumi",
+    "id": 546
+  },
+  {
+    "legacyId": "pr_pl_0173_2026-2027_gumi",
+    "id": 552
+  },
+  {
+    "legacyId": "pr_pl_0174_2026-2027_gumi",
+    "id": 544
+  },
+  {
+    "legacyId": "pr_pl_0176_2026-2027_gumi",
+    "id": 553
+  },
+  {
+    "legacyId": "pr_pl_0190_2026-2027_hwaseong",
+    "id": 482
+  },
+  {
+    "legacyId": "pr_pl_0202_2026-2027_gangwon",
+    "id": 440
+  },
+  {
+    "legacyId": "pr_pl_0203_2026-2027_incheon_zd",
+    "id": 505
+  },
+  {
+    "legacyId": "pr_pl_0204_2026-2027_gangwon",
+    "id": 436
+  },
+  {
+    "legacyId": "pr_pl_0206_2026-2027_gangwon",
+    "id": 431
+  },
+  {
+    "legacyId": "pr_pl_0207_2026-2027_incheon_zd",
+    "id": 500
+  },
+  {
+    "legacyId": "pr_pl_0208_2026-2027_gangwon",
+    "id": 433
+  },
+  {
+    "legacyId": "pr_pl_0209_2026-2027_incheon_zd",
+    "id": 502
+  },
+  {
+    "legacyId": "pr_pl_0210_2026-2027_gangwon",
+    "id": 434
+  },
+  {
+    "legacyId": "pr_pl_0214_2026-2027_yongin",
+    "id": 450
+  },
+  {
+    "legacyId": "pr_pl_0215_2026-2027_incheon_zd",
+    "id": 499
+  },
+  {
+    "legacyId": "pr_pl_0219_2026-2027_gumi",
+    "id": 547
+  },
+  {
+    "legacyId": "pr_pl_0220_2026-2027_eunpyeong",
+    "id": 426
+  },
+  {
+    "legacyId": "pr_pl_0221_2026-2027_eunpyeong",
+    "id": 418
+  },
+  {
+    "legacyId": "pr_pl_0222_2026-2027_eunpyeong",
+    "id": 419
+  },
+  {
+    "legacyId": "pr_pl_0223_2026-2027_eunpyeong",
+    "id": 417
+  },
+  {
+    "legacyId": "pr_pl_0225_2026-2027_eunpyeong",
+    "id": 421
+  },
+  {
+    "legacyId": "pr_pl_0233_2026-2027_eunpyeong",
+    "id": 424
+  },
+  {
+    "legacyId": "pr_pl_0234_2026-2027_hwaseong",
+    "id": 480
+  },
+  {
+    "legacyId": "pr_pl_0235_2026-2027_hwaseong",
+    "id": 472
+  },
+  {
+    "legacyId": "pr_pl_0258_2026-2027_gangwon",
+    "id": 443
+  },
+  {
+    "legacyId": "pr_pl_0259_2026-2027_jecheon",
+    "id": 491
+  },
+  {
+    "legacyId": "pr_pl_0260_2026-2027_jecheon",
+    "id": 486
+  },
+  {
+    "legacyId": "pr_pl_0264_2026-2027_jecheon",
+    "id": 487
+  },
+  {
+    "legacyId": "pr_pl_0265_2026-2027_jecheon",
+    "id": 492
+  },
+  {
+    "legacyId": "pr_pl_0268_2026-2027_jecheon",
+    "id": 494
+  },
+  {
+    "legacyId": "pr_pl_0270_2026-2027_jecheon",
+    "id": 490
+  },
+  {
+    "legacyId": "pr_pl_0274_2026-2027_jecheon",
+    "id": 495
+  },
+  {
+    "legacyId": "pr_pl_0277_2026-2027_gunsan",
+    "id": 570
+  },
+  {
+    "legacyId": "pr_pl_0278_2026-2027_gunsan",
+    "id": 571
+  },
+  {
+    "legacyId": "pr_pl_0298_2026-2027_incheon_zd",
+    "id": 503
+  },
+  {
+    "legacyId": "pr_pl_0299_2026-2027_eunpyeong",
+    "id": 427
+  },
+  {
+    "legacyId": "pr_pl_0300_2026-2027_hwaseong",
+    "id": 477
+  },
+  {
+    "legacyId": "pr_pl_0303_2026-2027_cheongju",
+    "id": 527
+  },
+  {
+    "legacyId": "pr_pl_0304_2026-2027_hwaseong",
+    "id": 478
+  },
+  {
+    "legacyId": "pr_pl_0307_2026-2027_goyang",
+    "id": 469
+  },
+  {
+    "legacyId": "pr_pl_0311_2026-2027_incheon",
+    "id": 517
+  },
+  {
+    "legacyId": "pr_pl_0312_2026-2027_incheon_zd",
+    "id": 504
+  },
+  {
+    "legacyId": "pr_pl_0313_2026-2027_incheon_zd",
+    "id": 510
+  },
+  {
+    "legacyId": "pr_pl_0314_2026-2027_incheon_zd",
+    "id": 507
+  },
+  {
+    "legacyId": "pr_pl_0315_2026-2027_incheon",
+    "id": 516
+  },
+  {
+    "legacyId": "pr_pl_0318_2026-2027_incheon",
+    "id": 513
+  },
+  {
+    "legacyId": "pr_pl_0319_2026-2027_incheon",
+    "id": 525
+  },
+  {
+    "legacyId": "pr_pl_0320_2026-2027_incheon",
+    "id": 524
+  },
+  {
+    "legacyId": "pr_pl_0338_2026-2027_nowon",
+    "id": 409
+  },
+  {
+    "legacyId": "pr_pl_0339_2026-2027_nowon",
+    "id": 412
+  },
+  {
+    "legacyId": "pr_pl_0341_2026-2027_nowon",
+    "id": 403
+  },
+  {
+    "legacyId": "pr_pl_0342_2026-2027_nowon",
+    "id": 411
+  },
+  {
+    "legacyId": "pr_pl_0344_2026-2027_nowon",
+    "id": 404
+  },
+  {
+    "legacyId": "pr_pl_0349_2026-2027_eunpyeong",
+    "id": 422
+  },
+  {
+    "legacyId": "pr_pl_0351_2026-2027_nowon",
+    "id": 406
+  },
+  {
+    "legacyId": "pr_pl_0352_2026-2027_nowon",
+    "id": 413
+  },
+  {
+    "legacyId": "pr_pl_0353_2026-2027_nowon",
+    "id": 414
+  },
+  {
+    "legacyId": "pr_pl_0356_2026-2027_nowon",
+    "id": 402
+  },
+  {
+    "legacyId": "pr_pl_0358_2026-2027_cheongju",
+    "id": 526
+  },
+  {
+    "legacyId": "pr_pl_0359_2026-2027_yongin",
+    "id": 445
+  },
+  {
+    "legacyId": "pr_pl_0362_2026-2027_hwaseong",
+    "id": 484
+  },
+  {
+    "legacyId": "pr_pl_0367_2026-2027_gangwon",
+    "id": 441
+  },
+  {
+    "legacyId": "pr_pl_0370_2026-2027_yongin",
+    "id": 457
+  },
+  {
+    "legacyId": "pr_pl_0372_2026-2027_yongin",
+    "id": 447
+  },
+  {
+    "legacyId": "pr_pl_0373_2026-2027_yongin",
+    "id": 456
+  },
+  {
+    "legacyId": "pr_pl_0374_2026-2027_yongin",
+    "id": 451
+  },
+  {
+    "legacyId": "pr_pl_0375_2026-2027_hwaseong",
+    "id": 481
+  },
+  {
+    "legacyId": "pr_pl_0376_2026-2027_yongin",
+    "id": 444
+  },
+  {
+    "legacyId": "pr_pl_0377_2026-2027_yongin",
+    "id": 449
+  },
+  {
+    "legacyId": "pr_pl_0378_2026-2027_hwaseong",
+    "id": 475
+  },
+  {
+    "legacyId": "pr_pl_0379_2026-2027_eunpyeong",
+    "id": 429
+  },
+  {
+    "legacyId": "pr_pl_0381_2026-2027_gumi",
+    "id": 550
+  },
+  {
+    "legacyId": "pr_pl_0402_2026-2027_nowon",
+    "id": 407
+  },
+  {
+    "legacyId": "pr_pl_0403_2026-2027_nowon",
+    "id": 410
+  },
+  {
+    "legacyId": "pr_pl_0404_2026-2027_gangwon",
+    "id": 435
+  },
+  {
+    "legacyId": "pr_pl_0405_2026-2027_yongin",
+    "id": 448
+  },
+  {
+    "legacyId": "pr_pl_0406_2026-2027_yongin",
+    "id": 452
+  },
+  {
+    "legacyId": "pr_pl_0407_2026-2027_yongin",
+    "id": 453
+  },
+  {
+    "legacyId": "pr_pl_0408_2026-2027_yongin",
+    "id": 454
+  },
+  {
+    "legacyId": "pr_pl_0409_2026-2027_yongin",
+    "id": 455
+  },
+  {
+    "legacyId": "pr_pl_0410_2026-2027_goyang",
+    "id": 459
+  },
+  {
+    "legacyId": "pr_pl_0411_2026-2027_goyang",
+    "id": 465
+  },
+  {
+    "legacyId": "pr_pl_0412_2026-2027_hwaseong",
+    "id": 473
+  },
+  {
+    "legacyId": "pr_pl_0413_2026-2027_hwaseong",
+    "id": 474
+  },
+  {
+    "legacyId": "pr_pl_0414_2026-2027_hwaseong",
+    "id": 476
+  },
+  {
+    "legacyId": "pr_pl_0415_2026-2027_hwaseong",
+    "id": 479
+  },
+  {
+    "legacyId": "pr_pl_0416_2026-2027_hwaseong",
+    "id": 483
+  },
+  {
+    "legacyId": "pr_pl_0417_2026-2027_jecheon",
+    "id": 488
+  },
+  {
+    "legacyId": "pr_pl_0418_2026-2027_jecheon",
+    "id": 489
+  },
+  {
+    "legacyId": "pr_pl_0419_2026-2027_jecheon",
+    "id": 493
+  },
+  {
+    "legacyId": "pr_pl_0420_2026-2027_jecheon",
+    "id": 496
+  },
+  {
+    "legacyId": "pr_pl_0421_2026-2027_jecheon",
+    "id": 497
+  },
+  {
+    "legacyId": "pr_pl_0422_2026-2027_incheon_zd",
+    "id": 498
+  },
+  {
+    "legacyId": "pr_pl_0423_2026-2027_incheon_zd",
+    "id": 501
+  },
+  {
+    "legacyId": "pr_pl_0424_2026-2027_incheon_zd",
+    "id": 506
+  },
+  {
+    "legacyId": "pr_pl_0425_2026-2027_incheon_zd",
+    "id": 508
+  },
+  {
+    "legacyId": "pr_pl_0426_2026-2027_incheon",
+    "id": 514
+  },
+  {
+    "legacyId": "pr_pl_0427_2026-2027_incheon",
+    "id": 515
+  },
+  {
+    "legacyId": "pr_pl_0428_2026-2027_incheon",
+    "id": 519
+  },
+  {
+    "legacyId": "pr_pl_0429_2026-2027_incheon",
+    "id": 520
+  },
+  {
+    "legacyId": "pr_pl_0430_2026-2027_incheon",
+    "id": 521
+  },
+  {
+    "legacyId": "pr_pl_0431_2026-2027_incheon",
+    "id": 522
+  },
+  {
+    "legacyId": "pr_pl_0432_2026-2027_incheon",
+    "id": 523
+  },
+  {
+    "legacyId": "pr_pl_0433_2026-2027_cheongju",
+    "id": 529
+  },
+  {
+    "legacyId": "pr_pl_0434_2026-2027_cheongju",
+    "id": 532
+  },
+  {
+    "legacyId": "pr_pl_0435_2026-2027_cheongju",
+    "id": 533
+  },
+  {
+    "legacyId": "pr_pl_0436_2026-2027_cheongju",
+    "id": 535
+  },
+  {
+    "legacyId": "pr_pl_0437_2026-2027_cheongju",
+    "id": 536
+  },
+  {
+    "legacyId": "pr_pl_0438_2026-2027_cheongju",
+    "id": 537
+  },
+  {
+    "legacyId": "pr_pl_0439_2026-2027_cheongju",
+    "id": 538
+  },
+  {
+    "legacyId": "pr_pl_0440_2026-2027_gumi",
+    "id": 551
+  },
+  {
+    "legacyId": "pr_pl_0441_2026-2027_daegu",
+    "id": 554
+  },
+  {
+    "legacyId": "pr_pl_0442_2026-2027_daegu",
+    "id": 561
+  },
+  {
+    "legacyId": "pr_pl_0443_2026-2027_daegu",
+    "id": 565
+  },
+  {
+    "legacyId": "pr_pl_0444_2026-2027_eunpyeong",
+    "id": 568
+  },
+  {
+    "legacyId": "pr_pl_0445_2026-2027_hwaseong",
+    "id": 569
+  }
+]
