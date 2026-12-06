@@ -10,6 +10,10 @@ data/
     divisions.json
     teams.json
     players.json
+    match-id-seq.json
+    matches-index.json
+  migrations/
+    match-id-map.json
   seasons/{seasonId}/
     season.json
     team_seasons.json
@@ -113,7 +117,8 @@ data/
 
 ```json
 {
-  "id": "m_45",
+  "id": "m_1",
+  "gameNumber": 1,
   "round": 15,
   "date": "2026-03-29",
   "time": "14:00",
@@ -136,9 +141,13 @@ data/
 }
 ```
 
+- `id`: 전역 순차 경기 ID (`m_1`, `m_2`, …). 시즌·Division 전체에서 고유. 재사용 금지. 제로 패딩 없음
+- `gameNumber`: 외부(futsal.or.kr) 경기 번호. `id`에서 파싱하지 않는다
+- 발급 카운터: `masters/match-id-seq.json` (`lastIssued`)
+- 위치 인덱스: `masters/matches-index.json` (`id` → `seasonId`+`divisionId`)
+- 구 ID 매핑: `migrations/match-id-map.json` (`seasonId`+`divisionId`+`oldId` → `newId`)
 - `goals[].playerId`: `pl_*` (masters/players.id)
 - `goals[].teamId`: 득점 인정 팀 (자책골 시 소속과 다를 수 있음)
-- 경기 ID: FK1 `m_*` / FK2 `m_fk2_*` / WK `m_w_*`
 
 ## 5) 조회 가이드
 

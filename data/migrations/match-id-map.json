@@ -1,0 +1,1464 @@
+{
+  "version": 1,
+  "migratedAt": "2026-11-26T14:50:08.877Z",
+  "total": 208,
+  "entries": [
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "fk1",
+      "oldId": "m_01",
+      "newId": "m_1",
+      "gameNumber": 1
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "fk1",
+      "oldId": "m_02",
+      "newId": "m_2",
+      "gameNumber": 2
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "fk1",
+      "oldId": "m_03",
+      "newId": "m_3",
+      "gameNumber": 3
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "fk1",
+      "oldId": "m_04",
+      "newId": "m_4",
+      "gameNumber": 4
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "fk1",
+      "oldId": "m_05",
+      "newId": "m_5",
+      "gameNumber": 5
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "fk1",
+      "oldId": "m_06",
+      "newId": "m_6",
+      "gameNumber": 6
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "fk1",
+      "oldId": "m_07",
+      "newId": "m_7",
+      "gameNumber": 7
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "fk1",
+      "oldId": "m_08",
+      "newId": "m_8",
+      "gameNumber": 8
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "fk1",
+      "oldId": "m_09",
+      "newId": "m_9",
+      "gameNumber": 9
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "fk1",
+      "oldId": "m_10",
+      "newId": "m_10",
+      "gameNumber": 10
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "fk1",
+      "oldId": "m_11",
+      "newId": "m_11",
+      "gameNumber": 11
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "fk1",
+      "oldId": "m_12",
+      "newId": "m_12",
+      "gameNumber": 12
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "fk1",
+      "oldId": "m_13",
+      "newId": "m_13",
+      "gameNumber": 13
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "fk1",
+      "oldId": "m_14",
+      "newId": "m_14",
+      "gameNumber": 14
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "fk1",
+      "oldId": "m_15",
+      "newId": "m_15",
+      "gameNumber": 15
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "fk1",
+      "oldId": "m_16",
+      "newId": "m_16",
+      "gameNumber": 16
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "fk1",
+      "oldId": "m_17",
+      "newId": "m_17",
+      "gameNumber": 17
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "fk1",
+      "oldId": "m_18",
+      "newId": "m_18",
+      "gameNumber": 18
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "fk1",
+      "oldId": "m_19",
+      "newId": "m_19",
+      "gameNumber": 19
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "fk1",
+      "oldId": "m_20",
+      "newId": "m_20",
+      "gameNumber": 20
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "fk1",
+      "oldId": "m_21",
+      "newId": "m_21",
+      "gameNumber": 21
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "fk1",
+      "oldId": "m_22",
+      "newId": "m_22",
+      "gameNumber": 22
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "fk1",
+      "oldId": "m_23",
+      "newId": "m_23",
+      "gameNumber": 23
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "fk1",
+      "oldId": "m_24",
+      "newId": "m_24",
+      "gameNumber": 24
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "fk1",
+      "oldId": "m_25",
+      "newId": "m_25",
+      "gameNumber": 25
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "fk1",
+      "oldId": "m_26",
+      "newId": "m_26",
+      "gameNumber": 26
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "fk1",
+      "oldId": "m_27",
+      "newId": "m_27",
+      "gameNumber": 27
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "fk1",
+      "oldId": "m_28",
+      "newId": "m_28",
+      "gameNumber": 28
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "fk1",
+      "oldId": "m_29",
+      "newId": "m_29",
+      "gameNumber": 29
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "fk1",
+      "oldId": "m_30",
+      "newId": "m_30",
+      "gameNumber": 30
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "fk1",
+      "oldId": "m_31",
+      "newId": "m_31",
+      "gameNumber": 31
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "fk1",
+      "oldId": "m_32",
+      "newId": "m_32",
+      "gameNumber": 32
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "fk1",
+      "oldId": "m_33",
+      "newId": "m_33",
+      "gameNumber": 33
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "fk1",
+      "oldId": "m_34",
+      "newId": "m_34",
+      "gameNumber": 34
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "fk1",
+      "oldId": "m_35",
+      "newId": "m_35",
+      "gameNumber": 35
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "fk1",
+      "oldId": "m_36",
+      "newId": "m_36",
+      "gameNumber": 36
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "fk1",
+      "oldId": "m_37",
+      "newId": "m_37",
+      "gameNumber": 37
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "fk1",
+      "oldId": "m_38",
+      "newId": "m_38",
+      "gameNumber": 38
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "fk1",
+      "oldId": "m_39",
+      "newId": "m_39",
+      "gameNumber": 39
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "fk1",
+      "oldId": "m_40",
+      "newId": "m_40",
+      "gameNumber": 40
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "fk1",
+      "oldId": "m_41",
+      "newId": "m_41",
+      "gameNumber": 41
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "fk1",
+      "oldId": "m_42",
+      "newId": "m_42",
+      "gameNumber": 42
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "fk1",
+      "oldId": "m_43",
+      "newId": "m_43",
+      "gameNumber": 43
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "fk1",
+      "oldId": "m_44",
+      "newId": "m_44",
+      "gameNumber": 44
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "fk1",
+      "oldId": "m_45",
+      "newId": "m_45",
+      "gameNumber": 45
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "fk2",
+      "oldId": "m_fk2_01",
+      "newId": "m_46",
+      "gameNumber": 1
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "fk2",
+      "oldId": "m_fk2_02",
+      "newId": "m_47",
+      "gameNumber": 2
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "fk2",
+      "oldId": "m_fk2_03",
+      "newId": "m_48",
+      "gameNumber": 3
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "fk2",
+      "oldId": "m_fk2_04",
+      "newId": "m_49",
+      "gameNumber": 4
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "fk2",
+      "oldId": "m_fk2_05",
+      "newId": "m_50",
+      "gameNumber": 5
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "fk2",
+      "oldId": "m_fk2_06",
+      "newId": "m_51",
+      "gameNumber": 6
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "fk2",
+      "oldId": "m_fk2_07",
+      "newId": "m_52",
+      "gameNumber": 7
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "fk2",
+      "oldId": "m_fk2_08",
+      "newId": "m_53",
+      "gameNumber": 8
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "fk2",
+      "oldId": "m_fk2_09",
+      "newId": "m_54",
+      "gameNumber": 9
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "fk2",
+      "oldId": "m_fk2_10",
+      "newId": "m_55",
+      "gameNumber": 10
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "fk2",
+      "oldId": "m_fk2_11",
+      "newId": "m_56",
+      "gameNumber": 11
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "fk2",
+      "oldId": "m_fk2_12",
+      "newId": "m_57",
+      "gameNumber": 12
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "fk2",
+      "oldId": "m_fk2_13",
+      "newId": "m_58",
+      "gameNumber": 13
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "fk2",
+      "oldId": "m_fk2_14",
+      "newId": "m_59",
+      "gameNumber": 14
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "fk2",
+      "oldId": "m_fk2_15",
+      "newId": "m_60",
+      "gameNumber": 15
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "fk2",
+      "oldId": "m_fk2_16",
+      "newId": "m_61",
+      "gameNumber": 16
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "fk2",
+      "oldId": "m_fk2_17",
+      "newId": "m_62",
+      "gameNumber": 17
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "fk2",
+      "oldId": "m_fk2_18",
+      "newId": "m_63",
+      "gameNumber": 18
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "fk2",
+      "oldId": "m_fk2_19",
+      "newId": "m_64",
+      "gameNumber": 19
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "fk2",
+      "oldId": "m_fk2_20",
+      "newId": "m_65",
+      "gameNumber": 20
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "fk2",
+      "oldId": "m_fk2_21",
+      "newId": "m_66",
+      "gameNumber": 21
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "fk2",
+      "oldId": "m_fk2_22",
+      "newId": "m_67",
+      "gameNumber": 22
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "fk2",
+      "oldId": "m_fk2_23",
+      "newId": "m_68",
+      "gameNumber": 23
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "fk2",
+      "oldId": "m_fk2_24",
+      "newId": "m_69",
+      "gameNumber": 24
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "fk2",
+      "oldId": "m_fk2_25",
+      "newId": "m_70",
+      "gameNumber": 25
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "fk2",
+      "oldId": "m_fk2_26",
+      "newId": "m_71",
+      "gameNumber": 26
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "fk2",
+      "oldId": "m_fk2_27",
+      "newId": "m_72",
+      "gameNumber": 27
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "fk2",
+      "oldId": "m_fk2_28",
+      "newId": "m_73",
+      "gameNumber": 28
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "fk2",
+      "oldId": "m_fk2_29",
+      "newId": "m_74",
+      "gameNumber": 29
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "fk2",
+      "oldId": "m_fk2_30",
+      "newId": "m_75",
+      "gameNumber": 30
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "fk2",
+      "oldId": "m_fk2_31",
+      "newId": "m_76",
+      "gameNumber": 31
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "fk2",
+      "oldId": "m_fk2_32",
+      "newId": "m_77",
+      "gameNumber": 32
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "fk2",
+      "oldId": "m_fk2_33",
+      "newId": "m_78",
+      "gameNumber": 33
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "fk2",
+      "oldId": "m_fk2_34",
+      "newId": "m_79",
+      "gameNumber": 34
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "fk2",
+      "oldId": "m_fk2_35",
+      "newId": "m_80",
+      "gameNumber": 35
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "fk2",
+      "oldId": "m_fk2_36",
+      "newId": "m_81",
+      "gameNumber": 36
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "fk2",
+      "oldId": "m_fk2_37",
+      "newId": "m_82",
+      "gameNumber": 37
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "fk2",
+      "oldId": "m_fk2_38",
+      "newId": "m_83",
+      "gameNumber": 38
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "fk2",
+      "oldId": "m_fk2_39",
+      "newId": "m_84",
+      "gameNumber": 39
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "fk2",
+      "oldId": "m_fk2_40",
+      "newId": "m_85",
+      "gameNumber": 40
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "fk2",
+      "oldId": "m_fk2_41",
+      "newId": "m_86",
+      "gameNumber": 41
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "fk2",
+      "oldId": "m_fk2_42",
+      "newId": "m_87",
+      "gameNumber": 42
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "fk2",
+      "oldId": "m_fk2_43",
+      "newId": "m_88",
+      "gameNumber": 43
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "fk2",
+      "oldId": "m_fk2_44",
+      "newId": "m_89",
+      "gameNumber": 44
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "fk2",
+      "oldId": "m_fk2_45",
+      "newId": "m_90",
+      "gameNumber": 45
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "fk2",
+      "oldId": "m_fk2_46",
+      "newId": "m_91",
+      "gameNumber": 46
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "fk2",
+      "oldId": "m_fk2_47",
+      "newId": "m_92",
+      "gameNumber": 47
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "fk2",
+      "oldId": "m_fk2_48",
+      "newId": "m_93",
+      "gameNumber": 48
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "fk2",
+      "oldId": "m_fk2_49",
+      "newId": "m_94",
+      "gameNumber": 49
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "fk2",
+      "oldId": "m_fk2_50",
+      "newId": "m_95",
+      "gameNumber": 50
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "fk2",
+      "oldId": "m_fk2_51",
+      "newId": "m_96",
+      "gameNumber": 51
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "fk2",
+      "oldId": "m_fk2_52",
+      "newId": "m_97",
+      "gameNumber": 52
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "fk2",
+      "oldId": "m_fk2_53",
+      "newId": "m_98",
+      "gameNumber": 53
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "fk2",
+      "oldId": "m_fk2_54",
+      "newId": "m_99",
+      "gameNumber": 54
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "fk2",
+      "oldId": "m_fk2_55",
+      "newId": "m_100",
+      "gameNumber": 55
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "fk2",
+      "oldId": "m_fk2_56",
+      "newId": "m_101",
+      "gameNumber": 56
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "wk",
+      "oldId": "m_w_01",
+      "newId": "m_102",
+      "gameNumber": 1
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "wk",
+      "oldId": "m_w_02",
+      "newId": "m_103",
+      "gameNumber": 2
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "wk",
+      "oldId": "m_w_03",
+      "newId": "m_104",
+      "gameNumber": 3
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "wk",
+      "oldId": "m_w_04",
+      "newId": "m_105",
+      "gameNumber": 4
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "wk",
+      "oldId": "m_w_05",
+      "newId": "m_106",
+      "gameNumber": 5
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "wk",
+      "oldId": "m_w_06",
+      "newId": "m_107",
+      "gameNumber": 6
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "wk",
+      "oldId": "m_w_07",
+      "newId": "m_108",
+      "gameNumber": 7
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "wk",
+      "oldId": "m_w_08",
+      "newId": "m_109",
+      "gameNumber": 8
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "wk",
+      "oldId": "m_w_09",
+      "newId": "m_110",
+      "gameNumber": 9
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "wk",
+      "oldId": "m_w_10",
+      "newId": "m_111",
+      "gameNumber": 10
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "wk",
+      "oldId": "m_w_11",
+      "newId": "m_112",
+      "gameNumber": 11
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "wk",
+      "oldId": "m_w_12",
+      "newId": "m_113",
+      "gameNumber": 12
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "wk",
+      "oldId": "m_w_13",
+      "newId": "m_114",
+      "gameNumber": 13
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "wk",
+      "oldId": "m_w_14",
+      "newId": "m_115",
+      "gameNumber": 14
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "wk",
+      "oldId": "m_w_15",
+      "newId": "m_116",
+      "gameNumber": 15
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "wk",
+      "oldId": "m_w_16",
+      "newId": "m_117",
+      "gameNumber": 16
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "wk",
+      "oldId": "m_w_17",
+      "newId": "m_118",
+      "gameNumber": 17
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "wk",
+      "oldId": "m_w_18",
+      "newId": "m_119",
+      "gameNumber": 18
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "wk",
+      "oldId": "m_w_19",
+      "newId": "m_120",
+      "gameNumber": 19
+    },
+    {
+      "seasonId": "2025-2026",
+      "divisionId": "wk",
+      "oldId": "m_w_20",
+      "newId": "m_121",
+      "gameNumber": 20
+    },
+    {
+      "seasonId": "2026-2027",
+      "divisionId": "fk1",
+      "oldId": "m_01",
+      "newId": "m_122",
+      "gameNumber": 1
+    },
+    {
+      "seasonId": "2026-2027",
+      "divisionId": "fk1",
+      "oldId": "m_02",
+      "newId": "m_123",
+      "gameNumber": 2
+    },
+    {
+      "seasonId": "2026-2027",
+      "divisionId": "fk1",
+      "oldId": "m_03",
+      "newId": "m_124",
+      "gameNumber": 3
+    },
+    {
+      "seasonId": "2026-2027",
+      "divisionId": "fk1",
+      "oldId": "m_04",
+      "newId": "m_125",
+      "gameNumber": 4
+    },
+    {
+      "seasonId": "2026-2027",
+      "divisionId": "fk1",
+      "oldId": "m_05",
+      "newId": "m_126",
+      "gameNumber": 5
+    },
+    {
+      "seasonId": "2026-2027",
+      "divisionId": "fk1",
+      "oldId": "m_06",
+      "newId": "m_127",
+      "gameNumber": 6
+    },
+    {
+      "seasonId": "2026-2027",
+      "divisionId": "fk1",
+      "oldId": "m_07",
+      "newId": "m_128",
+      "gameNumber": 7
+    },
+    {
+      "seasonId": "2026-2027",
+      "divisionId": "fk1",
+      "oldId": "m_08",
+      "newId": "m_129",
+      "gameNumber": 8
+    },
+    {
+      "seasonId": "2026-2027",
+      "divisionId": "fk1",
+      "oldId": "m_09",
+      "newId": "m_130",
+      "gameNumber": 9
+    },
+    {
+      "seasonId": "2026-2027",
+      "divisionId": "fk1",
+      "oldId": "m_10",
+      "newId": "m_131",
+      "gameNumber": 10
+    },
+    {
+      "seasonId": "2026-2027",
+      "divisionId": "fk1",
+      "oldId": "m_11",
+      "newId": "m_132",
+      "gameNumber": 11
+    },
+    {
+      "seasonId": "2026-2027",
+      "divisionId": "fk1",
+      "oldId": "m_12",
+      "newId": "m_133",
+      "gameNumber": 12
+    },
+    {
+      "seasonId": "2026-2027",
+      "divisionId": "fk1",
+      "oldId": "m_13",
+      "newId": "m_134",
+      "gameNumber": 13
+    },
+    {
+      "seasonId": "2026-2027",
+      "divisionId": "fk1",
+      "oldId": "m_14",
+      "newId": "m_135",
+      "gameNumber": 14
+    },
+    {
+      "seasonId": "2026-2027",
+      "divisionId": "fk1",
+      "oldId": "m_15",
+      "newId": "m_136",
+      "gameNumber": 15
+    },
+    {
+      "seasonId": "2026-2027",
+      "divisionId": "fk1",
+      "oldId": "m_16",
+      "newId": "m_137",
+      "gameNumber": 16
+    },
+    {
+      "seasonId": "2026-2027",
+      "divisionId": "fk1",
+      "oldId": "m_17",
+      "newId": "m_138",
+      "gameNumber": 17
+    },
+    {
+      "seasonId": "2026-2027",
+      "divisionId": "fk1",
+      "oldId": "m_18",
+      "newId": "m_139",
+      "gameNumber": 18
+    },
+    {
+      "seasonId": "2026-2027",
+      "divisionId": "fk1",
+      "oldId": "m_19",
+      "newId": "m_140",
+      "gameNumber": 19
+    },
+    {
+      "seasonId": "2026-2027",
+      "divisionId": "fk1",
+      "oldId": "m_20",
+      "newId": "m_141",
+      "gameNumber": 20
+    },
+    {
+      "seasonId": "2026-2027",
+      "divisionId": "fk1",
+      "oldId": "m_21",
+      "newId": "m_142",
+      "gameNumber": 21
+    },
+    {
+      "seasonId": "2026-2027",
+      "divisionId": "fk1",
+      "oldId": "m_22",
+      "newId": "m_143",
+      "gameNumber": 22
+    },
+    {
+      "seasonId": "2026-2027",
+      "divisionId": "fk1",
+      "oldId": "m_23",
+      "newId": "m_144",
+      "gameNumber": 23
+    },
+    {
+      "seasonId": "2026-2027",
+      "divisionId": "fk1",
+      "oldId": "m_24",
+      "newId": "m_145",
+      "gameNumber": 24
+    },
+    {
+      "seasonId": "2026-2027",
+      "divisionId": "fk1",
+      "oldId": "m_25",
+      "newId": "m_146",
+      "gameNumber": 25
+    },
+    {
+      "seasonId": "2026-2027",
+      "divisionId": "fk1",
+      "oldId": "m_26",
+      "newId": "m_147",
+      "gameNumber": 26
+    },
+    {
+      "seasonId": "2026-2027",
+      "divisionId": "fk1",
+      "oldId": "m_27",
+      "newId": "m_148",
+      "gameNumber": 27
+    },
+    {
+      "seasonId": "2026-2027",
+      "divisionId": "fk1",
+      "oldId": "m_28",
+      "newId": "m_149",
+      "gameNumber": 28
+    },
+    {
+      "seasonId": "2026-2027",
+      "divisionId": "fk1",
+      "oldId": "m_29",
+      "newId": "m_150",
+      "gameNumber": 29
+    },
+    {
+      "seasonId": "2026-2027",
+      "divisionId": "fk1",
+      "oldId": "m_30",
+      "newId": "m_151",
+      "gameNumber": 30
+    },
+    {
+      "seasonId": "2026-2027",
+      "divisionId": "fk1",
+      "oldId": "m_31",
+      "newId": "m_152",
+      "gameNumber": 31
+    },
+    {
+      "seasonId": "2026-2027",
+      "divisionId": "fk1",
+      "oldId": "m_32",
+      "newId": "m_153",
+      "gameNumber": 32
+    },
+    {
+      "seasonId": "2026-2027",
+      "divisionId": "fk1",
+      "oldId": "m_33",
+      "newId": "m_154",
+      "gameNumber": 33
+    },
+    {
+      "seasonId": "2026-2027",
+      "divisionId": "fk1",
+      "oldId": "m_34",
+      "newId": "m_155",
+      "gameNumber": 34
+    },
+    {
+      "seasonId": "2026-2027",
+      "divisionId": "fk1",
+      "oldId": "m_35",
+      "newId": "m_156",
+      "gameNumber": 35
+    },
+    {
+      "seasonId": "2026-2027",
+      "divisionId": "fk1",
+      "oldId": "m_36",
+      "newId": "m_157",
+      "gameNumber": 36
+    },
+    {
+      "seasonId": "2026-2027",
+      "divisionId": "fk1",
+      "oldId": "m_37",
+      "newId": "m_158",
+      "gameNumber": 37
+    },
+    {
+      "seasonId": "2026-2027",
+      "divisionId": "fk1",
+      "oldId": "m_38",
+      "newId": "m_159",
+      "gameNumber": 38
+    },
+    {
+      "seasonId": "2026-2027",
+      "divisionId": "fk1",
+      "oldId": "m_39",
+      "newId": "m_160",
+      "gameNumber": 39
+    },
+    {
+      "seasonId": "2026-2027",
+      "divisionId": "fk1",
+      "oldId": "m_40",
+      "newId": "m_161",
+      "gameNumber": 40
+    },
+    {
+      "seasonId": "2026-2027",
+      "divisionId": "fk1",
+      "oldId": "m_41",
+      "newId": "m_162",
+      "gameNumber": 41
+    },
+    {
+      "seasonId": "2026-2027",
+      "divisionId": "fk1",
+      "oldId": "m_42",
+      "newId": "m_163",
+      "gameNumber": 42
+    },
+    {
+      "seasonId": "2026-2027",
+      "divisionId": "fk1",
+      "oldId": "m_43",
+      "newId": "m_164",
+      "gameNumber": 43
+    },
+    {
+      "seasonId": "2026-2027",
+      "divisionId": "fk1",
+      "oldId": "m_44",
+      "newId": "m_165",
+      "gameNumber": 44
+    },
+    {
+      "seasonId": "2026-2027",
+      "divisionId": "fk1",
+      "oldId": "m_45",
+      "newId": "m_166",
+      "gameNumber": 45
+    },
+    {
+      "seasonId": "2026-2027",
+      "divisionId": "fk2",
+      "oldId": "m_fk2_01",
+      "newId": "m_167",
+      "gameNumber": 1
+    },
+    {
+      "seasonId": "2026-2027",
+      "divisionId": "fk2",
+      "oldId": "m_fk2_02",
+      "newId": "m_168",
+      "gameNumber": 2
+    },
+    {
+      "seasonId": "2026-2027",
+      "divisionId": "fk2",
+      "oldId": "m_fk2_03",
+      "newId": "m_169",
+      "gameNumber": 3
+    },
+    {
+      "seasonId": "2026-2027",
+      "divisionId": "fk2",
+      "oldId": "m_fk2_04",
+      "newId": "m_170",
+      "gameNumber": 4
+    },
+    {
+      "seasonId": "2026-2027",
+      "divisionId": "fk2",
+      "oldId": "m_fk2_05",
+      "newId": "m_171",
+      "gameNumber": 5
+    },
+    {
+      "seasonId": "2026-2027",
+      "divisionId": "fk2",
+      "oldId": "m_fk2_06",
+      "newId": "m_172",
+      "gameNumber": 6
+    },
+    {
+      "seasonId": "2026-2027",
+      "divisionId": "fk2",
+      "oldId": "m_fk2_07",
+      "newId": "m_173",
+      "gameNumber": 7
+    },
+    {
+      "seasonId": "2026-2027",
+      "divisionId": "fk2",
+      "oldId": "m_fk2_08",
+      "newId": "m_174",
+      "gameNumber": 8
+    },
+    {
+      "seasonId": "2026-2027",
+      "divisionId": "fk2",
+      "oldId": "m_fk2_09",
+      "newId": "m_175",
+      "gameNumber": 9
+    },
+    {
+      "seasonId": "2026-2027",
+      "divisionId": "fk2",
+      "oldId": "m_fk2_10",
+      "newId": "m_176",
+      "gameNumber": 10
+    },
+    {
+      "seasonId": "2026-2027",
+      "divisionId": "fk2",
+      "oldId": "m_fk2_11",
+      "newId": "m_177",
+      "gameNumber": 11
+    },
+    {
+      "seasonId": "2026-2027",
+      "divisionId": "fk2",
+      "oldId": "m_fk2_12",
+      "newId": "m_178",
+      "gameNumber": 12
+    },
+    {
+      "seasonId": "2026-2027",
+      "divisionId": "fk2",
+      "oldId": "m_fk2_13",
+      "newId": "m_179",
+      "gameNumber": 13
+    },
+    {
+      "seasonId": "2026-2027",
+      "divisionId": "fk2",
+      "oldId": "m_fk2_14",
+      "newId": "m_180",
+      "gameNumber": 14
+    },
+    {
+      "seasonId": "2026-2027",
+      "divisionId": "fk2",
+      "oldId": "m_fk2_15",
+      "newId": "m_181",
+      "gameNumber": 15
+    },
+    {
+      "seasonId": "2026-2027",
+      "divisionId": "fk2",
+      "oldId": "m_fk2_16",
+      "newId": "m_182",
+      "gameNumber": 16
+    },
+    {
+      "seasonId": "2026-2027",
+      "divisionId": "fk2",
+      "oldId": "m_fk2_17",
+      "newId": "m_183",
+      "gameNumber": 17
+    },
+    {
+      "seasonId": "2026-2027",
+      "divisionId": "fk2",
+      "oldId": "m_fk2_18",
+      "newId": "m_184",
+      "gameNumber": 18
+    },
+    {
+      "seasonId": "2026-2027",
+      "divisionId": "fk2",
+      "oldId": "m_fk2_19",
+      "newId": "m_185",
+      "gameNumber": 19
+    },
+    {
+      "seasonId": "2026-2027",
+      "divisionId": "fk2",
+      "oldId": "m_fk2_20",
+      "newId": "m_186",
+      "gameNumber": 20
+    },
+    {
+      "seasonId": "2026-2027",
+      "divisionId": "fk2",
+      "oldId": "m_fk2_21",
+      "newId": "m_187",
+      "gameNumber": 21
+    },
+    {
+      "seasonId": "2026-2027",
+      "divisionId": "fk2",
+      "oldId": "m_fk2_22",
+      "newId": "m_188",
+      "gameNumber": 22
+    },
+    {
+      "seasonId": "2026-2027",
+      "divisionId": "fk2",
+      "oldId": "m_fk2_23",
+      "newId": "m_189",
+      "gameNumber": 23
+    },
+    {
+      "seasonId": "2026-2027",
+      "divisionId": "fk2",
+      "oldId": "m_fk2_24",
+      "newId": "m_190",
+      "gameNumber": 24
+    },
+    {
+      "seasonId": "2026-2027",
+      "divisionId": "fk2",
+      "oldId": "m_fk2_25",
+      "newId": "m_191",
+      "gameNumber": 25
+    },
+    {
+      "seasonId": "2026-2027",
+      "divisionId": "fk2",
+      "oldId": "m_fk2_26",
+      "newId": "m_192",
+      "gameNumber": 26
+    },
+    {
+      "seasonId": "2026-2027",
+      "divisionId": "fk2",
+      "oldId": "m_fk2_27",
+      "newId": "m_193",
+      "gameNumber": 27
+    },
+    {
+      "seasonId": "2026-2027",
+      "divisionId": "fk2",
+      "oldId": "m_fk2_28",
+      "newId": "m_194",
+      "gameNumber": 28
+    },
+    {
+      "seasonId": "2026-2027",
+      "divisionId": "fk2",
+      "oldId": "m_fk2_29",
+      "newId": "m_195",
+      "gameNumber": 29
+    },
+    {
+      "seasonId": "2026-2027",
+      "divisionId": "fk2",
+      "oldId": "m_fk2_30",
+      "newId": "m_196",
+      "gameNumber": 30
+    },
+    {
+      "seasonId": "2026-2027",
+      "divisionId": "fk2",
+      "oldId": "m_fk2_31",
+      "newId": "m_197",
+      "gameNumber": 31
+    },
+    {
+      "seasonId": "2026-2027",
+      "divisionId": "fk2",
+      "oldId": "m_fk2_32",
+      "newId": "m_198",
+      "gameNumber": 32
+    },
+    {
+      "seasonId": "2026-2027",
+      "divisionId": "fk2",
+      "oldId": "m_fk2_33",
+      "newId": "m_199",
+      "gameNumber": 33
+    },
+    {
+      "seasonId": "2026-2027",
+      "divisionId": "fk2",
+      "oldId": "m_fk2_34",
+      "newId": "m_200",
+      "gameNumber": 34
+    },
+    {
+      "seasonId": "2026-2027",
+      "divisionId": "fk2",
+      "oldId": "m_fk2_35",
+      "newId": "m_201",
+      "gameNumber": 35
+    },
+    {
+      "seasonId": "2026-2027",
+      "divisionId": "fk2",
+      "oldId": "m_fk2_36",
+      "newId": "m_202",
+      "gameNumber": 36
+    },
+    {
+      "seasonId": "2026-2027",
+      "divisionId": "fk2",
+      "oldId": "m_fk2_37",
+      "newId": "m_203",
+      "gameNumber": 37
+    },
+    {
+      "seasonId": "2026-2027",
+      "divisionId": "fk2",
+      "oldId": "m_fk2_38",
+      "newId": "m_204",
+      "gameNumber": 38
+    },
+    {
+      "seasonId": "2026-2027",
+      "divisionId": "fk2",
+      "oldId": "m_fk2_39",
+      "newId": "m_205",
+      "gameNumber": 39
+    },
+    {
+      "seasonId": "2026-2027",
+      "divisionId": "fk2",
+      "oldId": "m_fk2_40",
+      "newId": "m_206",
+      "gameNumber": 40
+    },
+    {
+      "seasonId": "2026-2027",
+      "divisionId": "fk2",
+      "oldId": "m_fk2_41",
+      "newId": "m_207",
+      "gameNumber": 41
+    },
+    {
+      "seasonId": "2026-2027",
+      "divisionId": "fk2",
+      "oldId": "m_fk2_42",
+      "newId": "m_208",
+      "gameNumber": 42
+    }
+  ],
+  "note": "newId format m_N without zero-padding"
+}

@@ -69,6 +69,14 @@ data/
 - `divisionId` 없음 → `team_seasons`로 유도
 - 이적: 기존 `endDate` 종료 + 새 row
 
+### `matches.json`
+
+- `id`: 전역 순차 ID (`m_1`, `m_2`, …). 시즌·Division 전체 고유. 제로 패딩 없음
+- `gameNumber`: 외부 수집용 경기 번호 (id와 분리)
+- 발급 카운터: `masters/match-id-seq.json`
+- 위치 인덱스: `masters/matches-index.json` (`id` → `seasonId`+`divisionId`)
+- 구 ID 매핑: `migrations/match-id-map.json` (`seasonId`+`divisionId`+`oldId`)
+
 ### `matches.json` goals
 
 ```json
