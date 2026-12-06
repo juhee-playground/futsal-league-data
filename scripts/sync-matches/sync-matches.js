@@ -1,15 +1,23 @@
 import axios from "axios";
 import { load } from "cheerio";
-import { randomUUID } from "crypto";
 import { readFileSync, writeFileSync } from "fs";
 import { dirname, join } from "path";
 import { fileURLToPath } from "url";
 import {
   LEAGUE_CONFIG,
   SEASON_ID,
-  TEAM_CLUB_IDS,
-  getGameNumber
+  TEAM_CLUB_IDS
 } from "./sync-matches-config.js";
+import {
+  dedupeRemarkGoalsAgainstCellGoals,
+  extractGoals,
+  extractMatchMeta,
+  extractOwnGoalsFromNotes,
+  extractRemarkCards,
+  extractRemarkGoalsFromSides,
+  extractRemarks,
+  mergeGoals
+} from "./record-parser.js";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "../..");
 const BASE_URL = "http://www.futsal.or.kr/gameLeagueRecord.action";
@@ -21,7 +29,6 @@ const REGS_PATH = join(
   SEASON_ID,
   "player_registrations.json"
 );
-const GOAL_COL_START = 7;
 
 function readJson(path) {
   return JSON.parse(readFileSync(path, "utf-8"));
@@ -76,11 +83,14 @@ function buildCrawlList(division, opts = {}) {
 
       const club1 = TEAM_CLUB_IDS[m.homeTeamId];
       const club2 = TEAM_CLUB_IDS[m.awayTeamId];
-      const gameNumber = getGameNumber(m.id);
+      const gameNumber =
+        Number.isInteger(m.gameNumber) && m.gameNumber >= 1
+          ? m.gameNumber
+          : null;
 
       if (!club1 || !club2 || gameNumber == null) {
         console.warn(
-          `skip ${m.id}: club/game_number 없음 (${m.homeTeamId}/${m.awayTeamId})`
+          `skip ${m.id}: club/gameNumber 없음 (${m.homeTeamId}/${m.awayTeamId}, gameNumber=${m.gameNumber})`
         );
         continue;
       }
@@ -98,19 +108,6 @@ function buildCrawlList(division, opts = {}) {
   }
 
   return games;
-}
-
-function parseMinute(val) {
-  const raw = String(val).replace(/\(og.*/i, "").replace(/\).*/i, "").trim();
-  const n = parseInt(raw, 10);
-  if (isNaN(n)) return null;
-  if (n <= 20) return { half: 1, minute: n };
-  if (n <= 40) return { half: 2, minute: n - 20 };
-  return { half: 2, minute: 20 };
-}
-
-function isOwnGoalText(val) {
-  return /\(og/i.test(String(val));
 }
 
 function createPlayerResolver(players, regs) {
@@ -158,58 +155,6 @@ function createPlayerResolver(players, regs) {
   return { ensurePlayer, players, regs };
 }
 
-function collectGoalValues(cells, $) {
-  const values = [];
-  for (let i = GOAL_COL_START; i < cells.length; i++) {
-    const val = $(cells[i]).text().trim();
-    if (val) values.push(val);
-  }
-  return values;
-}
-
-/**
- * @param {object} $ - cheerio instance
- * @param {object} table - cheerio table element
- * @param {string} teamId - 팀 id (해당 테이블 소속)
- * @param {string} [opponentTeamId] - 상대팀 id (자책골 시 득점 팀)
- */
-function extractGoals($, table, teamId, opponentTeamId, resolvePlayer, matchDate) {
-  const goals = [];
-  const created = [];
-
-  table.find("tr").each((_, row) => {
-    const cells = $(row).find("td.record_text_bg2");
-    if (cells.length < GOAL_COL_START + 1) return;
-
-    const number = $(cells[0]).text().trim();
-    const name = $(cells[1]).text().trim();
-    if (!number || !name) return;
-
-    const values = collectGoalValues(cells, $);
-    if (!values.length) return;
-
-    const resolved = resolvePlayer(teamId, number, name, matchDate);
-    if (resolved.created) created.push(resolved);
-
-    for (const val of values) {
-      const parsed = parseMinute(val);
-      if (!parsed) continue;
-
-      const ownGoal = isOwnGoalText(val) && opponentTeamId;
-      goals.push({
-        id: randomUUID(),
-        playerId: resolved.playerId,
-        teamId: ownGoal ? opponentTeamId : teamId,
-        half: parsed.half,
-        minute: parsed.minute,
-        isOwnGoal: !!ownGoal
-      });
-    }
-  });
-
-  return { goals, created };
-}
-
 function loadTeamNameHints() {
   const path = join(
     ROOT,
@@ -225,64 +170,6 @@ function loadTeamNameHints() {
   } catch {
     return [];
   }
-}
-
-function resolveTeamIdByLabel(label, teams) {
-  const raw = String(label).trim();
-  const ranked = teams
-    .map((t) => {
-      if (t.name === raw) return { teamId: t.teamId, score: 100 };
-      if (t.name.startsWith(raw)) return { teamId: t.teamId, score: 80 + raw.length };
-      if (t.name.includes(raw)) return { teamId: t.teamId, score: 50 + raw.length };
-      if (raw.includes(t.name)) return { teamId: t.teamId, score: 40 };
-      return null;
-    })
-    .filter(Boolean)
-    .sort((a, b) => b.score - a.score);
-  return ranked[0]?.teamId ?? null;
-}
-
-/** 비고란 자책골: "청주 6번 박성민 24분 - OG" */
-function extractOwnGoalsFromNotes($, teams, homeTeamId, awayTeamId, resolvePlayer, matchDate) {
-  const text = $("body")
-    .text()
-    .replace(/비고/g, " ")
-    .replace(/\s+/g, " ");
-  const re =
-    /([가-힣A-Za-z0-9]+)\s+(\d+)번\s+([가-힣A-Za-z·]+)\s+(\d+)분\s*-\s*OG/g;
-  const goals = [];
-  const created = [];
-  let match;
-  while ((match = re.exec(text)) !== null) {
-    const [, teamLabel, shirt, name, minuteRaw] = match;
-    const scorerTeamId = resolveTeamIdByLabel(teamLabel, teams);
-    if (!scorerTeamId) continue;
-    const creditedTeamId =
-      scorerTeamId === homeTeamId
-        ? awayTeamId
-        : scorerTeamId === awayTeamId
-          ? homeTeamId
-          : null;
-    if (!creditedTeamId) continue;
-    const parsed = parseMinute(minuteRaw);
-    if (!parsed) continue;
-    const resolved = resolvePlayer(
-      scorerTeamId,
-      shirt,
-      name.trim(),
-      matchDate
-    );
-    if (resolved.created) created.push(resolved);
-    goals.push({
-      id: randomUUID(),
-      playerId: resolved.playerId,
-      teamId: creditedTeamId,
-      half: parsed.half,
-      minute: parsed.minute,
-      isOwnGoal: true
-    });
-  }
-  return { goals, created };
 }
 
 async function crawlGameRecord(
@@ -302,10 +189,9 @@ async function crawlGameRecord(
   });
 
   const $ = load(data);
-  const scores = $(".record_20")
-    .map((_, el) => Number($(el).text().trim()))
-    .get();
-  const score = { home: scores[0] || 0, away: scores[1] || 0 };
+  const meta = extractMatchMeta($);
+  const score = meta.score;
+  const remarks = extractRemarks($);
 
   const homeTable = $("table[width='499']").eq(0);
   const awayTable = $("table[width='499']").eq(1);
@@ -334,19 +220,36 @@ async function crawlGameRecord(
     matchDate
   );
 
-  const goals = [...home.goals, ...away.goals, ...notes.goals];
+  const cellGoals = mergeGoals([...home.goals, ...away.goals], notes.goals);
+  const remarkGoalCandidates = dedupeRemarkGoalsAgainstCellGoals(
+    extractRemarkGoalsFromSides(remarks, homeTeamId, awayTeamId),
+    cellGoals
+  );
+  const remarkCards = {
+    home: extractRemarkCards(remarks.home),
+    away: extractRemarkCards(remarks.away)
+  };
+  // Remark goals stay separate until player/team mapping is confirmed.
+  const goals = cellGoals;
   const goalTotal =
     goals.filter((g) => g.teamId === homeTeamId).length +
     goals.filter((g) => g.teamId === awayTeamId).length;
   if (goalTotal !== score.home + score.away) {
     console.warn(
-      `score/goals 불일치: score ${score.home}-${score.away}, goals ${goalTotal}`
+      `score/goals 불일치: score ${score.home}-${score.away}, goals ${goalTotal}` +
+        (remarkGoalCandidates.length
+          ? ` (비고 득점 후보 ${remarkGoalCandidates.length}건 별도 보관)`
+          : "")
     );
   }
 
   return {
     score,
     goals,
+    remarkGoalCandidates,
+    remarkCards,
+    remarks,
+    meta,
     createdPlayers: [...home.created, ...away.created, ...notes.created]
   };
 }
