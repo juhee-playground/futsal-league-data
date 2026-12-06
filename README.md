@@ -32,13 +32,14 @@ data/
 ## 스크립트
 
 ```bash
-node scripts/migration/migrate-all.mjs --dry-run
-node scripts/migration/migrate-all.mjs
-node scripts/validation/validate-all.mjs
+pnpm install
+pnpm validate
+pnpm build-index
+pnpm test:parser
 
 # 경기 기록 크롤 (로컬)
-cd scripts/sync-matches && pnpm install
-node sync-matches.js fk1 --write
+pnpm sync -- fk1 --write
+pnpm sync -- fk2 --write
 ```
 
 주간 자동 동기화: GitHub Actions `Sync Match Records` (매주 월요일 18:00 KST → `develop`)

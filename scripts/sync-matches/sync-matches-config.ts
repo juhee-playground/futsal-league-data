@@ -5,30 +5,34 @@
 
 export const SEASON_ID = "2026-2027";
 
-// 리그별 league_seq, league_type (futsal.or.kr 대회 상세에서 확인)
-export const LEAGUE_CONFIG = {
-  fk1: { league_seq: 116, league_type: 10 },
-  fk2: { league_seq: 117, league_type: 10 },
-  wk: { league_seq: null, league_type: null } // 26-27 WK 미설정
+export type TDivisionCode = "fk1" | "fk2" | "wk";
+
+export type TLeagueConfig = {
+  readonly league_seq: number | null;
+  readonly league_type: number | null;
 };
 
-// teamId → futsal.or.kr club_id 매핑
-export const TEAM_CLUB_IDS = {
-  // FK1 (2026-2027)
+export const LEAGUE_CONFIG: Record<TDivisionCode, TLeagueConfig> = {
+  fk1: { league_seq: 116, league_type: 10 },
+  fk2: { league_seq: 117, league_type: 10 },
+  wk: { league_seq: null, league_type: null },
+};
+
+/** teamId → futsal.or.kr club_id */
+export const TEAM_CLUB_IDS: Record<string, string> = {
   t_gangwon: "gwFSclub",
   t_goyang: "GoyangBulls",
   t_nowon: "fsseoul",
   t_eunpyeong: "eunpyeongfs",
   t_yongin: "yongintmt",
   t_hwaseong: "hwaseongFS",
-  // FK2 (2026-2027)
   t_gumi: "yesgumi",
   t_daegu: "daeguFS",
   t_gunsan: "gunsanfs",
   t_jecheon: "didfc",
   t_cheongju: "CHFS",
   t_incheon: "IncheonFS",
-  t_incheon_zd: "IncheonZD"
+  t_incheon_zd: "IncheonZD",
 };
 
 /**

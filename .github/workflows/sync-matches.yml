@@ -23,18 +23,16 @@ jobs:
         with:
           node-version: "20"
 
-      - name: Install sync dependencies
-        working-directory: scripts/sync-matches
+      - name: Install dependencies
         run: npm install
 
       - name: Crawl past SCHEDULED matches
-        working-directory: scripts/sync-matches
         run: |
-          node sync-matches.js fk1 --write
-          node sync-matches.js fk2 --write
+          npx tsx scripts/sync-matches/sync-matches.ts fk1 --write
+          npx tsx scripts/sync-matches/sync-matches.ts fk2 --write
 
       - name: Validate
-        run: node scripts/validation/validate-all.mjs
+        run: npx tsx scripts/validation/validate-all.ts
 
       - name: Commit and push if changed
         run: |

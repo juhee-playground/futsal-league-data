@@ -1,13 +1,15 @@
 import axios from "axios";
 import { load } from "cheerio";
-import { readFileSync, writeFileSync } from "fs";
-import { dirname, join } from "path";
-import { fileURLToPath } from "url";
+import { readFileSync, writeFileSync } from "node:fs";
+import { dirname, join } from "node:path";
+import { fileURLToPath } from "node:url";
+
 import {
   LEAGUE_CONFIG,
   SEASON_ID,
-  TEAM_CLUB_IDS
-} from "./sync-matches-config.js";
+  TEAM_CLUB_IDS,
+  type TDivisionCode,
+} from "./sync-matches-config.ts";
 import {
   dedupeRemarkGoalsAgainstCellGoals,
   extractGoals,
@@ -16,8 +18,11 @@ import {
   extractRemarkCards,
   extractRemarkGoalsFromSides,
   extractRemarks,
-  mergeGoals
-} from "./record-parser.js";
+  mergeGoals,
+  type TGoal,
+  type TResolvePlayer,
+  type TTeamHint,
+} from "./record-parser.ts";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "../..");
 const BASE_URL = "http://www.futsal.or.kr/gameLeagueRecord.action";
@@ -30,15 +35,36 @@ const REGS_PATH = join(
   "player_registrations.json"
 );
 
-function readJson(path) {
-  return JSON.parse(readFileSync(path, "utf-8"));
+type TPlayer = { id: string; name: string };
+type TRegistration = {
+  id: string;
+  seasonId: string;
+  playerId: string;
+  teamId: string;
+  shirtNumber: number | null;
+  startDate: string;
+  endDate: string | null;
+};
+type TMatch = {
+  id: string;
+  date: string;
+  status: string;
+  homeTeamId: string;
+  awayTeamId: string;
+  gameNumber?: number;
+  score?: { home: number; away: number };
+  goals?: TGoal[];
+};
+
+function readJson<T>(path: string): T {
+  return JSON.parse(readFileSync(path, "utf-8")) as T;
 }
 
-function writeJson(path, data) {
-  writeFileSync(path, JSON.stringify(data, null, 2) + "\n", "utf-8");
+function writeJson(path: string, data: unknown): void {
+  writeFileSync(path, `${JSON.stringify(data, null, 2)}\n`, "utf-8");
 }
 
-function nextPlayerId(players) {
+function nextPlayerId(players: TPlayer[]): string {
   const max = players.reduce((acc, p) => {
     const n = Number(String(p.id).replace(/^pl_/, ""));
     return Number.isFinite(n) && n > acc ? n : acc;
@@ -46,15 +72,29 @@ function nextPlayerId(players) {
   return `pl_${String(max + 1).padStart(4, "0")}`;
 }
 
-/**
- * matches.json에서 크롤 대상 목록 생성
- * @param {string} [division] - fk1, fk2, wk 중 하나. 생략 시 전체
- * @param {object} [opts] - matchIds, dateSet
- */
-function buildCrawlList(division, opts = {}) {
+function buildCrawlList(
+  division: TDivisionCode | null,
+  opts: { matchIds?: string[]; dateSet?: Set<string> } = {}
+): Array<{
+  url: string;
+  homeTeamId: string;
+  awayTeamId: string;
+  matchId: string;
+  matchDate: string;
+  division: TDivisionCode;
+}> {
   const { matchIds, dateSet } = opts;
-  const divisions = division ? [division] : ["fk1", "fk2", "wk"];
-  const games = [];
+  const divisions: TDivisionCode[] = division
+    ? [division]
+    : ["fk1", "fk2", "wk"];
+  const games: Array<{
+    url: string;
+    homeTeamId: string;
+    awayTeamId: string;
+    matchId: string;
+    matchDate: string;
+    division: TDivisionCode;
+  }> = [];
   const matchIdSet = matchIds?.length ? new Set(matchIds) : null;
 
   for (const div of divisions) {
@@ -62,9 +102,9 @@ function buildCrawlList(division, opts = {}) {
     if (!config?.league_seq || !config?.league_type) continue;
 
     const matchesPath = join(DATA_DIR, div, "matches.json");
-    let matches;
+    let matches: TMatch[];
     try {
-      matches = readJson(matchesPath);
+      matches = readJson<TMatch[]>(matchesPath);
     } catch {
       continue;
     }
@@ -77,14 +117,14 @@ function buildCrawlList(division, opts = {}) {
         if (!byMatchId && !byDate) continue;
       } else {
         const today = new Date().toISOString().slice(0, 10);
-        const datePassed = m.date && m.date <= today;
+        const datePassed = Boolean(m.date && m.date <= today);
         if (!datePassed || m.status !== "SCHEDULED") continue;
       }
 
       const club1 = TEAM_CLUB_IDS[m.homeTeamId];
       const club2 = TEAM_CLUB_IDS[m.awayTeamId];
       const gameNumber =
-        Number.isInteger(m.gameNumber) && m.gameNumber >= 1
+        Number.isInteger(m.gameNumber) && (m.gameNumber as number) >= 1
           ? m.gameNumber
           : null;
 
@@ -102,7 +142,7 @@ function buildCrawlList(division, opts = {}) {
         awayTeamId: m.awayTeamId,
         matchId: m.id,
         matchDate: m.date,
-        division: div
+        division: div,
       });
     }
   }
@@ -110,12 +150,12 @@ function buildCrawlList(division, opts = {}) {
   return games;
 }
 
-function createPlayerResolver(players, regs) {
+function createPlayerResolver(players: TPlayer[], regs: TRegistration[]) {
   const playerById = new Map(players.map((p) => [p.id, p]));
   const activeRegs = regs.filter((r) => r.endDate == null);
 
-  const byTeamShirt = new Map();
-  const byTeamName = new Map();
+  const byTeamShirt = new Map<string, string>();
+  const byTeamName = new Map<string, string>();
 
   for (const r of activeRegs) {
     const player = playerById.get(r.playerId);
@@ -124,7 +164,12 @@ function createPlayerResolver(players, regs) {
     byTeamName.set(`${r.teamId}#${player.name}`, r.playerId);
   }
 
-  const ensurePlayer = (teamId, shirtNumber, name, matchDate) => {
+  const ensurePlayer: TResolvePlayer = (
+    teamId,
+    shirtNumber,
+    name,
+    matchDate
+  ) => {
     const shirtKey = `${teamId}#${shirtNumber}`;
     const nameKey = `${teamId}#${name}`;
     const existing =
@@ -136,14 +181,14 @@ function createPlayerResolver(players, regs) {
     players.push(player);
     playerById.set(playerId, player);
 
-    const reg = {
+    const reg: TRegistration = {
       id: `pr_${playerId}_${SEASON_ID}_${teamId.replace(/^t_/, "")}`,
       seasonId: SEASON_ID,
       playerId,
       teamId,
       shirtNumber: Number(shirtNumber) || null,
       startDate: matchDate,
-      endDate: null
+      endDate: null,
     };
     regs.push(reg);
     byTeamShirt.set(shirtKey, playerId);
@@ -155,37 +200,34 @@ function createPlayerResolver(players, regs) {
   return { ensurePlayer, players, regs };
 }
 
-function loadTeamNameHints() {
-  const path = join(
-    ROOT,
-    "data/seasons",
-    SEASON_ID,
-    "team_seasons.json"
-  );
+function loadTeamNameHints(): TTeamHint[] {
+  const path = join(ROOT, "data/seasons", SEASON_ID, "team_seasons.json");
   try {
-    return readJson(path).map((t) => ({
-      teamId: t.teamId,
-      name: t.name
-    }));
+    return readJson<Array<{ teamId: string; name: string }>>(path).map(
+      (t) => ({
+        teamId: t.teamId,
+        name: t.name,
+      })
+    );
   } catch {
     return [];
   }
 }
 
 async function crawlGameRecord(
-  url,
-  homeTeamId,
-  awayTeamId,
-  resolvePlayer,
-  matchDate,
-  teams
+  url: string,
+  homeTeamId: string,
+  awayTeamId: string,
+  resolvePlayer: TResolvePlayer,
+  matchDate: string,
+  teams: TTeamHint[]
 ) {
-  const { data } = await axios.get(url, {
+  const { data } = await axios.get<string>(url, {
     headers: {
       "User-Agent":
         "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36",
-      Referer: "http://www.futsal.or.kr"
-    }
+      Referer: "http://www.futsal.or.kr",
+    },
   });
 
   const $ = load(data);
@@ -227,9 +269,8 @@ async function crawlGameRecord(
   );
   const remarkCards = {
     home: extractRemarkCards(remarks.home),
-    away: extractRemarkCards(remarks.away)
+    away: extractRemarkCards(remarks.away),
   };
-  // Remark goals stay separate until player/team mapping is confirmed.
   const goals = cellGoals;
   const goalTotal =
     goals.filter((g) => g.teamId === homeTeamId).length +
@@ -250,15 +291,15 @@ async function crawlGameRecord(
     remarkCards,
     remarks,
     meta,
-    createdPlayers: [...home.created, ...away.created, ...notes.created]
+    createdPlayers: [...home.created, ...away.created, ...notes.created],
   };
 }
 
-function delay(ms) {
+function delay(ms: number): Promise<void> {
   return new Promise((r) => setTimeout(r, ms));
 }
 
-async function main() {
+async function main(): Promise<void> {
   const args = process.argv.slice(2);
   const dateIdx = args.indexOf("--date");
   const dateArg = dateIdx >= 0 ? args[dateIdx + 1] : null;
@@ -268,12 +309,12 @@ async function main() {
     ? new Set(dateArg.split(",").map((d) => d.trim()))
     : null;
 
-  let matchIds = [];
+  let matchIds: string[] = [];
   if (idsArg && idsArg.startsWith("[") && idsArg.endsWith("]")) {
     try {
-      const parsed = JSON.parse(idsArg);
+      const parsed: unknown = JSON.parse(idsArg);
       matchIds = Array.isArray(parsed)
-        ? parsed.filter((id) => typeof id === "string")
+        ? parsed.filter((id): id is string => typeof id === "string")
         : [];
     } catch {
       const inner = idsArg.slice(1, -1).trim();
@@ -295,16 +336,18 @@ async function main() {
       a !== "--write" &&
       !a.startsWith("--")
   );
-  const division = filtered[0]?.match(/^fk[12]|wk$/) ? filtered[0] : null;
+  const division = filtered[0]?.match(/^fk[12]|wk$/)
+    ? (filtered[0] as TDivisionCode)
+    : null;
   if (!matchIds.length) {
     matchIds = filtered.filter((a) => a.startsWith("m_"));
   }
   const opts = {
-    ...(matchIds.length && { matchIds }),
-    ...(dateSet?.size && { dateSet })
+    ...(matchIds.length ? { matchIds } : {}),
+    ...(dateSet?.size ? { dateSet } : {}),
   };
   const games = buildCrawlList(
-    division || null,
+    division,
     Object.keys(opts).length ? opts : undefined
   );
 
@@ -312,12 +355,15 @@ async function main() {
     `시즌 ${SEASON_ID} | 크롤 대상: ${games.length}경기 (${division || "전체"})${writeBack ? " [--write]" : ""}\n`
   );
 
-  const players = readJson(MASTERS_PLAYERS_PATH);
-  const regs = readJson(REGS_PATH);
+  const players = readJson<TPlayer[]>(MASTERS_PLAYERS_PATH);
+  const regs = readJson<TRegistration[]>(REGS_PATH);
   const teams = loadTeamNameHints();
   const { ensurePlayer } = createPlayerResolver(players, regs);
 
-  const updatesByDiv = {};
+  const updatesByDiv: Record<
+    string,
+    Array<{ matchId: string; score: TMatch["score"]; goals: TGoal[] }>
+  > = {};
   let createdCount = 0;
 
   for (const game of games) {
@@ -345,13 +391,12 @@ async function main() {
           {
             matchId: game.matchId,
             score: result.score,
-            goals: result.goals.length
+            goals: result.goals.length,
           },
           null,
           2
         )
       );
-      // 기록지 미업로드(0-0·골 없음)는 반영하지 않음 → 다음 월요일 재시도
       const isEmptyRecord =
         result.score.home === 0 &&
         result.score.away === 0 &&
@@ -366,11 +411,12 @@ async function main() {
         updatesByDiv[div].push({
           matchId: game.matchId,
           score: result.score,
-          goals: result.goals
+          goals: result.goals,
         });
       }
     } catch (err) {
-      console.error(`실패: ${err.message}`);
+      const message = err instanceof Error ? err.message : String(err);
+      console.error(`실패: ${message}`);
     }
     await delay(500);
   }
@@ -378,7 +424,7 @@ async function main() {
   if (writeBack && Object.keys(updatesByDiv).length > 0) {
     for (const [div, updates] of Object.entries(updatesByDiv)) {
       const matchesPath = join(DATA_DIR, div, "matches.json");
-      const matches = readJson(matchesPath);
+      const matches = readJson<TMatch[]>(matchesPath);
       const idToUpdate = new Map(updates.map((u) => [u.matchId, u]));
       for (const m of matches) {
         const u = idToUpdate.get(m.id);
