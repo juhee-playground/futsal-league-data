@@ -37,9 +37,9 @@ data/
     2026-2027/
       season.json
       team_seasons.json
-      player_registrations.json   # 1R 기록지 기반 초안 (미출전 팀 로스터 미완)
-      division/fk1/matches.json   # 45경기
-      division/fk2/matches.json   # 42경기
+      player_registrations.json   # 1~2R 기록지 기반 (미출전 팀 로스터 미완)
+      division/fk1/matches.json   # 45경기 (1~2R FINISHED)
+      division/fk2/matches.json   # 42경기 (1~2R FINISHED)
 ```
 
 ---
@@ -68,6 +68,14 @@ data/
 
 - `divisionId` 없음 → `team_seasons`로 유도
 - 이적: 기존 `endDate` 종료 + 새 row
+
+### `matches.json`
+
+- `id`: 전역 순차 ID (`m_1`, `m_2`, …). 시즌·Division 전체 고유. 제로 패딩 없음
+- `gameNumber`: 외부 수집용 경기 번호 (id와 분리)
+- 발급 카운터: `masters/match-id-seq.json`
+- 위치 인덱스: `masters/matches-index.json` (`id` → `seasonId`+`divisionId`)
+- 구 ID 매핑: `migrations/match-id-map.json` (`seasonId`+`divisionId`+`oldId`)
 
 ### `matches.json` goals
 
@@ -108,9 +116,13 @@ data/
 node scripts/migration/migrate-all.mjs --dry-run
 node scripts/migration/migrate-all.mjs
 node scripts/validation/validate-all.mjs
+
+cd scripts/sync-matches && pnpm install
+node sync-matches.js fk1 --write   # 날짜 지난 SCHEDULED 크롤
 ```
 
-백업: `backups/` (gitignore)
+백업: `backups/` (gitignore)  
+자동 동기화: `.github/workflows/sync-matches.yml` (월요일 18:00 KST)
 
 ---
 
@@ -118,4 +130,5 @@ node scripts/validation/validate-all.mjs
 
 - [ADMIN_DATA_FORMAT.md](./ADMIN_DATA_FORMAT.md)
 - [MIGRATION_PLAN.md](./MIGRATION_PLAN.md)
+- [MIGRATION_RESULT.md](./MIGRATION_RESULT.md)
 - [TODO.md](./TODO.md)

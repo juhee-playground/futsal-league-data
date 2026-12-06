@@ -1,6 +1,7 @@
 [
   {
     "id": "m_45",
+    "gameNumber": 45,
     "round": 15,
     "date": "2026-03-29",
     "time": "14:00",
@@ -90,6 +91,7 @@
   },
   {
     "id": "m_43",
+    "gameNumber": 43,
     "round": 15,
     "date": "2026-03-28",
     "time": "13:00",
@@ -203,6 +205,7 @@
   },
   {
     "id": "m_44",
+    "gameNumber": 44,
     "round": 15,
     "date": "2026-03-28",
     "time": "17:00",
@@ -236,6 +239,7 @@
   },
   {
     "id": "m_41",
+    "gameNumber": 41,
     "round": 14,
     "date": "2026-03-22",
     "time": "14:00",
@@ -293,6 +297,7 @@
   },
   {
     "id": "m_42",
+    "gameNumber": 42,
     "round": 14,
     "date": "2026-03-22",
     "time": "15:00",
@@ -438,6 +443,7 @@
   },
   {
     "id": "m_40",
+    "gameNumber": 40,
     "round": 14,
     "date": "2026-03-21",
     "time": "17:00",
@@ -448,7 +454,7 @@
     "youtube_url": "",
     "goals": [
       {
-        "id": "9f2d496f-a283-4cba-aa46-63e6648fe010",
+        "id": "e8dded10-9b6d-42b4-aa75-d6208d3967ff",
         "playerId": "pl_0217",
         "teamId": "t_gyeonggi",
         "half": 2,
@@ -456,7 +462,7 @@
         "isOwnGoal": false
       },
       {
-        "id": "f6cb188e-c5b7-4947-aa10-20ae662cab89",
+        "id": "b9d0a8c7-6cb7-4245-83af-a61c272c0597",
         "playerId": "pl_0205",
         "teamId": "t_gyeonggi",
         "half": 2,
@@ -464,7 +470,7 @@
         "isOwnGoal": false
       },
       {
-        "id": "3163e80b-6e4c-44a0-a430-49b6594059df",
+        "id": "69303e2e-205e-4a54-bc6f-82786c241e18",
         "playerId": "pl_0207",
         "teamId": "t_gyeonggi",
         "half": 1,
@@ -472,7 +478,7 @@
         "isOwnGoal": false
       },
       {
-        "id": "421f44ce-14f1-4471-b685-f5579019b0e4",
+        "id": "ce9d2e47-58ee-4ffa-8bb0-ded2952a8c34",
         "playerId": "pl_0213",
         "teamId": "t_gyeonggi",
         "half": 1,
@@ -480,7 +486,7 @@
         "isOwnGoal": false
       },
       {
-        "id": "77d4a693-d3cb-43fa-a4e2-c895e544232f",
+        "id": "cb49541b-a89e-4ada-911a-7262cbf1ce82",
         "playerId": "pl_0202",
         "teamId": "t_gyeonggi",
         "half": 1,
@@ -488,7 +494,7 @@
         "isOwnGoal": false
       },
       {
-        "id": "cc0f7d20-d5aa-43a8-9345-61c69d122b6c",
+        "id": "20bf54b9-fcf6-4e17-92b7-6c6ff9bb5d23",
         "playerId": "pl_0202",
         "teamId": "t_gyeonggi",
         "half": 2,
@@ -496,7 +502,7 @@
         "isOwnGoal": false
       },
       {
-        "id": "c1de28a7-aee8-4a77-a45b-93ae4d6bbe50",
+        "id": "f3604896-d79e-46e9-82ec-f1ccd2df5f52",
         "playerId": "pl_0203",
         "teamId": "t_gyeonggi",
         "half": 1,
@@ -504,7 +510,7 @@
         "isOwnGoal": false
       },
       {
-        "id": "ba9340a3-9ba8-4dae-9984-c5f569cb0998",
+        "id": "a72deda1-af64-46d6-88f4-78f68b3f3be0",
         "playerId": "pl_0206",
         "teamId": "t_gyeonggi",
         "half": 1,
@@ -512,12 +518,20 @@
         "isOwnGoal": false
       },
       {
-        "id": "77c5b90f-8023-4da4-bcb9-6647eb0d0655",
+        "id": "d802d303-bdce-4260-baae-3348e7b88d61",
         "playerId": "pl_0074",
         "teamId": "t_eunpyeong",
         "half": 2,
         "minute": 13,
         "isOwnGoal": false
+      },
+      {
+        "id": "9069836b-1b45-4c33-a1aa-e8971bfa9734",
+        "playerId": "pl_0082",
+        "teamId": "t_gyeonggi",
+        "half": 1,
+        "minute": 19,
+        "isOwnGoal": true
       }
     ],
     "score": {
@@ -527,6 +541,7 @@
   },
   {
     "id": "m_38",
+    "gameNumber": 38,
     "round": 13,
     "date": "2026-03-15",
     "time": "14:00",
@@ -608,6 +623,7 @@
   },
   {
     "id": "m_39",
+    "gameNumber": 39,
     "round": 13,
     "date": "2026-03-15",
     "time": "14:00",
@@ -681,6 +697,7 @@
   },
   {
     "id": "m_37",
+    "gameNumber": 37,
     "round": 13,
     "date": "2026-03-14",
     "time": "13:00",
@@ -770,6 +787,7 @@
   },
   {
     "id": "m_35",
+    "gameNumber": 35,
     "round": 12,
     "date": "2026-03-08",
     "time": "14:00",
@@ -780,7 +798,7 @@
     "youtube_url": "",
     "goals": [
       {
-        "id": "f696f333-90c5-4378-ad5d-0a12b13c98ea",
+        "id": "cca9cec2-0210-41e1-8784-e788e185a33d",
         "playerId": "pl_0340",
         "teamId": "t_nowon",
         "half": 2,
@@ -788,7 +806,7 @@
         "isOwnGoal": false
       },
       {
-        "id": "123bd109-c3cc-4be4-9e24-7121650e4051",
+        "id": "b0537d56-ba85-45af-9341-dc4f269faa5e",
         "playerId": "pl_0344",
         "teamId": "t_nowon",
         "half": 1,
@@ -796,7 +814,7 @@
         "isOwnGoal": false
       },
       {
-        "id": "b830301d-1629-4e60-8bb7-2667bf371c88",
+        "id": "faf016ec-4035-4609-afdd-288c95c8d77a",
         "playerId": "pl_0351",
         "teamId": "t_nowon",
         "half": 2,
@@ -804,7 +822,7 @@
         "isOwnGoal": false
       },
       {
-        "id": "e57d8c27-b404-40d2-9b97-7a089c551870",
+        "id": "25e89c03-c9c4-4a52-a812-664d3e9cd774",
         "playerId": "pl_0339",
         "teamId": "t_nowon",
         "half": 1,
@@ -812,7 +830,7 @@
         "isOwnGoal": false
       },
       {
-        "id": "f45656b9-af28-4a2e-a91a-96c63578ab0a",
+        "id": "b6977f61-0bd3-4f22-8e47-d61bb19422a6",
         "playerId": "pl_0339",
         "teamId": "t_nowon",
         "half": 1,
@@ -820,7 +838,7 @@
         "isOwnGoal": false
       },
       {
-        "id": "e2eebb06-ab6b-4a4d-8973-1f802c325851",
+        "id": "5b83047b-0d28-49d1-a0e9-4110233b1ad9",
         "playerId": "pl_0339",
         "teamId": "t_nowon",
         "half": 2,
@@ -828,7 +846,7 @@
         "isOwnGoal": false
       },
       {
-        "id": "5285c67e-fb16-4c09-a042-d8efde888f35",
+        "id": "d48c8dcd-088a-4ae9-9bf6-ac1bcfd9a0a1",
         "playerId": "pl_0342",
         "teamId": "t_nowon",
         "half": 2,
@@ -836,7 +854,15 @@
         "isOwnGoal": false
       },
       {
-        "id": "72ab5f76-8928-444d-95c6-86a93a6178b8",
+        "id": "5e746ebc-ba95-4c37-91d6-033210ba09de",
+        "playerId": "pl_0056",
+        "teamId": "t_nowon",
+        "half": 1,
+        "minute": 1,
+        "isOwnGoal": true
+      },
+      {
+        "id": "0d6ed79c-dc3a-40fa-9f14-aec8aa302ef8",
         "playerId": "pl_0074",
         "teamId": "t_eunpyeong",
         "half": 2,
@@ -844,7 +870,7 @@
         "isOwnGoal": false
       },
       {
-        "id": "fbb68740-4009-4bad-bc65-3bc590f5459e",
+        "id": "237c1d3a-fcb8-4ff0-8232-26414f7dce1f",
         "playerId": "pl_0058",
         "teamId": "t_eunpyeong",
         "half": 1,
@@ -859,6 +885,7 @@
   },
   {
     "id": "m_36",
+    "gameNumber": 36,
     "round": 12,
     "date": "2026-03-08",
     "time": "15:00",
@@ -924,6 +951,7 @@
   },
   {
     "id": "m_34",
+    "gameNumber": 34,
     "round": 12,
     "date": "2026-03-07",
     "time": "16:00",
@@ -934,7 +962,7 @@
     "youtube_url": "",
     "goals": [
       {
-        "id": "a94495f8-d228-48c8-b815-1ca337b5de41",
+        "id": "5fde4813-ebf3-4601-870e-58ca37444c4c",
         "playerId": "pl_0288",
         "teamId": "t_jeonju",
         "half": 2,
@@ -942,7 +970,7 @@
         "isOwnGoal": false
       },
       {
-        "id": "085276cc-9dca-485c-9d86-977a71aabc3f",
+        "id": "545b3b3d-25b3-4eb9-aacc-e5c487d753e1",
         "playerId": "pl_0276",
         "teamId": "t_jeonju",
         "half": 1,
@@ -950,7 +978,7 @@
         "isOwnGoal": false
       },
       {
-        "id": "d726c9b1-5f38-42f2-948e-748b4d2df166",
+        "id": "b16da4b7-32aa-44c0-ab0e-3a4ff02a9b83",
         "playerId": "pl_0278",
         "teamId": "t_jeonju",
         "half": 2,
@@ -958,7 +986,7 @@
         "isOwnGoal": false
       },
       {
-        "id": "6dfe59ea-6c31-4555-8d36-283670d7371d",
+        "id": "84b40ae4-5b58-46c8-b376-ac3547b3bfc4",
         "playerId": "pl_0292",
         "teamId": "t_jeonju",
         "half": 2,
@@ -966,7 +994,7 @@
         "isOwnGoal": false
       },
       {
-        "id": "95f30296-061c-4391-922e-4bdd7bc68718",
+        "id": "63d6717f-b5aa-4474-83aa-7e777b11428b",
         "playerId": "pl_0291",
         "teamId": "t_jeonju",
         "half": 1,
@@ -974,7 +1002,7 @@
         "isOwnGoal": false
       },
       {
-        "id": "b8a43042-6e1d-4f41-951f-1c2a3bb05d20",
+        "id": "7fe51391-d7d5-4552-9a1f-b2c88770fb0e",
         "playerId": "pl_0291",
         "teamId": "t_jeonju",
         "half": 2,
@@ -982,7 +1010,7 @@
         "isOwnGoal": false
       },
       {
-        "id": "eed930ee-9a9b-4994-9aa3-914ed218c505",
+        "id": "49133ea7-5357-4e2d-8ad1-eb54093ed258",
         "playerId": "pl_0277",
         "teamId": "t_jeonju",
         "half": 2,
@@ -990,7 +1018,7 @@
         "isOwnGoal": false
       },
       {
-        "id": "fa596b3d-e060-4677-a5d6-3c905ab04368",
+        "id": "af08f784-995a-4171-9592-97a7af351c18",
         "playerId": "pl_0086",
         "teamId": "t_gangwon",
         "half": 1,
@@ -998,7 +1026,7 @@
         "isOwnGoal": false
       },
       {
-        "id": "50e48277-d590-4be1-b38b-c6f5d34e456b",
+        "id": "0ce56eac-5765-42e4-a703-2b6aea2adbe8",
         "playerId": "pl_0092",
         "teamId": "t_gangwon",
         "half": 2,
@@ -1006,12 +1034,20 @@
         "isOwnGoal": false
       },
       {
-        "id": "5d96e0a8-7c5d-4596-bc57-20486dca772e",
+        "id": "c8809f70-17d7-449c-88c4-b5d6e8750b46",
         "playerId": "pl_0091",
         "teamId": "t_gangwon",
         "half": 2,
         "minute": 10,
         "isOwnGoal": false
+      },
+      {
+        "id": "7d4662a6-a11d-4049-9cee-129042ddad2d",
+        "playerId": "pl_0093",
+        "teamId": "t_jeonju",
+        "half": 1,
+        "minute": 4,
+        "isOwnGoal": true
       }
     ],
     "score": {
@@ -1021,6 +1057,7 @@
   },
   {
     "id": "m_33",
+    "gameNumber": 33,
     "round": 11,
     "date": "2026-03-01",
     "time": "14:00",
@@ -1062,6 +1099,7 @@
   },
   {
     "id": "m_31",
+    "gameNumber": 31,
     "round": 11,
     "date": "2026-02-28",
     "time": "13:00",
@@ -1143,6 +1181,7 @@
   },
   {
     "id": "m_32",
+    "gameNumber": 32,
     "round": 11,
     "date": "2026-02-28",
     "time": "16:00",
@@ -1200,6 +1239,7 @@
   },
   {
     "id": "m_30",
+    "gameNumber": 30,
     "round": 10,
     "date": "2026-02-22",
     "time": "15:00",
@@ -1265,6 +1305,7 @@
   },
   {
     "id": "m_28",
+    "gameNumber": 28,
     "round": 10,
     "date": "2026-02-21",
     "time": "16:00",
@@ -1277,10 +1318,13 @@
     "score": {
       "home": 0,
       "away": 3
-    }
+    },
+    "resultType": "forfeit",
+    "forfeitReason": "홈팀 몰수패"
   },
   {
     "id": "m_29",
+    "gameNumber": 29,
     "round": 10,
     "date": "2026-02-21",
     "time": "18:00",
@@ -1354,6 +1398,7 @@
   },
   {
     "id": "m_26",
+    "gameNumber": 26,
     "seasonId": "2025-2026",
     "round": 9,
     "date": "2026-02-08",
@@ -1402,6 +1447,7 @@
   },
   {
     "id": "m_27",
+    "gameNumber": 27,
     "round": 9,
     "date": "2026-02-08",
     "time": "15:00",
@@ -1459,6 +1505,7 @@
   },
   {
     "id": "m_25",
+    "gameNumber": 25,
     "seasonId": "2025-2026",
     "round": 9,
     "date": "2026-02-07",
@@ -1603,6 +1650,7 @@
   },
   {
     "id": "m_22",
+    "gameNumber": 22,
     "round": 8,
     "date": "2026-01-11",
     "time": "11:00",
@@ -1652,6 +1700,7 @@
   },
   {
     "id": "m_23",
+    "gameNumber": 23,
     "round": 8,
     "date": "2026-01-11",
     "time": "14:00",
@@ -1733,6 +1782,7 @@
   },
   {
     "id": "m_24",
+    "gameNumber": 24,
     "round": 8,
     "date": "2026-01-11",
     "time": "17:00",
@@ -1814,6 +1864,7 @@
   },
   {
     "id": "m_19",
+    "gameNumber": 19,
     "seasonId": "2025-2026",
     "round": 7,
     "date": "2026-01-10",
@@ -1870,6 +1921,7 @@
   },
   {
     "id": "m_20",
+    "gameNumber": 20,
     "seasonId": "2025-2026",
     "round": 7,
     "date": "2026-01-10",
@@ -1958,6 +2010,7 @@
   },
   {
     "id": "m_21",
+    "gameNumber": 21,
     "seasonId": "2025-2026",
     "round": 7,
     "date": "2026-01-10",
@@ -2030,6 +2083,7 @@
   },
   {
     "id": "m_17",
+    "gameNumber": 17,
     "round": 4,
     "date": "2025-12-28",
     "time": "19:00",
@@ -2103,6 +2157,7 @@
   },
   {
     "id": "m_18",
+    "gameNumber": 18,
     "round": 3,
     "date": "2025-12-28",
     "time": "15:00",
@@ -2184,6 +2239,7 @@
   },
   {
     "id": "m_16",
+    "gameNumber": 16,
     "round": 1,
     "date": "2025-12-25",
     "time": "14:00",
@@ -2249,6 +2305,7 @@
   },
   {
     "id": "m_13",
+    "gameNumber": 13,
     "round": 6,
     "date": "2025-12-21",
     "time": "14:00",
@@ -2314,6 +2371,7 @@
   },
   {
     "id": "m_14",
+    "gameNumber": 14,
     "round": 6,
     "date": "2025-12-21",
     "time": "15:00",
@@ -2419,6 +2477,7 @@
   },
   {
     "id": "m_15",
+    "gameNumber": 15,
     "round": 6,
     "date": "2025-12-21",
     "time": "16:00",
@@ -2492,6 +2551,7 @@
   },
   {
     "id": "m_10",
+    "gameNumber": 10,
     "round": 5,
     "date": "2025-12-14",
     "time": "13:00",
@@ -2533,6 +2593,7 @@
   },
   {
     "id": "m_11",
+    "gameNumber": 11,
     "round": 5,
     "date": "2025-12-14",
     "time": "14:00",
@@ -2566,6 +2627,7 @@
   },
   {
     "id": "m_12",
+    "gameNumber": 12,
     "round": 5,
     "date": "2025-12-14",
     "time": "15:00",
@@ -2630,7 +2692,8 @@
     ]
   },
   {
-    "id": "m_09",
+    "id": "m_9",
+    "gameNumber": 9,
     "round": 4,
     "date": "2025-12-07",
     "time": "13:00",
@@ -2711,7 +2774,8 @@
     ]
   },
   {
-    "id": "m_08",
+    "id": "m_8",
+    "gameNumber": 8,
     "round": 4,
     "date": "2025-12-06",
     "time": "16:00",
@@ -2824,7 +2888,8 @@
     ]
   },
   {
-    "id": "m_06",
+    "id": "m_6",
+    "gameNumber": 6,
     "round": 3,
     "date": "2025-11-29",
     "time": "16:00",
@@ -2865,7 +2930,8 @@
     ]
   },
   {
-    "id": "m_07",
+    "id": "m_7",
+    "gameNumber": 7,
     "round": 3,
     "date": "2025-11-29",
     "time": "17:00",
@@ -2930,7 +2996,8 @@
     ]
   },
   {
-    "id": "m_04",
+    "id": "m_4",
+    "gameNumber": 4,
     "round": 2,
     "date": "2025-11-23",
     "time": "13:00",
@@ -3011,7 +3078,8 @@
     ]
   },
   {
-    "id": "m_05",
+    "id": "m_5",
+    "gameNumber": 5,
     "round": 2,
     "date": "2025-11-23",
     "time": "14:00",
@@ -3076,7 +3144,8 @@
     ]
   },
   {
-    "id": "m_03",
+    "id": "m_3",
+    "gameNumber": 3,
     "round": 2,
     "date": "2025-11-22",
     "time": "17:00",
@@ -3141,7 +3210,8 @@
     ]
   },
   {
-    "id": "m_01",
+    "id": "m_1",
+    "gameNumber": 1,
     "round": 1,
     "date": "2025-11-15",
     "time": "15:00",
@@ -3214,7 +3284,8 @@
     ]
   },
   {
-    "id": "m_02",
+    "id": "m_2",
+    "gameNumber": 2,
     "round": 1,
     "date": "2025-11-15",
     "time": "17:00",

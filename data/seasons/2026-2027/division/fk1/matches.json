@@ -1,6 +1,7 @@
 [
   {
-    "id": "m_01",
+    "id": "m_122",
+    "gameNumber": 1,
     "round": 1,
     "date": "2026-11-15",
     "time": "14:00",
@@ -73,7 +74,8 @@
     }
   },
   {
-    "id": "m_02",
+    "id": "m_123",
+    "gameNumber": 2,
     "round": 1,
     "date": "2026-11-15",
     "time": "15:00",
@@ -122,7 +124,8 @@
     }
   },
   {
-    "id": "m_03",
+    "id": "m_124",
+    "gameNumber": 3,
     "round": 1,
     "date": "2026-11-15",
     "time": "20:30",
@@ -195,7 +198,8 @@
     }
   },
   {
-    "id": "m_04",
+    "id": "m_125",
+    "gameNumber": 4,
     "round": 2,
     "date": "2026-11-21",
     "time": "14:00",
@@ -228,7 +232,8 @@
     }
   },
   {
-    "id": "m_05",
+    "id": "m_126",
+    "gameNumber": 5,
     "round": 2,
     "date": "2026-11-21",
     "time": "14:00",
@@ -301,7 +306,8 @@
     }
   },
   {
-    "id": "m_06",
+    "id": "m_127",
+    "gameNumber": 6,
     "round": 2,
     "date": "2026-11-21",
     "time": "19:30",
@@ -374,39 +380,108 @@
     }
   },
   {
-    "id": "m_07",
+    "id": "m_128",
+    "gameNumber": 7,
     "round": 3,
     "date": "2026-11-28",
     "time": "16:00",
     "place": "파주NFC",
     "homeTeamId": "t_hwaseong",
     "awayTeamId": "t_gangwon",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "youtube_url": "",
-    "goals": [],
+    "goals": [
+      {
+        "id": "fa602d7e-c6c4-4aad-8a0f-754108b8418d",
+        "playerId": "pl_0258",
+        "teamId": "t_gangwon",
+        "half": 2,
+        "minute": 13,
+        "isOwnGoal": false
+      },
+      {
+        "id": "4d29ca77-99a9-451c-900c-f4955182ca89",
+        "playerId": "pl_0089",
+        "teamId": "t_gangwon",
+        "half": 1,
+        "minute": 5,
+        "isOwnGoal": false
+      },
+      {
+        "id": "d6fd869a-b47e-4251-9df0-58dea221b79a",
+        "playerId": "pl_0124",
+        "teamId": "t_gangwon",
+        "half": 1,
+        "minute": 16,
+        "isOwnGoal": false
+      },
+      {
+        "id": "c5b5163f-898b-4f19-a2e1-352a461770f5",
+        "playerId": "pl_0124",
+        "teamId": "t_gangwon",
+        "half": 1,
+        "minute": 19,
+        "isOwnGoal": false
+      },
+      {
+        "id": "ef7fe0e3-a40c-4087-b7ca-85d529831847",
+        "playerId": "pl_0367",
+        "teamId": "t_gangwon",
+        "half": 2,
+        "minute": 18,
+        "isOwnGoal": false
+      }
+    ],
     "score": {
       "home": 0,
-      "away": 0
+      "away": 5
     }
   },
   {
-    "id": "m_08",
+    "id": "m_129",
+    "gameNumber": 8,
     "round": 3,
     "date": "2026-11-29",
     "time": "14:00",
     "place": "파주NFC",
     "homeTeamId": "t_nowon",
     "awayTeamId": "t_yongin",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "youtube_url": "",
-    "goals": [],
+    "goals": [
+      {
+        "id": "af38ebb2-6463-4054-9fbc-e9eaf26de7d2",
+        "playerId": "pl_0098",
+        "teamId": "t_nowon",
+        "half": 2,
+        "minute": 20,
+        "isOwnGoal": false
+      },
+      {
+        "id": "eab47de5-1c89-476a-9d94-35fcd5540c2e",
+        "playerId": "pl_0341",
+        "teamId": "t_nowon",
+        "half": 1,
+        "minute": 7,
+        "isOwnGoal": false
+      },
+      {
+        "id": "5df7041b-149c-4e28-b03d-4777ef5034ec",
+        "playerId": "pl_0370",
+        "teamId": "t_yongin",
+        "half": 1,
+        "minute": 13,
+        "isOwnGoal": false
+      }
+    ],
     "score": {
-      "home": 0,
-      "away": 0
+      "home": 2,
+      "away": 1
     }
   },
   {
-    "id": "m_10",
+    "id": "m_131",
+    "gameNumber": 10,
     "round": 4,
     "date": "2026-12-05",
     "time": "14:00",
@@ -422,7 +497,8 @@
     }
   },
   {
-    "id": "m_11",
+    "id": "m_132",
+    "gameNumber": 11,
     "round": 4,
     "date": "2026-12-06",
     "time": "14:00",
@@ -438,7 +514,8 @@
     }
   },
   {
-    "id": "m_12",
+    "id": "m_133",
+    "gameNumber": 12,
     "round": 4,
     "date": "2026-12-06",
     "time": "20:30",
@@ -454,7 +531,8 @@
     }
   },
   {
-    "id": "m_13",
+    "id": "m_134",
+    "gameNumber": 13,
     "round": 5,
     "date": "2026-12-12",
     "time": "14:00",
@@ -470,7 +548,8 @@
     }
   },
   {
-    "id": "m_14",
+    "id": "m_135",
+    "gameNumber": 14,
     "round": 5,
     "date": "2026-12-13",
     "time": "11:00",
@@ -486,7 +565,8 @@
     }
   },
   {
-    "id": "m_15",
+    "id": "m_136",
+    "gameNumber": 15,
     "round": 5,
     "date": "2026-12-13",
     "time": "13:00",
@@ -502,7 +582,8 @@
     }
   },
   {
-    "id": "m_16",
+    "id": "m_137",
+    "gameNumber": 16,
     "round": 6,
     "date": "2026-12-19",
     "time": "14:00",
@@ -518,7 +599,8 @@
     }
   },
   {
-    "id": "m_17",
+    "id": "m_138",
+    "gameNumber": 17,
     "round": 6,
     "date": "2026-12-19",
     "time": "14:00",
@@ -534,7 +616,8 @@
     }
   },
   {
-    "id": "m_18",
+    "id": "m_139",
+    "gameNumber": 18,
     "round": 6,
     "date": "2026-12-19",
     "time": "16:00",
@@ -550,7 +633,8 @@
     }
   },
   {
-    "id": "m_09",
+    "id": "m_130",
+    "gameNumber": 9,
     "round": 3,
     "date": "2026-12-26",
     "time": "14:00",
@@ -566,7 +650,8 @@
     }
   },
   {
-    "id": "m_19",
+    "id": "m_140",
+    "gameNumber": 19,
     "round": 7,
     "date": "2027-01-16",
     "time": "11:00",
@@ -582,7 +667,8 @@
     }
   },
   {
-    "id": "m_20",
+    "id": "m_141",
+    "gameNumber": 20,
     "round": 7,
     "date": "2027-01-16",
     "time": "14:00",
@@ -598,7 +684,8 @@
     }
   },
   {
-    "id": "m_21",
+    "id": "m_142",
+    "gameNumber": 21,
     "round": 7,
     "date": "2027-01-16",
     "time": "17:00",
@@ -614,7 +701,8 @@
     }
   },
   {
-    "id": "m_22",
+    "id": "m_143",
+    "gameNumber": 22,
     "round": 8,
     "date": "2027-01-17",
     "time": "11:00",
@@ -630,7 +718,8 @@
     }
   },
   {
-    "id": "m_23",
+    "id": "m_144",
+    "gameNumber": 23,
     "round": 8,
     "date": "2027-01-17",
     "time": "14:00",
@@ -646,7 +735,8 @@
     }
   },
   {
-    "id": "m_24",
+    "id": "m_145",
+    "gameNumber": 24,
     "round": 8,
     "date": "2027-01-17",
     "time": "17:00",
@@ -662,7 +752,8 @@
     }
   },
   {
-    "id": "m_25",
+    "id": "m_146",
+    "gameNumber": 25,
     "round": 9,
     "date": "2027-02-13",
     "time": "18:00",
@@ -678,7 +769,8 @@
     }
   },
   {
-    "id": "m_26",
+    "id": "m_147",
+    "gameNumber": 26,
     "round": 9,
     "date": "2027-02-14",
     "time": "13:00",
@@ -694,7 +786,8 @@
     }
   },
   {
-    "id": "m_27",
+    "id": "m_148",
+    "gameNumber": 27,
     "round": 9,
     "date": "2027-02-14",
     "time": "16:00",
@@ -710,7 +803,8 @@
     }
   },
   {
-    "id": "m_28",
+    "id": "m_149",
+    "gameNumber": 28,
     "round": 10,
     "date": "2027-02-20",
     "time": "14:00",
@@ -726,7 +820,8 @@
     }
   },
   {
-    "id": "m_29",
+    "id": "m_150",
+    "gameNumber": 29,
     "round": 10,
     "date": "2027-02-21",
     "time": "15:30",
@@ -742,7 +837,8 @@
     }
   },
   {
-    "id": "m_30",
+    "id": "m_151",
+    "gameNumber": 30,
     "round": 10,
     "date": "2027-02-21",
     "time": "16:00",
@@ -758,7 +854,8 @@
     }
   },
   {
-    "id": "m_31",
+    "id": "m_152",
+    "gameNumber": 31,
     "round": 11,
     "date": "2027-02-27",
     "time": "18:00",
@@ -774,7 +871,8 @@
     }
   },
   {
-    "id": "m_32",
+    "id": "m_153",
+    "gameNumber": 32,
     "round": 11,
     "date": "2027-02-28",
     "time": "13:00",
@@ -790,7 +888,8 @@
     }
   },
   {
-    "id": "m_33",
+    "id": "m_154",
+    "gameNumber": 33,
     "round": 11,
     "date": "2027-02-28",
     "time": "15:30",
@@ -806,7 +905,8 @@
     }
   },
   {
-    "id": "m_34",
+    "id": "m_155",
+    "gameNumber": 34,
     "round": 12,
     "date": "2027-03-06",
     "time": "18:00",
@@ -822,7 +922,8 @@
     }
   },
   {
-    "id": "m_35",
+    "id": "m_156",
+    "gameNumber": 35,
     "round": 12,
     "date": "2027-03-07",
     "time": "13:00",
@@ -838,7 +939,8 @@
     }
   },
   {
-    "id": "m_36",
+    "id": "m_157",
+    "gameNumber": 36,
     "round": 12,
     "date": "2027-03-07",
     "time": "15:30",
@@ -854,7 +956,8 @@
     }
   },
   {
-    "id": "m_37",
+    "id": "m_158",
+    "gameNumber": 37,
     "round": 13,
     "date": "2027-03-13",
     "time": "14:00",
@@ -870,7 +973,8 @@
     }
   },
   {
-    "id": "m_38",
+    "id": "m_159",
+    "gameNumber": 38,
     "round": 13,
     "date": "2027-03-13",
     "time": "18:00",
@@ -886,7 +990,8 @@
     }
   },
   {
-    "id": "m_39",
+    "id": "m_160",
+    "gameNumber": 39,
     "round": 13,
     "date": "2027-03-14",
     "time": "15:30",
@@ -902,7 +1007,8 @@
     }
   },
   {
-    "id": "m_40",
+    "id": "m_161",
+    "gameNumber": 40,
     "round": 14,
     "date": "2027-03-20",
     "time": "14:00",
@@ -918,7 +1024,8 @@
     }
   },
   {
-    "id": "m_41",
+    "id": "m_162",
+    "gameNumber": 41,
     "round": 14,
     "date": "2027-03-21",
     "time": "15:30",
@@ -934,7 +1041,8 @@
     }
   },
   {
-    "id": "m_42",
+    "id": "m_163",
+    "gameNumber": 42,
     "round": 14,
     "date": "2027-03-21",
     "time": "16:00",
@@ -950,7 +1058,8 @@
     }
   },
   {
-    "id": "m_43",
+    "id": "m_164",
+    "gameNumber": 43,
     "round": 15,
     "date": "2027-03-27",
     "time": "14:00",
@@ -966,7 +1075,8 @@
     }
   },
   {
-    "id": "m_44",
+    "id": "m_165",
+    "gameNumber": 44,
     "round": 15,
     "date": "2027-03-27",
     "time": "18:00",
@@ -982,7 +1092,8 @@
     }
   },
   {
-    "id": "m_45",
+    "id": "m_166",
+    "gameNumber": 45,
     "round": 15,
     "date": "2027-03-28",
     "time": "13:00",

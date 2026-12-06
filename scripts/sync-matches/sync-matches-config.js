@@ -32,12 +32,6 @@ export const TEAM_CLUB_IDS = {
 };
 
 /**
- * matchId에서 game_number 추출
- * m_01, m_45 → 1, 45
- * m_fk2_02 → 2
- * m_w_13 → 13
+ * 외부 futsal.or.kr game_number는 matches.json의 gameNumber 필드를 사용한다.
+ * 전역 경기 id(m_1, m_2, …)에서 파싱하지 않는다.
  */
-export function getGameNumber(matchId) {
-  const m = matchId.match(/m_(?:fk2_|w_)?(\d+)$/);
-  return m ? parseInt(m[1], 10) : null;
-}

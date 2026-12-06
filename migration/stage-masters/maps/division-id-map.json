@@ -1,0 +1,14 @@
+[
+  {
+    "legacyId": "fk1",
+    "id": 1
+  },
+  {
+    "legacyId": "fk2",
+    "id": 2
+  },
+  {
+    "legacyId": "wk",
+    "id": 3
+  }
+]

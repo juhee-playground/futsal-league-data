@@ -1,6 +1,7 @@
 [
   {
-    "id": "m_fk2_01",
+    "id": "m_46",
+    "gameNumber": 1,
     "round": 1,
     "date": "2025-11-15",
     "time": "15:00",
@@ -121,7 +122,8 @@
     ]
   },
   {
-    "id": "m_fk2_02",
+    "id": "m_47",
+    "gameNumber": 2,
     "round": 1,
     "date": "2025-11-15",
     "time": "20:00",
@@ -202,7 +204,8 @@
     ]
   },
   {
-    "id": "m_fk2_03",
+    "id": "m_48",
+    "gameNumber": 3,
     "round": 1,
     "date": "2025-11-16",
     "time": "11:00",
@@ -283,7 +286,8 @@
     ]
   },
   {
-    "id": "m_fk2_04",
+    "id": "m_49",
+    "gameNumber": 4,
     "round": 1,
     "date": "2025-11-16",
     "time": "20:00",
@@ -380,7 +384,8 @@
     ]
   },
   {
-    "id": "m_fk2_05",
+    "id": "m_50",
+    "gameNumber": 5,
     "round": 2,
     "date": "2025-11-22",
     "time": "19:00",
@@ -421,7 +426,8 @@
     ]
   },
   {
-    "id": "m_fk2_06",
+    "id": "m_51",
+    "gameNumber": 6,
     "round": 2,
     "date": "2025-11-22",
     "time": "20:00",
@@ -436,7 +442,7 @@
     },
     "goals": [
       {
-        "id": "f6ecf8b0-0703-4745-af3f-d628d55ca5f6",
+        "id": "fa775cdf-18c5-4cb3-b69f-07f4602e9029",
         "playerId": "pl_0177",
         "teamId": "t_gumi",
         "half": 2,
@@ -444,7 +450,7 @@
         "isOwnGoal": false
       },
       {
-        "id": "f7b6c0e1-0c20-4705-a1d9-0f52d9d369e4",
+        "id": "5beffae9-2df3-4579-892c-435a00a5a26e",
         "playerId": "pl_0151",
         "teamId": "t_gumi",
         "half": 2,
@@ -452,7 +458,7 @@
         "isOwnGoal": false
       },
       {
-        "id": "633f007d-8bab-487e-bf69-d25c8fcfe415",
+        "id": "3e85c1d5-ed47-429b-9141-ebacd2fb3c1f",
         "playerId": "pl_0152",
         "teamId": "t_gumi",
         "half": 2,
@@ -460,7 +466,7 @@
         "isOwnGoal": false
       },
       {
-        "id": "992b379c-8989-418e-94f8-9f48e2ec0ea2",
+        "id": "58c27586-b7c8-412b-b5f1-1334bb949850",
         "playerId": "pl_0156",
         "teamId": "t_gumi",
         "half": 2,
@@ -468,7 +474,7 @@
         "isOwnGoal": false
       },
       {
-        "id": "70b3b23d-6d52-4b4a-8c8a-51411ed892c3",
+        "id": "b9f868b6-6340-4a04-b3f1-3aa2c125d1d5",
         "playerId": "pl_0153",
         "teamId": "t_gumi",
         "half": 1,
@@ -476,7 +482,7 @@
         "isOwnGoal": false
       },
       {
-        "id": "6a62f091-a427-4152-8d36-3dc0e552f79e",
+        "id": "c8719e2b-e711-445b-af07-5bcb7638e28d",
         "playerId": "pl_0159",
         "teamId": "t_gumi",
         "half": 2,
@@ -484,7 +490,7 @@
         "isOwnGoal": false
       },
       {
-        "id": "de52f3b0-2b53-4b25-a553-67a002bae546",
+        "id": "8ff11483-0737-49ea-afcf-7ab414cf0837",
         "playerId": "pl_0233",
         "teamId": "t_hwaseong",
         "half": 1,
@@ -492,7 +498,7 @@
         "isOwnGoal": false
       },
       {
-        "id": "af649192-a127-4014-a3c6-c0ffd2d6753b",
+        "id": "10ec817d-d152-4d58-8c9c-d7a8bb130e69",
         "playerId": "pl_0226",
         "teamId": "t_hwaseong",
         "half": 1,
@@ -500,7 +506,7 @@
         "isOwnGoal": false
       },
       {
-        "id": "7faa6999-c4cd-4606-820a-0f91d3053cb0",
+        "id": "fdaedbe3-d9cc-4ef7-ab73-e05cb9a60e26",
         "playerId": "pl_0235",
         "teamId": "t_hwaseong",
         "half": 2,
@@ -508,7 +514,7 @@
         "isOwnGoal": false
       },
       {
-        "id": "7327c5ce-eea0-45a0-8542-b2ff3c04f7c7",
+        "id": "49a2ac6f-a85f-46b0-a580-091ef0fb4db4",
         "playerId": "pl_0228",
         "teamId": "t_hwaseong",
         "half": 1,
@@ -516,17 +522,26 @@
         "isOwnGoal": false
       },
       {
-        "id": "4689cb33-c93b-4812-9afa-e7d19e546197",
+        "id": "e0fce8c0-9830-48aa-a205-096556097ec7",
         "playerId": "pl_0228",
         "teamId": "t_hwaseong",
         "half": 2,
         "minute": 14,
         "isOwnGoal": false
+      },
+      {
+        "id": "12dc0e33-72b0-4d15-8e38-ae2e997a6bc0",
+        "playerId": "pl_0233",
+        "teamId": "t_hwaseong",
+        "half": 1,
+        "minute": 20,
+        "isOwnGoal": false
       }
     ]
   },
   {
-    "id": "m_fk2_07",
+    "id": "m_52",
+    "gameNumber": 7,
     "round": 2,
     "date": "2025-11-23",
     "time": "16:00",
@@ -615,7 +630,8 @@
     ]
   },
   {
-    "id": "m_fk2_08",
+    "id": "m_53",
+    "gameNumber": 8,
     "round": 2,
     "date": "2025-11-23",
     "time": "17:00",
@@ -672,7 +688,8 @@
     ]
   },
   {
-    "id": "m_fk2_09",
+    "id": "m_54",
+    "gameNumber": 9,
     "round": 3,
     "date": "2025-11-29",
     "time": "11:00",
@@ -685,10 +702,60 @@
       "home": 3,
       "away": 3
     },
-    "goals": []
+    "goals": [
+      {
+        "id": "faf17c0c-9847-46c3-9583-3d65f27d2aec",
+        "playerId": "pl_0258",
+        "teamId": "t_jecheon",
+        "half": 1,
+        "minute": 9,
+        "isOwnGoal": false
+      },
+      {
+        "id": "e59cbbd7-162e-4e9e-9c79-c8fab5fdecb9",
+        "playerId": "pl_0261",
+        "teamId": "t_jecheon",
+        "half": 1,
+        "minute": 12,
+        "isOwnGoal": false
+      },
+      {
+        "id": "0f6096db-0718-4ed5-8f9f-e0c468688ab6",
+        "playerId": "pl_0261",
+        "teamId": "t_jecheon",
+        "half": 2,
+        "minute": 15,
+        "isOwnGoal": false
+      },
+      {
+        "id": "b51395a0-5258-4d15-91c7-ffcdfc4572c5",
+        "playerId": "pl_0359",
+        "teamId": "t_yongin",
+        "half": 1,
+        "minute": 15,
+        "isOwnGoal": false
+      },
+      {
+        "id": "0039bd94-55d9-47e8-84d8-a989beb834df",
+        "playerId": "pl_0372",
+        "teamId": "t_yongin",
+        "half": 2,
+        "minute": 5,
+        "isOwnGoal": false
+      },
+      {
+        "id": "db037de4-4b3c-4bbf-bfe8-99b9643f8fd8",
+        "playerId": "pl_0374",
+        "teamId": "t_yongin",
+        "half": 2,
+        "minute": 11,
+        "isOwnGoal": false
+      }
+    ]
   },
   {
-    "id": "m_fk2_10",
+    "id": "m_55",
+    "gameNumber": 10,
     "round": 3,
     "date": "2025-11-29",
     "time": "17:00",
@@ -701,10 +768,36 @@
       "home": 2,
       "away": 1
     },
-    "goals": []
+    "goals": [
+      {
+        "id": "59b6809f-f75d-4482-96f9-92aa79090ff0",
+        "playerId": "pl_0180",
+        "teamId": "t_gunsan",
+        "half": 2,
+        "minute": 6,
+        "isOwnGoal": false
+      },
+      {
+        "id": "4c247092-6256-4931-80b6-1cef7b2b3e4e",
+        "playerId": "pl_0185",
+        "teamId": "t_gunsan",
+        "half": 1,
+        "minute": 18,
+        "isOwnGoal": false
+      },
+      {
+        "id": "784064d0-9619-4a10-b8b8-27ee97fe4a90",
+        "playerId": "pl_0044",
+        "teamId": "t_daegu",
+        "half": 1,
+        "minute": 16,
+        "isOwnGoal": false
+      }
+    ]
   },
   {
-    "id": "m_fk2_11",
+    "id": "m_56",
+    "gameNumber": 11,
     "round": 3,
     "date": "2025-11-30",
     "time": "10:30",
@@ -717,10 +810,68 @@
       "home": 5,
       "away": 2
     },
-    "goals": []
+    "goals": [
+      {
+        "id": "b18169b6-1694-49fd-9ecd-15d12a9a6f36",
+        "playerId": "pl_0318",
+        "teamId": "t_namdong",
+        "half": 1,
+        "minute": 8,
+        "isOwnGoal": false
+      },
+      {
+        "id": "64c1e8a8-5274-434c-962f-9fee184e8a30",
+        "playerId": "pl_0300",
+        "teamId": "t_namdong",
+        "half": 2,
+        "minute": 12,
+        "isOwnGoal": false
+      },
+      {
+        "id": "307651fb-45e5-4a35-8667-6c227678fe08",
+        "playerId": "pl_0300",
+        "teamId": "t_namdong",
+        "half": 2,
+        "minute": 13,
+        "isOwnGoal": false
+      },
+      {
+        "id": "bb62b7fe-166a-4f8f-9a30-8e4c48bd16df",
+        "playerId": "pl_0310",
+        "teamId": "t_namdong",
+        "half": 2,
+        "minute": 3,
+        "isOwnGoal": false
+      },
+      {
+        "id": "8a1c283d-e499-4701-9237-f780fc62e3c7",
+        "playerId": "pl_0313",
+        "teamId": "t_namdong",
+        "half": 1,
+        "minute": 9,
+        "isOwnGoal": false
+      },
+      {
+        "id": "2199bd1f-b5bf-4e47-b2e2-1053cc0f2016",
+        "playerId": "pl_0235",
+        "teamId": "t_hwaseong",
+        "half": 2,
+        "minute": 14,
+        "isOwnGoal": false
+      },
+      {
+        "id": "55c3f155-a909-47d3-abf9-614d696f7bb8",
+        "playerId": "pl_0237",
+        "teamId": "t_hwaseong",
+        "half": 1,
+        "minute": 14,
+        "isOwnGoal": false
+      }
+    ]
   },
   {
-    "id": "m_fk2_12",
+    "id": "m_57",
+    "gameNumber": 12,
     "round": 3,
     "date": "2025-11-30",
     "time": "16:00",
@@ -733,10 +884,44 @@
       "home": 1,
       "away": 3
     },
-    "goals": []
+    "goals": [
+      {
+        "id": "bbe1cdd3-afc3-45bd-a5ad-a8fb0805c88e",
+        "playerId": "pl_0037",
+        "teamId": "t_cheongju",
+        "half": 2,
+        "minute": 7,
+        "isOwnGoal": false
+      },
+      {
+        "id": "6d3a4eaa-b953-43a5-b45a-4024d881ae99",
+        "playerId": "pl_0151",
+        "teamId": "t_gumi",
+        "half": 2,
+        "minute": 20,
+        "isOwnGoal": false
+      },
+      {
+        "id": "e1f1452a-2368-430d-97aa-fe1459f51105",
+        "playerId": "pl_0152",
+        "teamId": "t_gumi",
+        "half": 2,
+        "minute": 2,
+        "isOwnGoal": false
+      },
+      {
+        "id": "92cd8cff-f073-4ef6-8a05-b1fa9ee870bc",
+        "playerId": "pl_0176",
+        "teamId": "t_gumi",
+        "half": 2,
+        "minute": 15,
+        "isOwnGoal": false
+      }
+    ]
   },
   {
-    "id": "m_fk2_13",
+    "id": "m_58",
+    "gameNumber": 13,
     "round": 4,
     "date": "2025-12-06",
     "time": "19:00",
@@ -749,10 +934,60 @@
       "home": 5,
       "away": 1
     },
-    "goals": []
+    "goals": [
+      {
+        "id": "3b02b609-e703-4660-818f-436b55df3ad9",
+        "playerId": "pl_0054",
+        "teamId": "t_daegu",
+        "half": 1,
+        "minute": 7,
+        "isOwnGoal": false
+      },
+      {
+        "id": "5f8a0803-9e8e-4681-af90-232dc4e13d1f",
+        "playerId": "pl_0055",
+        "teamId": "t_daegu",
+        "half": 1,
+        "minute": 20,
+        "isOwnGoal": false
+      },
+      {
+        "id": "2cb93f42-84e9-4a53-a8b4-cbbfea48ffa6",
+        "playerId": "pl_0040",
+        "teamId": "t_daegu",
+        "half": 2,
+        "minute": 12,
+        "isOwnGoal": false
+      },
+      {
+        "id": "a17f76d3-f816-47fc-8f3f-e95968a8a1cf",
+        "playerId": "pl_0044",
+        "teamId": "t_daegu",
+        "half": 2,
+        "minute": 17,
+        "isOwnGoal": false
+      },
+      {
+        "id": "3eaa464d-ccd5-41c9-a8be-92788b68adf3",
+        "playerId": "pl_0259",
+        "teamId": "t_jecheon",
+        "half": 2,
+        "minute": 7,
+        "isOwnGoal": false
+      },
+      {
+        "id": "b6fae128-3469-487d-b43f-95316a476222",
+        "playerId": "pl_0264",
+        "teamId": "t_daegu",
+        "half": 1,
+        "minute": 5,
+        "isOwnGoal": true
+      }
+    ]
   },
   {
-    "id": "m_fk2_14",
+    "id": "m_59",
+    "gameNumber": 14,
     "round": 4,
     "date": "2025-12-06",
     "time": "20:00",
@@ -765,10 +1000,84 @@
       "home": 4,
       "away": 5
     },
-    "goals": []
+    "goals": [
+      {
+        "id": "ebab35b9-8d07-4c72-ad31-be961b5fd1b6",
+        "playerId": "pl_0177",
+        "teamId": "t_gumi",
+        "half": 1,
+        "minute": 15,
+        "isOwnGoal": false
+      },
+      {
+        "id": "02cc66e3-eec2-49c0-bff1-875edf1bf3f4",
+        "playerId": "pl_0177",
+        "teamId": "t_gumi",
+        "half": 2,
+        "minute": 9,
+        "isOwnGoal": false
+      },
+      {
+        "id": "a18d90f6-4565-4b22-bdbb-32b34f8bda7d",
+        "playerId": "pl_0156",
+        "teamId": "t_gumi",
+        "half": 2,
+        "minute": 8,
+        "isOwnGoal": false
+      },
+      {
+        "id": "f08851dd-72c1-4acf-b4a6-7a794a0bceca",
+        "playerId": "pl_0156",
+        "teamId": "t_gumi",
+        "half": 2,
+        "minute": 20,
+        "isOwnGoal": false
+      },
+      {
+        "id": "ff2f4f05-8317-4ae2-a7ae-8af3d6482bd0",
+        "playerId": "pl_0359",
+        "teamId": "t_yongin",
+        "half": 1,
+        "minute": 19,
+        "isOwnGoal": false
+      },
+      {
+        "id": "ff83f96a-28a4-4239-a296-34dc41b862b6",
+        "playerId": "pl_0363",
+        "teamId": "t_yongin",
+        "half": 1,
+        "minute": 16,
+        "isOwnGoal": false
+      },
+      {
+        "id": "bba9ab97-5542-4cd9-b36f-c4e63441991d",
+        "playerId": "pl_0362",
+        "teamId": "t_yongin",
+        "half": 2,
+        "minute": 7,
+        "isOwnGoal": false
+      },
+      {
+        "id": "ee4a2b79-4e85-4c2f-8358-c4ede604a4df",
+        "playerId": "pl_0373",
+        "teamId": "t_yongin",
+        "half": 2,
+        "minute": 20,
+        "isOwnGoal": false
+      },
+      {
+        "id": "dc9a784b-f7c9-4bfb-8317-58c92b6644a8",
+        "playerId": "pl_0381",
+        "teamId": "t_yongin",
+        "half": 2,
+        "minute": 5,
+        "isOwnGoal": false
+      }
+    ]
   },
   {
-    "id": "m_fk2_15",
+    "id": "m_60",
+    "gameNumber": 15,
     "round": 4,
     "date": "2025-12-07",
     "time": "11:00",
@@ -781,10 +1090,28 @@
       "home": 2,
       "away": 0
     },
-    "goals": []
+    "goals": [
+      {
+        "id": "056eaa00-9932-4b9c-880b-3ebbe1dd338d",
+        "playerId": "pl_0307",
+        "teamId": "t_namdong",
+        "half": 1,
+        "minute": 14,
+        "isOwnGoal": false
+      },
+      {
+        "id": "457bc7b7-62b1-4db7-a446-d113eb8d6cb9",
+        "playerId": "pl_0299",
+        "teamId": "t_namdong",
+        "half": 1,
+        "minute": 11,
+        "isOwnGoal": false
+      }
+    ]
   },
   {
-    "id": "m_fk2_16",
+    "id": "m_61",
+    "gameNumber": 16,
     "round": 4,
     "date": "2025-12-06",
     "time": "19:30",
@@ -797,10 +1124,68 @@
       "home": 5,
       "away": 2
     },
-    "goals": []
+    "goals": [
+      {
+        "id": "5aecd333-ae74-4d13-a2a1-dbe02d4acfa8",
+        "playerId": "pl_0233",
+        "teamId": "t_hwaseong",
+        "half": 1,
+        "minute": 11,
+        "isOwnGoal": false
+      },
+      {
+        "id": "88f24df8-aea5-495c-9216-85ae2279d79d",
+        "playerId": "pl_0233",
+        "teamId": "t_hwaseong",
+        "half": 2,
+        "minute": 20,
+        "isOwnGoal": false
+      },
+      {
+        "id": "547b85c0-f7f9-43d8-a6d0-666858e59be0",
+        "playerId": "pl_0226",
+        "teamId": "t_hwaseong",
+        "half": 2,
+        "minute": 13,
+        "isOwnGoal": false
+      },
+      {
+        "id": "b8fd5487-eb2f-4994-97f9-5be9ee882b45",
+        "playerId": "pl_0221",
+        "teamId": "t_hwaseong",
+        "half": 2,
+        "minute": 14,
+        "isOwnGoal": false
+      },
+      {
+        "id": "51372388-e5ff-428b-8fc5-424dc0a62eb3",
+        "playerId": "pl_0221",
+        "teamId": "t_hwaseong",
+        "half": 2,
+        "minute": 19,
+        "isOwnGoal": false
+      },
+      {
+        "id": "01f8d023-d367-467c-97ed-bee0245e5651",
+        "playerId": "pl_0183",
+        "teamId": "t_gunsan",
+        "half": 2,
+        "minute": 18,
+        "isOwnGoal": false
+      },
+      {
+        "id": "4dfea7fc-9166-46d2-b72b-16c21320d866",
+        "playerId": "pl_0191",
+        "teamId": "t_gunsan",
+        "half": 2,
+        "minute": 12,
+        "isOwnGoal": false
+      }
+    ]
   },
   {
-    "id": "m_fk2_17",
+    "id": "m_62",
+    "gameNumber": 17,
     "round": 5,
     "date": "2025-12-13",
     "time": "11:00",
@@ -813,10 +1198,36 @@
       "home": 2,
       "away": 1
     },
-    "goals": []
+    "goals": [
+      {
+        "id": "fddcbce1-aeff-4c03-a19c-850b76e1e98c",
+        "playerId": "pl_0258",
+        "teamId": "t_jecheon",
+        "half": 2,
+        "minute": 10,
+        "isOwnGoal": false
+      },
+      {
+        "id": "f817360e-0dd8-4bbb-a4c3-16adf0d41593",
+        "playerId": "pl_0264",
+        "teamId": "t_jecheon",
+        "half": 1,
+        "minute": 20,
+        "isOwnGoal": false
+      },
+      {
+        "id": "962d684b-5b19-40b3-a56a-7a896545fb8d",
+        "playerId": "pl_0265",
+        "teamId": "t_gumi",
+        "half": 1,
+        "minute": 19,
+        "isOwnGoal": true
+      }
+    ]
   },
   {
-    "id": "m_fk2_18",
+    "id": "m_63",
+    "gameNumber": 18,
     "round": 5,
     "date": "2025-12-13",
     "time": "19:00",
@@ -829,10 +1240,44 @@
       "home": 1,
       "away": 3
     },
-    "goals": []
+    "goals": [
+      {
+        "id": "cbd7e564-dd05-4380-adc3-c7604ead3a33",
+        "playerId": "pl_0044",
+        "teamId": "t_daegu",
+        "half": 1,
+        "minute": 12,
+        "isOwnGoal": false
+      },
+      {
+        "id": "a36b63f6-1481-4755-bcd4-adc610027972",
+        "playerId": "pl_0221",
+        "teamId": "t_hwaseong",
+        "half": 1,
+        "minute": 6,
+        "isOwnGoal": false
+      },
+      {
+        "id": "b670df69-0ae5-4680-8084-5cc31135d6a5",
+        "playerId": "pl_0222",
+        "teamId": "t_hwaseong",
+        "half": 1,
+        "minute": 9,
+        "isOwnGoal": false
+      },
+      {
+        "id": "88ceee96-52c9-442e-a42a-3e72ee2314fa",
+        "playerId": "pl_0222",
+        "teamId": "t_hwaseong",
+        "half": 1,
+        "minute": 18,
+        "isOwnGoal": false
+      }
+    ]
   },
   {
-    "id": "m_fk2_19",
+    "id": "m_64",
+    "gameNumber": 19,
     "round": 5,
     "date": "2025-12-13",
     "time": "17:00",
@@ -845,10 +1290,68 @@
       "home": 6,
       "away": 1
     },
-    "goals": []
+    "goals": [
+      {
+        "id": "58f1d282-84fe-49f5-b14c-e66e97d4ac22",
+        "playerId": "pl_0194",
+        "teamId": "t_gunsan",
+        "half": 1,
+        "minute": 6,
+        "isOwnGoal": false
+      },
+      {
+        "id": "fcea6997-a2d2-4718-8cd5-64091db459e1",
+        "playerId": "pl_0196",
+        "teamId": "t_gunsan",
+        "half": 2,
+        "minute": 3,
+        "isOwnGoal": false
+      },
+      {
+        "id": "77dc20d0-7be7-439f-92cc-26424724bb84",
+        "playerId": "pl_0193",
+        "teamId": "t_gunsan",
+        "half": 2,
+        "minute": 9,
+        "isOwnGoal": false
+      },
+      {
+        "id": "4ab12ca7-a92b-441a-96c7-5a789a509d8e",
+        "playerId": "pl_0183",
+        "teamId": "t_gunsan",
+        "half": 2,
+        "minute": 6,
+        "isOwnGoal": false
+      },
+      {
+        "id": "0e0f1374-b8dc-4dae-8069-5313f099262f",
+        "playerId": "pl_0185",
+        "teamId": "t_gunsan",
+        "half": 1,
+        "minute": 16,
+        "isOwnGoal": false
+      },
+      {
+        "id": "dc7d56c2-24e2-4750-94e8-4f446a6560a1",
+        "playerId": "pl_0191",
+        "teamId": "t_gunsan",
+        "half": 2,
+        "minute": 19,
+        "isOwnGoal": false
+      },
+      {
+        "id": "d7c8c5b7-58b0-4187-a81c-8deedf930142",
+        "playerId": "pl_0017",
+        "teamId": "t_cheongju",
+        "half": 2,
+        "minute": 8,
+        "isOwnGoal": false
+      }
+    ]
   },
   {
-    "id": "m_fk2_20",
+    "id": "m_65",
+    "gameNumber": 20,
     "round": 5,
     "date": "2025-12-14",
     "time": "11:00",
@@ -861,10 +1364,68 @@
       "home": 0,
       "away": 7
     },
-    "goals": []
+    "goals": [
+      {
+        "id": "7bc32ea3-a96b-430a-be03-296278c855b9",
+        "playerId": "pl_0359",
+        "teamId": "t_yongin",
+        "half": 1,
+        "minute": 3,
+        "isOwnGoal": false
+      },
+      {
+        "id": "692b10d9-ee3e-4af1-8887-b0265c4cd135",
+        "playerId": "pl_0359",
+        "teamId": "t_yongin",
+        "half": 2,
+        "minute": 9,
+        "isOwnGoal": false
+      },
+      {
+        "id": "d3212541-f05f-4935-bce4-9f2bec0eae7b",
+        "playerId": "pl_0367",
+        "teamId": "t_yongin",
+        "half": 1,
+        "minute": 7,
+        "isOwnGoal": false
+      },
+      {
+        "id": "5ed71042-2b06-44c4-8613-4407f450b229",
+        "playerId": "pl_0367",
+        "teamId": "t_yongin",
+        "half": 1,
+        "minute": 15,
+        "isOwnGoal": false
+      },
+      {
+        "id": "2055e2da-8bc5-448c-83f3-cfe7562b688e",
+        "playerId": "pl_0367",
+        "teamId": "t_yongin",
+        "half": 2,
+        "minute": 13,
+        "isOwnGoal": false
+      },
+      {
+        "id": "018334d3-18e2-4e59-9aae-442c53bc9e0c",
+        "playerId": "pl_0373",
+        "teamId": "t_yongin",
+        "half": 2,
+        "minute": 4,
+        "isOwnGoal": false
+      },
+      {
+        "id": "66c11526-02d0-406d-8f72-a8f1bdeabb27",
+        "playerId": "pl_0373",
+        "teamId": "t_yongin",
+        "half": 2,
+        "minute": 16,
+        "isOwnGoal": false
+      }
+    ]
   },
   {
-    "id": "m_fk2_21",
+    "id": "m_66",
+    "gameNumber": 21,
     "round": 6,
     "date": "2025-12-20",
     "time": "17:00",
@@ -877,10 +1438,92 @@
       "home": 1,
       "away": 9
     },
-    "goals": []
+    "goals": [
+      {
+        "id": "2e838f93-ebdd-4b3c-afbf-9838987af776",
+        "playerId": "pl_0180",
+        "teamId": "t_gunsan",
+        "half": 2,
+        "minute": 9,
+        "isOwnGoal": false
+      },
+      {
+        "id": "edb3f8fa-16f5-4a49-b16b-6450d88dfd0f",
+        "playerId": "pl_0185",
+        "teamId": "t_yongin",
+        "half": 1,
+        "minute": 18,
+        "isOwnGoal": true
+      },
+      {
+        "id": "9f7a3fbb-2a59-4118-9c94-332e93abf0d0",
+        "playerId": "pl_0359",
+        "teamId": "t_yongin",
+        "half": 2,
+        "minute": 16,
+        "isOwnGoal": false
+      },
+      {
+        "id": "d294f71b-228f-47df-a24b-0279c4165fb2",
+        "playerId": "pl_0372",
+        "teamId": "t_yongin",
+        "half": 2,
+        "minute": 7,
+        "isOwnGoal": false
+      },
+      {
+        "id": "b7dcd46e-21c9-4f08-8080-4b474d177048",
+        "playerId": "pl_0376",
+        "teamId": "t_yongin",
+        "half": 1,
+        "minute": 5,
+        "isOwnGoal": false
+      },
+      {
+        "id": "b3dbca98-da8e-4201-a93c-b54fc71beb6c",
+        "playerId": "pl_0380",
+        "teamId": "t_yongin",
+        "half": 1,
+        "minute": 16,
+        "isOwnGoal": false
+      },
+      {
+        "id": "f8d374fc-4a0d-4caa-a9f9-0d8d47a96631",
+        "playerId": "pl_0360",
+        "teamId": "t_yongin",
+        "half": 1,
+        "minute": 15,
+        "isOwnGoal": false
+      },
+      {
+        "id": "aedafcd1-0a99-49b1-b472-aa1a0bff9c2f",
+        "playerId": "pl_0373",
+        "teamId": "t_yongin",
+        "half": 1,
+        "minute": 17,
+        "isOwnGoal": false
+      },
+      {
+        "id": "7e60e2e0-4bd8-4e0e-b5e1-60f074a8c6a5",
+        "playerId": "pl_0373",
+        "teamId": "t_yongin",
+        "half": 2,
+        "minute": 14,
+        "isOwnGoal": false
+      },
+      {
+        "id": "1d7559c4-6c2d-421a-afd8-20467f9a692e",
+        "playerId": "pl_0373",
+        "teamId": "t_yongin",
+        "half": 2,
+        "minute": 17,
+        "isOwnGoal": false
+      }
+    ]
   },
   {
-    "id": "m_fk2_22",
+    "id": "m_67",
+    "gameNumber": 22,
     "round": 6,
     "date": "2025-12-21",
     "time": "11:00",
@@ -893,10 +1536,52 @@
       "home": 1,
       "away": 4
     },
-    "goals": []
+    "goals": [
+      {
+        "id": "9d7ef0c0-7280-4e83-9655-204e51ecaebe",
+        "playerId": "pl_0299",
+        "teamId": "t_namdong",
+        "half": 2,
+        "minute": 13,
+        "isOwnGoal": false
+      },
+      {
+        "id": "a43755c0-a786-4966-99cb-d7346581224f",
+        "playerId": "pl_0151",
+        "teamId": "t_gumi",
+        "half": 1,
+        "minute": 9,
+        "isOwnGoal": false
+      },
+      {
+        "id": "741dd216-98b4-41a4-a181-1910fe70abaa",
+        "playerId": "pl_0152",
+        "teamId": "t_gumi",
+        "half": 1,
+        "minute": 20,
+        "isOwnGoal": false
+      },
+      {
+        "id": "19cb5006-1e99-448e-90ec-183e4cc7c376",
+        "playerId": "pl_0152",
+        "teamId": "t_gumi",
+        "half": 2,
+        "minute": 6,
+        "isOwnGoal": false
+      },
+      {
+        "id": "b374a16f-21dd-4e0e-998b-8a6f92ed0a06",
+        "playerId": "pl_0152",
+        "teamId": "t_gumi",
+        "half": 2,
+        "minute": 14,
+        "isOwnGoal": false
+      }
+    ]
   },
   {
-    "id": "m_fk2_23",
+    "id": "m_68",
+    "gameNumber": 23,
     "round": 6,
     "date": "2025-12-21",
     "time": "16:00",
@@ -909,10 +1594,92 @@
       "home": 6,
       "away": 4
     },
-    "goals": []
+    "goals": [
+      {
+        "id": "ddce8b4f-8347-4867-8163-fbb22b996cf4",
+        "playerId": "pl_0033",
+        "teamId": "t_cheongju",
+        "half": 2,
+        "minute": 5,
+        "isOwnGoal": false
+      },
+      {
+        "id": "950d6619-821c-4177-8d19-5f701813692d",
+        "playerId": "pl_0033",
+        "teamId": "t_cheongju",
+        "half": 2,
+        "minute": 11,
+        "isOwnGoal": false
+      },
+      {
+        "id": "a926a046-be51-4ab8-ab7e-4bbef864bb75",
+        "playerId": "pl_0017",
+        "teamId": "t_cheongju",
+        "half": 1,
+        "minute": 12,
+        "isOwnGoal": false
+      },
+      {
+        "id": "181a1411-f90e-432f-9029-624456fc5d11",
+        "playerId": "pl_0017",
+        "teamId": "t_cheongju",
+        "half": 2,
+        "minute": 20,
+        "isOwnGoal": false
+      },
+      {
+        "id": "0cfeb4e1-b78e-4789-a8b8-eeb1701ce35e",
+        "playerId": "pl_0029",
+        "teamId": "t_daegu",
+        "half": 1,
+        "minute": 8,
+        "isOwnGoal": true
+      },
+      {
+        "id": "3e9377c4-259c-407d-abcb-ecaec34baa08",
+        "playerId": "pl_0032",
+        "teamId": "t_cheongju",
+        "half": 1,
+        "minute": 13,
+        "isOwnGoal": false
+      },
+      {
+        "id": "adfe14d6-6a34-406a-b543-2ec5ffb01c74",
+        "playerId": "pl_0032",
+        "teamId": "t_cheongju",
+        "half": 2,
+        "minute": 19,
+        "isOwnGoal": false
+      },
+      {
+        "id": "b7da259d-d71d-4c75-be8e-72e7fa339fc5",
+        "playerId": "pl_0055",
+        "teamId": "t_daegu",
+        "half": 2,
+        "minute": 3,
+        "isOwnGoal": false
+      },
+      {
+        "id": "1fe65367-6cb7-484d-a8fe-23412be18e84",
+        "playerId": "pl_0040",
+        "teamId": "t_daegu",
+        "half": 2,
+        "minute": 9,
+        "isOwnGoal": false
+      },
+      {
+        "id": "cdfafbea-8b3b-4f17-9f6d-57b4aff4be30",
+        "playerId": "pl_0049",
+        "teamId": "t_daegu",
+        "half": 1,
+        "minute": 10,
+        "isOwnGoal": false
+      }
+    ]
   },
   {
-    "id": "m_fk2_24",
+    "id": "m_69",
+    "gameNumber": 24,
     "round": 6,
     "date": "2025-12-28",
     "time": "17:00",
@@ -925,10 +1692,68 @@
       "home": 5,
       "away": 2
     },
-    "goals": []
+    "goals": [
+      {
+        "id": "a980e908-7629-4af2-828b-d044da4dcc0a",
+        "playerId": "pl_0226",
+        "teamId": "t_hwaseong",
+        "half": 1,
+        "minute": 2,
+        "isOwnGoal": false
+      },
+      {
+        "id": "d455fd17-8963-410d-85c4-da04f2aff5bf",
+        "playerId": "pl_0235",
+        "teamId": "t_hwaseong",
+        "half": 2,
+        "minute": 13,
+        "isOwnGoal": false
+      },
+      {
+        "id": "0711c16c-7852-43a4-8b89-2ba358a28050",
+        "playerId": "pl_0221",
+        "teamId": "t_hwaseong",
+        "half": 2,
+        "minute": 7,
+        "isOwnGoal": false
+      },
+      {
+        "id": "6082cf72-c97a-489c-9a1e-50530a94d6e0",
+        "playerId": "pl_0234",
+        "teamId": "t_hwaseong",
+        "half": 1,
+        "minute": 14,
+        "isOwnGoal": false
+      },
+      {
+        "id": "296ec347-7169-420e-bdd0-b5c0025bd1dc",
+        "playerId": "pl_0234",
+        "teamId": "t_hwaseong",
+        "half": 1,
+        "minute": 18,
+        "isOwnGoal": false
+      },
+      {
+        "id": "0789e4c3-48c8-456c-937f-9420dd7aaa42",
+        "playerId": "pl_0258",
+        "teamId": "t_jecheon",
+        "half": 2,
+        "minute": 16,
+        "isOwnGoal": false
+      },
+      {
+        "id": "64c877c4-3664-4404-ae24-de21663ff11b",
+        "playerId": "pl_0260",
+        "teamId": "t_jecheon",
+        "half": 1,
+        "minute": 4,
+        "isOwnGoal": false
+      }
+    ]
   },
   {
-    "id": "m_fk2_25",
+    "id": "m_70",
+    "gameNumber": 25,
     "round": 7,
     "date": "2026-01-17",
     "time": "10:00",
@@ -1001,7 +1826,8 @@
     }
   },
   {
-    "id": "m_fk2_26",
+    "id": "m_71",
+    "gameNumber": 26,
     "round": 7,
     "date": "2026-01-17",
     "time": "12:30",
@@ -1010,14 +1836,64 @@
     "awayTeamId": "t_cheongju",
     "status": "FINISHED",
     "youtube_url": "",
-    "goals": [],
+    "goals": [
+      {
+        "id": "db7054bf-ac4b-4031-9937-075b55d1eb66",
+        "playerId": "pl_0235",
+        "teamId": "t_hwaseong",
+        "half": 1,
+        "minute": 5,
+        "isOwnGoal": false
+      },
+      {
+        "id": "70729dc1-dae4-4260-8e39-c1c77f302e08",
+        "playerId": "pl_0222",
+        "teamId": "t_hwaseong",
+        "half": 1,
+        "minute": 14,
+        "isOwnGoal": false
+      },
+      {
+        "id": "7c130fa0-29c4-4c51-bdbb-bd92c58912d1",
+        "playerId": "pl_0232",
+        "teamId": "t_hwaseong",
+        "half": 2,
+        "minute": 6,
+        "isOwnGoal": false
+      },
+      {
+        "id": "89323d91-8110-4f5b-a717-315ea10f933a",
+        "playerId": "pl_0037",
+        "teamId": "t_cheongju",
+        "half": 2,
+        "minute": 20,
+        "isOwnGoal": false
+      },
+      {
+        "id": "35b1748b-e09f-4164-bf95-98f9bf03f243",
+        "playerId": "pl_0449",
+        "teamId": "t_hwaseong",
+        "half": 2,
+        "minute": 17,
+        "isOwnGoal": true
+      },
+      {
+        "id": "9c174b91-0a36-435e-abb3-a0b29a2d1436",
+        "playerId": "pl_0032",
+        "teamId": "t_cheongju",
+        "half": 1,
+        "minute": 14,
+        "isOwnGoal": false
+      }
+    ],
     "score": {
       "home": 4,
       "away": 2
     }
   },
   {
-    "id": "m_fk2_27",
+    "id": "m_72",
+    "gameNumber": 27,
     "round": 7,
     "date": "2026-01-17",
     "time": "15:00",
@@ -1026,14 +1902,128 @@
     "awayTeamId": "t_gunsan",
     "status": "FINISHED",
     "youtube_url": "",
-    "goals": [],
+    "goals": [
+      {
+        "id": "05f193a3-ecac-4ddf-8a21-b225ed5f6b35",
+        "playerId": "pl_0177",
+        "teamId": "t_gumi",
+        "half": 1,
+        "minute": 4,
+        "isOwnGoal": false
+      },
+      {
+        "id": "afdc1550-3f26-487a-bf96-20baed0bc2f2",
+        "playerId": "pl_0177",
+        "teamId": "t_gumi",
+        "half": 1,
+        "minute": 16,
+        "isOwnGoal": false
+      },
+      {
+        "id": "c4e2db78-b2d1-43c7-a4db-6448eac667bb",
+        "playerId": "pl_0177",
+        "teamId": "t_gumi",
+        "half": 2,
+        "minute": 14,
+        "isOwnGoal": false
+      },
+      {
+        "id": "c0c1d3c0-f5c6-460f-ab0a-4dc258571af1",
+        "playerId": "pl_0152",
+        "teamId": "t_gumi",
+        "half": 1,
+        "minute": 6,
+        "isOwnGoal": false
+      },
+      {
+        "id": "9a37345d-2b9f-4b3b-b33a-171a029b4c75",
+        "playerId": "pl_0152",
+        "teamId": "t_gumi",
+        "half": 2,
+        "minute": 4,
+        "isOwnGoal": false
+      },
+      {
+        "id": "9cdaedec-64d3-438f-a238-bd61b560ef9f",
+        "playerId": "pl_0152",
+        "teamId": "t_gumi",
+        "half": 2,
+        "minute": 17,
+        "isOwnGoal": false
+      },
+      {
+        "id": "3f910662-a18d-4994-8a49-2ea0bd9ca876",
+        "playerId": "pl_0156",
+        "teamId": "t_gumi",
+        "half": 1,
+        "minute": 6,
+        "isOwnGoal": false
+      },
+      {
+        "id": "76da9350-2107-4582-acf1-2b32c73b57ef",
+        "playerId": "pl_0156",
+        "teamId": "t_gumi",
+        "half": 2,
+        "minute": 6,
+        "isOwnGoal": false
+      },
+      {
+        "id": "cbb6f69e-5b1e-49a4-ae9f-c3f5ecdd21b3",
+        "playerId": "pl_0171",
+        "teamId": "t_gunsan",
+        "half": 2,
+        "minute": 10,
+        "isOwnGoal": true
+      },
+      {
+        "id": "2179d9f5-c82c-4c48-8cdf-04649e411fd8",
+        "playerId": "pl_0161",
+        "teamId": "t_gumi",
+        "half": 2,
+        "minute": 9,
+        "isOwnGoal": false
+      },
+      {
+        "id": "79bf553c-828f-41e7-b8df-2200e7285b2c",
+        "playerId": "pl_0161",
+        "teamId": "t_gumi",
+        "half": 2,
+        "minute": 16,
+        "isOwnGoal": false
+      },
+      {
+        "id": "15ea250c-3bc3-4d61-ad56-fd12c4728a53",
+        "playerId": "pl_0176",
+        "teamId": "t_gumi",
+        "half": 2,
+        "minute": 19,
+        "isOwnGoal": false
+      },
+      {
+        "id": "13b044f0-fbf3-4c17-ac10-a3e755a20d46",
+        "playerId": "pl_0199",
+        "teamId": "t_gunsan",
+        "half": 2,
+        "minute": 18,
+        "isOwnGoal": false
+      },
+      {
+        "id": "175a000c-a52d-46ac-99dd-d967d7279809",
+        "playerId": "pl_0196",
+        "teamId": "t_gunsan",
+        "half": 1,
+        "minute": 11,
+        "isOwnGoal": false
+      }
+    ],
     "score": {
       "home": 11,
       "away": 3
     }
   },
   {
-    "id": "m_fk2_28",
+    "id": "m_73",
+    "gameNumber": 28,
     "round": 7,
     "date": "2026-01-17",
     "time": "17:30",
@@ -1042,14 +2032,64 @@
     "awayTeamId": "t_yongin",
     "status": "FINISHED",
     "youtube_url": "",
-    "goals": [],
+    "goals": [
+      {
+        "id": "96afce58-8807-44c8-8aa6-f9ff4e1ff283",
+        "playerId": "pl_0055",
+        "teamId": "t_daegu",
+        "half": 2,
+        "minute": 10,
+        "isOwnGoal": false
+      },
+      {
+        "id": "3ebd6193-5148-4d37-b9f1-d00eed051714",
+        "playerId": "pl_0049",
+        "teamId": "t_daegu",
+        "half": 1,
+        "minute": 3,
+        "isOwnGoal": false
+      },
+      {
+        "id": "ce16094d-5e6a-4842-83a6-6a75eb3b17ec",
+        "playerId": "pl_0359",
+        "teamId": "t_yongin",
+        "half": 1,
+        "minute": 3,
+        "isOwnGoal": false
+      },
+      {
+        "id": "760eac4b-59fc-4f8c-8653-3d1ace4138fb",
+        "playerId": "pl_0363",
+        "teamId": "t_yongin",
+        "half": 1,
+        "minute": 20,
+        "isOwnGoal": false
+      },
+      {
+        "id": "7fc8b13f-02b5-4ef7-8043-9d4d1b5374d7",
+        "playerId": "pl_0375",
+        "teamId": "t_yongin",
+        "half": 2,
+        "minute": 4,
+        "isOwnGoal": false
+      },
+      {
+        "id": "b2774039-6878-44af-8342-e23b927a2e36",
+        "playerId": "pl_0368",
+        "teamId": "t_yongin",
+        "half": 2,
+        "minute": 1,
+        "isOwnGoal": false
+      }
+    ],
     "score": {
       "home": 2,
       "away": 4
     }
   },
   {
-    "id": "m_fk2_29",
+    "id": "m_74",
+    "gameNumber": 29,
     "round": 8,
     "date": "2026-01-18",
     "time": "10:00",
@@ -1058,14 +2098,80 @@
     "awayTeamId": "t_jecheon",
     "status": "FINISHED",
     "youtube_url": "",
-    "goals": [],
+    "goals": [
+      {
+        "id": "2676f33b-d761-4120-9838-05d76e767ba7",
+        "playerId": "pl_0017",
+        "teamId": "t_cheongju",
+        "half": 1,
+        "minute": 1,
+        "isOwnGoal": false
+      },
+      {
+        "id": "3cb44779-983a-4595-8979-43744d6e24ac",
+        "playerId": "pl_0017",
+        "teamId": "t_cheongju",
+        "half": 1,
+        "minute": 17,
+        "isOwnGoal": false
+      },
+      {
+        "id": "c67e9c1e-babd-4ad7-8a48-7433a40f7a43",
+        "playerId": "pl_0017",
+        "teamId": "t_cheongju",
+        "half": 1,
+        "minute": 18,
+        "isOwnGoal": false
+      },
+      {
+        "id": "bbb80ea0-c2c8-47b7-973f-715b3b93dcf6",
+        "playerId": "pl_0017",
+        "teamId": "t_cheongju",
+        "half": 2,
+        "minute": 1,
+        "isOwnGoal": false
+      },
+      {
+        "id": "55cfeec8-afb1-4407-ab15-fe1af0776e55",
+        "playerId": "pl_0258",
+        "teamId": "t_jecheon",
+        "half": 1,
+        "minute": 8,
+        "isOwnGoal": false
+      },
+      {
+        "id": "45a8d4e0-3b4d-408f-839a-9ab10c0bc0a6",
+        "playerId": "pl_0258",
+        "teamId": "t_jecheon",
+        "half": 1,
+        "minute": 9,
+        "isOwnGoal": false
+      },
+      {
+        "id": "7bb8772e-4dc0-40b4-b6bb-2ba5e70312cb",
+        "playerId": "pl_0271",
+        "teamId": "t_jecheon",
+        "half": 1,
+        "minute": 20,
+        "isOwnGoal": false
+      },
+      {
+        "id": "f6364f34-3005-4800-90c4-f5812ae985f1",
+        "playerId": "pl_0265",
+        "teamId": "t_jecheon",
+        "half": 1,
+        "minute": 12,
+        "isOwnGoal": false
+      }
+    ],
     "score": {
       "home": 4,
       "away": 4
     }
   },
   {
-    "id": "m_fk2_30",
+    "id": "m_75",
+    "gameNumber": 30,
     "round": 8,
     "date": "2026-01-18",
     "time": "12:30",
@@ -1074,14 +2180,40 @@
     "awayTeamId": "t_namdong",
     "status": "FINISHED",
     "youtube_url": "",
-    "goals": [],
+    "goals": [
+      {
+        "id": "d58bf0c2-9967-4a9f-9c9b-950073d0c90a",
+        "playerId": "pl_0187",
+        "teamId": "t_gunsan",
+        "half": 2,
+        "minute": 14,
+        "isOwnGoal": false
+      },
+      {
+        "id": "5a54e486-97e4-4093-85f0-9671743107d3",
+        "playerId": "pl_0307",
+        "teamId": "t_namdong",
+        "half": 2,
+        "minute": 5,
+        "isOwnGoal": false
+      },
+      {
+        "id": "5b58ae4b-48cc-4453-9063-d04059e47bac",
+        "playerId": "pl_0299",
+        "teamId": "t_namdong",
+        "half": 1,
+        "minute": 15,
+        "isOwnGoal": false
+      }
+    ],
     "score": {
       "home": 1,
       "away": 2
     }
   },
   {
-    "id": "m_fk2_31",
+    "id": "m_76",
+    "gameNumber": 31,
     "round": 8,
     "date": "2026-01-18",
     "time": "15:00",
@@ -1090,14 +2222,72 @@
     "awayTeamId": "t_hwaseong",
     "status": "FINISHED",
     "youtube_url": "",
-    "goals": [],
+    "goals": [
+      {
+        "id": "fcc44c14-9b07-44e7-a65d-f16423eacdaf",
+        "playerId": "pl_0359",
+        "teamId": "t_yongin",
+        "half": 2,
+        "minute": 19,
+        "isOwnGoal": false
+      },
+      {
+        "id": "5cb54541-eafd-42c3-918a-d01009273f27",
+        "playerId": "pl_0367",
+        "teamId": "t_yongin",
+        "half": 1,
+        "minute": 2,
+        "isOwnGoal": false
+      },
+      {
+        "id": "c7cb323a-fad5-47c0-bbdd-223703a8f04b",
+        "playerId": "pl_0380",
+        "teamId": "t_yongin",
+        "half": 2,
+        "minute": 18,
+        "isOwnGoal": false
+      },
+      {
+        "id": "0de6e322-8c1a-4837-85a8-d9456309063f",
+        "playerId": "pl_0233",
+        "teamId": "t_hwaseong",
+        "half": 2,
+        "minute": 20,
+        "isOwnGoal": false
+      },
+      {
+        "id": "ad783ec9-1ffd-4e58-8139-47919930bcfb",
+        "playerId": "pl_0226",
+        "teamId": "t_hwaseong",
+        "half": 1,
+        "minute": 8,
+        "isOwnGoal": false
+      },
+      {
+        "id": "b701a89c-fad5-4322-9e33-802efc0c906a",
+        "playerId": "pl_0227",
+        "teamId": "t_hwaseong",
+        "half": 2,
+        "minute": 12,
+        "isOwnGoal": false
+      },
+      {
+        "id": "d5926f6f-c6c1-4999-bf8e-e36fc09964c4",
+        "playerId": "pl_0236",
+        "teamId": "t_hwaseong",
+        "half": 1,
+        "minute": 6,
+        "isOwnGoal": false
+      }
+    ],
     "score": {
       "home": 3,
       "away": 4
     }
   },
   {
-    "id": "m_fk2_32",
+    "id": "m_77",
+    "gameNumber": 32,
     "round": 8,
     "date": "2026-01-18",
     "time": "17:30",
@@ -1106,14 +2296,80 @@
     "awayTeamId": "t_gumi",
     "status": "FINISHED",
     "youtube_url": "",
-    "goals": [],
+    "goals": [
+      {
+        "id": "9e8925ea-e1b2-445f-aac8-fd0916995a18",
+        "playerId": "pl_0054",
+        "teamId": "t_daegu",
+        "half": 2,
+        "minute": 13,
+        "isOwnGoal": false
+      },
+      {
+        "id": "e3f327cd-d4dd-4e7a-bccc-1aa92d1d1173",
+        "playerId": "pl_0044",
+        "teamId": "t_daegu",
+        "half": 2,
+        "minute": 17,
+        "isOwnGoal": false
+      },
+      {
+        "id": "1ce89ea3-fd40-40e2-858f-d6d4b3e3dd2d",
+        "playerId": "pl_0177",
+        "teamId": "t_gumi",
+        "half": 1,
+        "minute": 4,
+        "isOwnGoal": false
+      },
+      {
+        "id": "c0fa1ada-38d4-4ac3-9dcf-d591628a28f1",
+        "playerId": "pl_0177",
+        "teamId": "t_gumi",
+        "half": 1,
+        "minute": 13,
+        "isOwnGoal": false
+      },
+      {
+        "id": "07a06211-5d57-497e-a7a0-5a52f7d7ed19",
+        "playerId": "pl_0152",
+        "teamId": "t_gumi",
+        "half": 1,
+        "minute": 20,
+        "isOwnGoal": false
+      },
+      {
+        "id": "cb19dab8-5c6f-4533-9df5-6ee12dd52c38",
+        "playerId": "pl_0152",
+        "teamId": "t_gumi",
+        "half": 2,
+        "minute": 2,
+        "isOwnGoal": false
+      },
+      {
+        "id": "da285ca5-e9cc-4300-8561-d68a6180bbc2",
+        "playerId": "pl_0171",
+        "teamId": "t_gumi",
+        "half": 1,
+        "minute": 5,
+        "isOwnGoal": false
+      },
+      {
+        "id": "4b8937f0-6916-4e52-bd55-ece5460ff839",
+        "playerId": "pl_0171",
+        "teamId": "t_gumi",
+        "half": 1,
+        "minute": 8,
+        "isOwnGoal": false
+      }
+    ],
     "score": {
       "home": 2,
       "away": 6
     }
   },
   {
-    "id": "m_fk2_33",
+    "id": "m_78",
+    "gameNumber": 33,
     "round": 9,
     "date": "2026-02-07",
     "time": "11:00",
@@ -1170,7 +2426,8 @@
     ]
   },
   {
-    "id": "m_fk2_34",
+    "id": "m_79",
+    "gameNumber": 34,
     "round": 9,
     "date": "2026-02-07",
     "time": "19:00",
@@ -1259,7 +2516,8 @@
     ]
   },
   {
-    "id": "m_fk2_35",
+    "id": "m_80",
+    "gameNumber": 35,
     "round": 9,
     "date": "2026-02-07",
     "time": "19:00",
@@ -1356,7 +2614,8 @@
     ]
   },
   {
-    "id": "m_fk2_36",
+    "id": "m_81",
+    "gameNumber": 36,
     "round": 9,
     "date": "2026-02-08",
     "time": "17:00",
@@ -1421,7 +2680,8 @@
     ]
   },
   {
-    "id": "m_fk2_37",
+    "id": "m_82",
+    "gameNumber": 37,
     "round": 10,
     "date": "2026-02-21",
     "time": "19:00",
@@ -1454,7 +2714,8 @@
     ]
   },
   {
-    "id": "m_fk2_38",
+    "id": "m_83",
+    "gameNumber": 38,
     "round": 10,
     "date": "2026-02-21",
     "time": "20:00",
@@ -1535,7 +2796,8 @@
     ]
   },
   {
-    "id": "m_fk2_39",
+    "id": "m_84",
+    "gameNumber": 39,
     "round": 10,
     "date": "2026-02-22",
     "time": "11:00",
@@ -1600,7 +2862,8 @@
     ]
   },
   {
-    "id": "m_fk2_40",
+    "id": "m_85",
+    "gameNumber": 40,
     "round": 10,
     "date": "2026-02-22",
     "time": "17:00",
@@ -1665,7 +2928,8 @@
     ]
   },
   {
-    "id": "m_fk2_41",
+    "id": "m_86",
+    "gameNumber": 41,
     "round": 11,
     "date": "2026-02-28",
     "time": "11:00",
@@ -1746,7 +3010,8 @@
     ]
   },
   {
-    "id": "m_fk2_42",
+    "id": "m_87",
+    "gameNumber": 42,
     "round": 11,
     "date": "2026-02-28",
     "time": "17:00",
@@ -1827,7 +3092,8 @@
     ]
   },
   {
-    "id": "m_fk2_43",
+    "id": "m_88",
+    "gameNumber": 43,
     "round": 11,
     "date": "2026-02-28",
     "time": "19:00",
@@ -1908,7 +3174,8 @@
     ]
   },
   {
-    "id": "m_fk2_44",
+    "id": "m_89",
+    "gameNumber": 44,
     "round": 11,
     "date": "2026-03-01",
     "time": "16:00",
@@ -1997,7 +3264,8 @@
     ]
   },
   {
-    "id": "m_fk2_45",
+    "id": "m_90",
+    "gameNumber": 45,
     "round": 12,
     "date": "2026-03-07",
     "time": "19:00",
@@ -2110,7 +3378,8 @@
     }
   },
   {
-    "id": "m_fk2_46",
+    "id": "m_91",
+    "gameNumber": 46,
     "round": 12,
     "date": "2026-03-07",
     "time": "20:00",
@@ -2183,7 +3452,8 @@
     }
   },
   {
-    "id": "m_fk2_47",
+    "id": "m_92",
+    "gameNumber": 47,
     "round": 12,
     "date": "2026-03-08",
     "time": "16:00",
@@ -2280,7 +3550,8 @@
     }
   },
   {
-    "id": "m_fk2_48",
+    "id": "m_93",
+    "gameNumber": 48,
     "round": 12,
     "date": "2026-03-08",
     "time": "17:00",
@@ -2345,7 +3616,8 @@
     }
   },
   {
-    "id": "m_fk2_49",
+    "id": "m_94",
+    "gameNumber": 49,
     "round": 13,
     "date": "2026-03-14",
     "time": "11:00",
@@ -2356,7 +3628,7 @@
     "youtube_url": "",
     "goals": [
       {
-        "id": "2ce7da5f-c09c-43d7-906a-7a7ae33e99fc",
+        "id": "efceaf2e-20a6-4124-b3a5-333e40d6e16f",
         "playerId": "pl_0258",
         "teamId": "t_jecheon",
         "half": 1,
@@ -2364,7 +3636,7 @@
         "isOwnGoal": false
       },
       {
-        "id": "6cb7d7e4-c727-4bc9-b017-3dc87263db9d",
+        "id": "f35ff8da-9476-435e-9735-baa29c917f46",
         "playerId": "pl_0258",
         "teamId": "t_jecheon",
         "half": 2,
@@ -2372,7 +3644,7 @@
         "isOwnGoal": false
       },
       {
-        "id": "4567d09c-12bf-43c7-b156-2864c2976069",
+        "id": "47348569-9131-4018-b448-6f32323f7b3f",
         "playerId": "pl_0258",
         "teamId": "t_jecheon",
         "half": 2,
@@ -2380,7 +3652,7 @@
         "isOwnGoal": false
       },
       {
-        "id": "4bc42c73-0a68-4089-8e00-a3cd147da22f",
+        "id": "71f81790-7f3d-4595-8db1-3bace4cdc0e8",
         "playerId": "pl_0268",
         "teamId": "t_jecheon",
         "half": 2,
@@ -2388,7 +3660,7 @@
         "isOwnGoal": false
       },
       {
-        "id": "8bd806bb-d5f1-401f-8da7-85c813ce6358",
+        "id": "ad64ffd0-4e63-49a4-a40c-410c876e03d1",
         "playerId": "pl_0233",
         "teamId": "t_hwaseong",
         "half": 1,
@@ -2396,7 +3668,7 @@
         "isOwnGoal": false
       },
       {
-        "id": "069fa9c8-6f75-43b5-8c7f-b2cf9ab24a10",
+        "id": "76729667-547c-41b4-8362-6f1b67bf08dd",
         "playerId": "pl_0233",
         "teamId": "t_hwaseong",
         "half": 2,
@@ -2404,7 +3676,7 @@
         "isOwnGoal": false
       },
       {
-        "id": "4eecfc76-a996-40f0-873b-ae9568a27d96",
+        "id": "e79d37be-ff8b-402b-9f4d-80385ffc8b03",
         "playerId": "pl_0226",
         "teamId": "t_hwaseong",
         "half": 2,
@@ -2412,7 +3684,7 @@
         "isOwnGoal": false
       },
       {
-        "id": "73be7d92-023f-428f-b917-76fdd864ec23",
+        "id": "51df7ecb-9d4b-450e-96a3-d279cb0c4ad2",
         "playerId": "pl_0227",
         "teamId": "t_hwaseong",
         "half": 1,
@@ -2420,7 +3692,7 @@
         "isOwnGoal": false
       },
       {
-        "id": "a38bbc33-e4fc-4f96-b2e5-313866d02ae4",
+        "id": "572f54e7-6147-4e22-8e35-20b2ceafa01e",
         "playerId": "pl_0235",
         "teamId": "t_hwaseong",
         "half": 2,
@@ -2428,7 +3700,7 @@
         "isOwnGoal": false
       },
       {
-        "id": "56333fcf-1dc0-49f0-b9fe-ebf2cf90145e",
+        "id": "4bee275e-38f3-4ec3-acbd-509aa58317a6",
         "playerId": "pl_0237",
         "teamId": "t_hwaseong",
         "half": 2,
@@ -2436,7 +3708,7 @@
         "isOwnGoal": false
       },
       {
-        "id": "59fc1725-efba-4c6b-a186-34785b59ab54",
+        "id": "8aa14d30-16db-424b-8a7e-24a287874a8d",
         "playerId": "pl_0221",
         "teamId": "t_hwaseong",
         "half": 1,
@@ -2444,11 +3716,19 @@
         "isOwnGoal": false
       },
       {
-        "id": "7c9c5fb2-9ee5-4df8-9ba3-05cec94006f6",
+        "id": "5595ef6b-f146-44eb-8be4-cd8feee73ce1",
         "playerId": "pl_0222",
         "teamId": "t_hwaseong",
         "half": 2,
         "minute": 15,
+        "isOwnGoal": false
+      },
+      {
+        "id": "e88e17e4-100b-4e99-8cc0-f4816da4e692",
+        "playerId": "pl_0221",
+        "teamId": "t_hwaseong",
+        "half": 2,
+        "minute": 17,
         "isOwnGoal": false
       }
     ],
@@ -2458,7 +3738,8 @@
     }
   },
   {
-    "id": "m_fk2_50",
+    "id": "m_95",
+    "gameNumber": 50,
     "round": 13,
     "date": "2026-03-14",
     "time": "19:00",
@@ -2469,7 +3750,7 @@
     "youtube_url": "",
     "goals": [
       {
-        "id": "4d7a85c6-809f-4769-add5-39a13ab71338",
+        "id": "f2cc8cdd-d498-4b07-8428-7e7dda8ff0ac",
         "playerId": "pl_0040",
         "teamId": "t_daegu",
         "half": 2,
@@ -2477,7 +3758,7 @@
         "isOwnGoal": false
       },
       {
-        "id": "43e8357e-454a-4aae-a415-1734f63c24fc",
+        "id": "a6c9aece-1e22-41b8-a333-040f72bace62",
         "playerId": "pl_0044",
         "teamId": "t_daegu",
         "half": 1,
@@ -2485,7 +3766,7 @@
         "isOwnGoal": false
       },
       {
-        "id": "24f57cd4-2ea5-48b1-9491-5062e775473c",
+        "id": "ebec72df-d019-4700-ab33-0e64d8089a8a",
         "playerId": "pl_0044",
         "teamId": "t_daegu",
         "half": 1,
@@ -2493,7 +3774,7 @@
         "isOwnGoal": false
       },
       {
-        "id": "759a5549-6edd-43cb-923c-e64749e7fc4f",
+        "id": "f496791b-c0f9-4fef-aeb2-2d861c8ccd0b",
         "playerId": "pl_0044",
         "teamId": "t_daegu",
         "half": 1,
@@ -2501,7 +3782,7 @@
         "isOwnGoal": false
       },
       {
-        "id": "1cb3df1c-aa26-4bc3-b82c-9b55e6c7262c",
+        "id": "c51dc47b-1e0b-408e-8164-dc36aa2f5076",
         "playerId": "pl_0044",
         "teamId": "t_daegu",
         "half": 1,
@@ -2509,7 +3790,7 @@
         "isOwnGoal": false
       },
       {
-        "id": "955b6e07-3f20-4e44-9e89-ab7d6965d40f",
+        "id": "1967058f-9f35-4892-94dd-de1bd14bf32d",
         "playerId": "pl_0044",
         "teamId": "t_daegu",
         "half": 1,
@@ -2517,7 +3798,7 @@
         "isOwnGoal": false
       },
       {
-        "id": "10628963-31b9-4b72-8dcd-5d55678bfa18",
+        "id": "15f08486-91f1-4155-b8d5-031f01050513",
         "playerId": "pl_0044",
         "teamId": "t_daegu",
         "half": 1,
@@ -2525,7 +3806,7 @@
         "isOwnGoal": false
       },
       {
-        "id": "1acb32f7-e776-49f9-95a7-ee3788cdaab9",
+        "id": "02190d72-487c-420b-8bd0-5ac9307e0915",
         "playerId": "pl_0044",
         "teamId": "t_daegu",
         "half": 2,
@@ -2533,7 +3814,7 @@
         "isOwnGoal": false
       },
       {
-        "id": "33eb0369-d028-4be1-a3c1-5e025cae4302",
+        "id": "a9a37bf7-beef-4eff-95ec-37affb35101e",
         "playerId": "pl_0045",
         "teamId": "t_daegu",
         "half": 2,
@@ -2541,7 +3822,7 @@
         "isOwnGoal": false
       },
       {
-        "id": "6d6c77f5-9df8-41f6-8a13-671170cfe2c1",
+        "id": "6fa08d95-604a-4be5-a23a-a1ab3a0042d4",
         "playerId": "pl_0055",
         "teamId": "t_daegu",
         "half": 1,
@@ -2549,7 +3830,7 @@
         "isOwnGoal": false
       },
       {
-        "id": "512c46ee-0c70-4432-8123-7d3182958307",
+        "id": "53e69207-7a63-4cf2-9f75-ce239a526773",
         "playerId": "pl_0047",
         "teamId": "t_daegu",
         "half": 1,
@@ -2557,12 +3838,20 @@
         "isOwnGoal": false
       },
       {
-        "id": "9bd81bdb-2534-4b24-a574-32dce9aa54f5",
+        "id": "4cbd10bd-2d5d-4b3a-a0d8-09294b417c3b",
         "playerId": "pl_0048",
         "teamId": "t_daegu",
         "half": 2,
         "minute": 17,
         "isOwnGoal": false
+      },
+      {
+        "id": "ea2979cd-dd04-49f8-b2f6-da92055346df",
+        "playerId": "pl_0033",
+        "teamId": "t_daegu",
+        "half": 1,
+        "minute": 19,
+        "isOwnGoal": true
       }
     ],
     "score": {
@@ -2571,7 +3860,8 @@
     }
   },
   {
-    "id": "m_fk2_51",
+    "id": "m_96",
+    "gameNumber": 51,
     "round": 13,
     "date": "2026-03-14",
     "time": "19:00",
@@ -2668,7 +3958,8 @@
     }
   },
   {
-    "id": "m_fk2_52",
+    "id": "m_97",
+    "gameNumber": 52,
     "round": 13,
     "date": "2026-03-14",
     "time": "20:00",
@@ -2781,7 +4072,8 @@
     }
   },
   {
-    "id": "m_fk2_53",
+    "id": "m_98",
+    "gameNumber": 53,
     "round": 14,
     "date": "2026-03-21",
     "time": "17:00",
@@ -2862,7 +4154,8 @@
     }
   },
   {
-    "id": "m_fk2_54",
+    "id": "m_99",
+    "gameNumber": 54,
     "round": 14,
     "date": "2026-03-21",
     "time": "19:00",
@@ -2935,7 +4228,8 @@
     }
   },
   {
-    "id": "m_fk2_55",
+    "id": "m_100",
+    "gameNumber": 55,
     "round": 14,
     "date": "2026-03-22",
     "time": "10:30",
@@ -3000,7 +4294,8 @@
     }
   },
   {
-    "id": "m_fk2_56",
+    "id": "m_101",
+    "gameNumber": 56,
     "round": 14,
     "date": "2026-03-22",
     "time": "16:00",
