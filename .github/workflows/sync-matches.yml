@@ -2,8 +2,8 @@ name: Sync Match Records
 
 on:
   schedule:
-    # 매주 월요일 18:00 KST (UTC 09:00) — 주말 경기 기록지 반영
-    - cron: "0 9 * * 1"
+    # 매주 월요일 14:00 KST (UTC 05:00) — 주말 경기 기록지 반영
+    - cron: "0 5 * * 1"
   workflow_dispatch:
 
 permissions:
