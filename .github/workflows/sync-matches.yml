@@ -2,8 +2,8 @@ name: Sync Match Records
 
 on:
   schedule:
-    # 매주 월요일 18:00 KST (UTC 09:00) — 주말 경기 기록지 반영
-    - cron: "0 9 * * 1"
+    # 매주 월요일 14:00 KST (UTC 05:00) — 주말 경기 기록지 반영
+    - cron: "0 5 * * 1"
   workflow_dispatch:
 
 permissions:
@@ -17,26 +17,25 @@ jobs:
         uses: actions/checkout@v4
         with:
           ref: develop
+          fetch-depth: 0
 
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
           node-version: "20"
 
-      - name: Install sync dependencies
-        working-directory: scripts/sync-matches
+      - name: Install dependencies
         run: npm install
 
       - name: Crawl past SCHEDULED matches
-        working-directory: scripts/sync-matches
         run: |
-          node sync-matches.js fk1 --write
-          node sync-matches.js fk2 --write
+          npx tsx scripts/sync-matches/sync-matches.ts fk1 --write
+          npx tsx scripts/sync-matches/sync-matches.ts fk2 --write
 
       - name: Validate
-        run: node scripts/validation/validate-all.mjs
+        run: npx tsx scripts/validation/validate-all.ts
 
-      - name: Commit and push if changed
+      - name: Commit and push to develop + main if changed
         run: |
           if [ -z "$(git status --porcelain)" ]; then
             echo "No data changes"
@@ -53,3 +52,10 @@ jobs:
           EOF
           )"
           git push origin develop
+
+          # public은 main을 보므로 develop 동기화 후 main에도 반영
+          git fetch origin main
+          git checkout main
+          git merge --ff-only develop
+          git push origin main
+          git checkout develop

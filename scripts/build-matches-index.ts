@@ -3,11 +3,12 @@
  * Build data/masters/matches-index.json from all season division matches.json files.
  *
  * Usage:
- *   node scripts/build-matches-index.mjs
+ *   pnpm build-index
  */
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { writeMatchesIndexIfChanged } from "./lib/matches-index.mjs";
+
+import { writeMatchesIndexIfChanged } from "./lib/matches-index.ts";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 

@@ -2,31 +2,72 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+
 import {
   MATCH_ID_SEQ_PATH,
   isGlobalMatchId,
   parseLegacyGameNumber,
-} from "../lib/match-id.mjs";
-import { MATCHES_INDEX_PATH } from "../lib/matches-index.mjs";
+} from "../lib/match-id.ts";
+import { MATCHES_INDEX_PATH } from "../lib/matches-index.ts";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, "../..");
 const DATA = path.join(ROOT, "data");
-const REPORTS = path.join(ROOT, "reports");
 const MATCH_ID_MAP_PATH = path.join(DATA, "migrations", "match-id-map.json");
 
-function readJson(filePath) {
-  return JSON.parse(fs.readFileSync(filePath, "utf8"));
+type TIdRow = { id: string };
+type TPlayer = TIdRow & { uuid?: unknown };
+type TSeasonDivision = { divisionId: string };
+type TSeason = { id: string; divisions?: TSeasonDivision[] };
+type TTeamSeason = {
+  id: string;
+  teamId: string;
+  divisionId: string;
+  seasonId: string;
+};
+type TRegistration = {
+  id: string;
+  playerId: string;
+  teamId: string;
+  playerUuid?: unknown;
+  legacyPlayerId?: unknown;
+  divisionId?: unknown;
+};
+type TGoal = {
+  id?: string;
+  playerId?: string;
+  teamId?: string;
+  playerUuid?: unknown;
+};
+type TMatch = {
+  id: string;
+  gameNumber?: number;
+  homeTeamId: string;
+  awayTeamId: string;
+  status?: string;
+  score?: { home: number; away: number };
+  goals?: TGoal[];
+};
+type TMatchIdMapEntry = {
+  seasonId: string;
+  divisionId: string;
+  oldId: string;
+  newId: string;
+  gameNumber: number;
+};
+
+function readJson<T>(filePath: string): T {
+  return JSON.parse(fs.readFileSync(filePath, "utf8")) as T;
 }
 
-function listSeasonDirs() {
+function listSeasonDirs(): string[] {
   return fs
     .readdirSync(path.join(DATA, "seasons"), { withFileTypes: true })
     .filter((entry) => entry.isDirectory())
     .map((entry) => entry.name);
 }
 
-function listDivisionDirs(seasonId) {
+function listDivisionDirs(seasonId: string): string[] {
   const root = path.join(DATA, "seasons", seasonId, "division");
   if (!fs.existsSync(root)) {
     return [];
@@ -37,14 +78,18 @@ function listDivisionDirs(seasonId) {
     .map((entry) => entry.name);
 }
 
-function main() {
-  const errors = [];
-  const warnings = [];
-  const summary = {};
+function main(): void {
+  const errors: string[] = [];
+  const warnings: string[] = [];
+  const summary: Record<string, unknown> = {};
 
-  const teams = readJson(path.join(DATA, "masters", "teams.json"));
-  const players = readJson(path.join(DATA, "masters", "players.json"));
-  const divisions = readJson(path.join(DATA, "masters", "divisions.json"));
+  const teams = readJson<TIdRow[]>(path.join(DATA, "masters", "teams.json"));
+  const players = readJson<TPlayer[]>(
+    path.join(DATA, "masters", "players.json")
+  );
+  const divisions = readJson<TIdRow[]>(
+    path.join(DATA, "masters", "divisions.json")
+  );
 
   const teamIds = new Set(teams.map((t) => t.id));
   const playerIds = new Set(players.map((p) => p.id));
@@ -68,17 +113,19 @@ function main() {
 
   let matchCount = 0;
   let goalCount = 0;
-  const goalIds = new Set();
-  const scoreMismatches = [];
-  const globalMatchIds = new Set();
+  const goalIds = new Set<string>();
+  const scoreMismatches: Array<Record<string, unknown>> = [];
+  const globalMatchIds = new Set<string>();
   let maxIssuedMatchNumber = 0;
-  const matchLookup = new Map();
-  /** @type {Map<string, { seasonId: string, divisionId: string }>} */
-  const matchLocations = new Map();
+  const matchLookup = new Map<string, TMatch>();
+  const matchLocations = new Map<
+    string,
+    { seasonId: string; divisionId: string }
+  >();
 
   for (const seasonId of listSeasonDirs()) {
     const seasonPath = path.join(DATA, "seasons", seasonId, "season.json");
-    const season = readJson(seasonPath);
+    const season = readJson<TSeason>(seasonPath);
     if (season.id !== seasonId) {
       errors.push(`season id mismatch: dir=${seasonId} id=${season.id}`);
     }
@@ -98,8 +145,8 @@ function main() {
       seasonId,
       "team_seasons.json"
     );
-    const teamSeasons = readJson(teamSeasonsPath);
-    const teamSeasonKeys = new Set();
+    const teamSeasons = readJson<TTeamSeason[]>(teamSeasonsPath);
+    const teamSeasonKeys = new Set<string>();
     for (const row of teamSeasons) {
       if (!teamIds.has(row.teamId)) {
         errors.push(`${seasonId} team_seasons unknown team ${row.teamId}`);
@@ -129,9 +176,9 @@ function main() {
       seasonId,
       "player_registrations.json"
     );
-    let registrations = [];
+    let registrations: TRegistration[] = [];
     if (fs.existsSync(regsPath)) {
-      registrations = readJson(regsPath);
+      registrations = readJson<TRegistration[]>(regsPath);
       for (const row of registrations) {
         if (!playerIds.has(row.playerId)) {
           errors.push(
@@ -179,7 +226,7 @@ function main() {
         continue;
       }
 
-      const matches = readJson(matchesPath);
+      const matches = readJson<TMatch[]>(matchesPath);
       matchCount += matches.length;
 
       for (const match of matches) {
@@ -199,10 +246,7 @@ function main() {
           maxIssuedMatchNumber = issuedNumber;
         }
 
-        if (
-          !Number.isInteger(match.gameNumber) ||
-          match.gameNumber < 1
-        ) {
+        if (!Number.isInteger(match.gameNumber) || (match.gameNumber ?? 0) < 1) {
           errors.push(
             `match ${match.id} missing/invalid gameNumber (${match.gameNumber})`
           );
@@ -239,7 +283,7 @@ function main() {
             goalIds.add(goal.id);
           }
 
-          if (!playerIds.has(goal.playerId)) {
+          if (!playerIds.has(goal.playerId ?? "")) {
             errors.push(
               `match ${match.id} goal unknown player ${goal.playerId}`
             );
@@ -252,7 +296,7 @@ function main() {
           if (goal.playerUuid) {
             errors.push(`match ${match.id} goal still has playerUuid`);
           }
-          if (!teamIds.has(goal.teamId)) {
+          if (!teamIds.has(goal.teamId ?? "")) {
             errors.push(`match ${match.id} goal unknown team ${goal.teamId}`);
           }
 
@@ -297,15 +341,15 @@ function main() {
   if (!fs.existsSync(seqPath)) {
     errors.push(`missing match id sequence file: ${MATCH_ID_SEQ_PATH}`);
   } else {
-    const seq = readJson(seqPath);
+    const seq = readJson<{ lastIssued?: number }>(seqPath);
     summary.matchIdSeq = seq;
-    if (!Number.isInteger(seq.lastIssued) || seq.lastIssued < 0) {
+    if (!Number.isInteger(seq.lastIssued) || (seq.lastIssued ?? -1) < 0) {
       errors.push("match-id-seq.lastIssued must be a non-negative integer");
-    } else if (seq.lastIssued < maxIssuedMatchNumber) {
+    } else if ((seq.lastIssued as number) < maxIssuedMatchNumber) {
       errors.push(
         `match-id-seq.lastIssued (${seq.lastIssued}) < max match number (${maxIssuedMatchNumber})`
       );
-    } else if (seq.lastIssued > maxIssuedMatchNumber) {
+    } else if ((seq.lastIssued as number) > maxIssuedMatchNumber) {
       warnings.push(
         `match-id-seq.lastIssued (${seq.lastIssued}) > max match number (${maxIssuedMatchNumber}) — deleted ids not reused`
       );
@@ -313,9 +357,9 @@ function main() {
   }
 
   if (fs.existsSync(MATCH_ID_MAP_PATH)) {
-    const mapDoc = readJson(MATCH_ID_MAP_PATH);
-    const mapKeys = new Set();
-    const mapNewIds = new Set();
+    const mapDoc = readJson<{ entries?: TMatchIdMapEntry[] }>(MATCH_ID_MAP_PATH);
+    const mapKeys = new Set<string>();
+    const mapNewIds = new Set<string>();
     let mapOk = 0;
 
     for (const entry of mapDoc.entries ?? []) {
@@ -372,7 +416,10 @@ function main() {
       `missing matches index: ${path.relative(ROOT, MATCHES_INDEX_PATH)}`
     );
   } else {
-    const indexDoc = readJson(MATCHES_INDEX_PATH);
+    const indexDoc = readJson<{
+      count?: number;
+      matches?: Record<string, { seasonId?: string; divisionId?: string }>;
+    }>(MATCHES_INDEX_PATH);
     const indexMatches =
       indexDoc.matches && typeof indexDoc.matches === "object"
         ? indexDoc.matches
@@ -420,9 +467,7 @@ function main() {
           );
           continue;
         }
-        if (
-          !matchLookup.has(`${loc.seasonId}|${loc.divisionId}|${id}`)
-        ) {
+        if (!matchLookup.has(`${loc.seasonId}|${loc.divisionId}|${id}`)) {
           errors.push(
             `matches-index ${id} not found in ${loc.seasonId}/${loc.divisionId}/matches.json`
           );
@@ -459,11 +504,7 @@ function main() {
     finishedAt: new Date().toISOString(),
   };
 
-  fs.mkdirSync(REPORTS, { recursive: true });
-  const reportPath = path.join(REPORTS, `validation-${Date.now()}.json`);
-  fs.writeFileSync(reportPath, `${JSON.stringify(report, null, 2)}\n`);
   console.log(JSON.stringify(report, null, 2));
-  console.log(`\nReport: ${path.relative(ROOT, reportPath)}`);
   process.exitCode = errors.length === 0 ? 0 : 1;
 }
 

@@ -1,0 +1,20 @@
+{
+  "name": "futsal-league-data",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "sync": "tsx scripts/sync-matches/sync-matches.ts",
+    "validate": "tsx scripts/validation/validate-all.ts",
+    "build-index": "tsx scripts/build-matches-index.ts",
+    "test:parser": "tsx scripts/sync-matches/record-parser.test.ts"
+  },
+  "dependencies": {
+    "axios": "^1.13.5",
+    "cheerio": "^1.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}

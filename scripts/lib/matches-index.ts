@@ -5,7 +5,8 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { isGlobalMatchId } from "./match-id.mjs";
+
+import { isGlobalMatchId } from "./match-id.ts";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..");
 const DATA = path.join(ROOT, "data");
@@ -15,11 +16,26 @@ export const MATCHES_INDEX_PATH = path.join(
   "matches-index.json"
 );
 
-function readJson(filePath) {
-  return JSON.parse(fs.readFileSync(filePath, "utf8"));
+type TMatchLocation = {
+  seasonId: string;
+  divisionId: string;
+};
+
+type TMatchesIndex = {
+  version: 1;
+  count: number;
+  matches: Record<string, TMatchLocation>;
+};
+
+type TMatchRow = {
+  id: string;
+};
+
+function readJson<T>(filePath: string): T {
+  return JSON.parse(fs.readFileSync(filePath, "utf8")) as T;
 }
 
-function listSeasonDirs() {
+function listSeasonDirs(): string[] {
   return fs
     .readdirSync(path.join(DATA, "seasons"), { withFileTypes: true })
     .filter((entry) => entry.isDirectory())
@@ -27,7 +43,7 @@ function listSeasonDirs() {
     .sort();
 }
 
-function listDivisionDirs(seasonId) {
+function listDivisionDirs(seasonId: string): string[] {
   const root = path.join(DATA, "seasons", seasonId, "division");
   if (!fs.existsSync(root)) {
     return [];
@@ -39,21 +55,16 @@ function listDivisionDirs(seasonId) {
     .sort();
 }
 
-function matchIdNumber(matchId) {
+function matchIdNumber(matchId: string): number {
   return Number(String(matchId).replace(/^m_/, ""));
 }
 
-/**
- * @returns {{
- *   index: { version: 1, count: number, matches: Record<string, { seasonId: string, divisionId: string }> },
- *   duplicates: string[]
- * }}
- */
-export function buildMatchesIndex() {
-  /** @type {Record<string, { seasonId: string, divisionId: string }>} */
-  const locations = {};
-  /** @type {string[]} */
-  const duplicates = [];
+export function buildMatchesIndex(): {
+  index: TMatchesIndex;
+  duplicates: string[];
+} {
+  const locations: Record<string, TMatchLocation> = {};
+  const duplicates: string[] = [];
 
   for (const seasonId of listSeasonDirs()) {
     for (const divisionId of listDivisionDirs(seasonId)) {
@@ -68,7 +79,7 @@ export function buildMatchesIndex() {
       if (!fs.existsSync(matchesPath)) {
         continue;
       }
-      const matches = readJson(matchesPath);
+      const matches = readJson<TMatchRow[]>(matchesPath);
       for (const match of matches) {
         const id = match.id;
         if (!isGlobalMatchId(id)) {
@@ -97,8 +108,7 @@ export function buildMatchesIndex() {
   const orderedKeys = Object.keys(locations).sort(
     (a, b) => matchIdNumber(a) - matchIdNumber(b)
   );
-  /** @type {Record<string, { seasonId: string, divisionId: string }>} */
-  const matches = {};
+  const matches: Record<string, TMatchLocation> = {};
   for (const id of orderedKeys) {
     matches[id] = locations[id];
   }
@@ -113,19 +123,18 @@ export function buildMatchesIndex() {
   };
 }
 
-export function serializeMatchesIndex(index) {
+export function serializeMatchesIndex(index: TMatchesIndex): string {
   return `${JSON.stringify(index, null, 2)}\n`;
 }
 
-/**
- * Write index only when content changes.
- * @returns {{ written: boolean, count: number, path: string }}
- */
-export function writeMatchesIndexIfChanged() {
+export function writeMatchesIndexIfChanged(): {
+  written: boolean;
+  count: number;
+  path: string;
+} {
   const { index, duplicates } = buildMatchesIndex();
   if (duplicates.length > 0) {
-    const message = duplicates.join("\n");
-    throw new Error(`duplicate match ids:\n${message}`);
+    throw new Error(`duplicate match ids:\n${duplicates.join("\n")}`);
   }
 
   const next = serializeMatchesIndex(index);

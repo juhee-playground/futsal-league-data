@@ -1,36 +1,86 @@
 /**
  * futsal.or.kr gameLeagueRecord HTML parser.
  *
- * Own-goal rule (simple): if the raw goal cell contains "og" (any case) → isOwnGoal true.
- *
- * Goal cell examples:
- *   "12"      → minute 12, isOwnGoal false
- *   "12(og"   → minute 12, isOwnGoal true  (closing ')' often truncated)
- *   "12(og)"  → minute 12, isOwnGoal true
- *   "og(4)"   → minute 4,  isOwnGoal true
- *   "og(1)"   → minute 1,  isOwnGoal true
- *   "og(19"   → minute 19, isOwnGoal true
- *   "22(og"   → absolute minute 22 → half 2 / minute 2, isOwnGoal true
- *
- * Minute: first digit group in the cell (before or after og).
- * 비고: table row labeled 비/고 (문자 사이 br), content kept as raw text.
+ * Own-goal rule: if the raw goal cell contains "og" (any case) → isOwnGoal true.
+ * Minute: first digit group in the cell. 비고 goals stay separate until mapped.
  */
 
-import { randomUUID } from "crypto";
+import { randomUUID } from "node:crypto";
+
+import type { CheerioAPI, Cheerio } from "cheerio";
+import type { AnyNode, Element } from "domhandler";
 
 export const GOAL_COL_START = 7;
 
-/** @param {string|number} val */
-export function isOwnGoalText(val) {
+export type THalfMinute = {
+  half: number;
+  minute: number;
+};
+
+export type TGoal = {
+  id: string;
+  playerId: string;
+  teamId: string;
+  half: number;
+  minute: number;
+  isOwnGoal: boolean;
+};
+
+export type TPlayerResolveResult = {
+  playerId: string;
+  created: boolean;
+  player?: { id: string; name: string };
+  reg?: unknown;
+};
+
+export type TResolvePlayer = (
+  teamId: string,
+  shirtNumber: string,
+  name: string,
+  matchDate: string
+) => TPlayerResolveResult;
+
+export type TTeamHint = {
+  teamId: string;
+  name: string;
+};
+
+export type TRemarks = {
+  home: string;
+  away: string;
+  combined: string;
+  rows: string[];
+};
+
+export type TRemarkCard = {
+  shirtNumber: string;
+  playerName: string;
+  absoluteMinute: number;
+  kind: string;
+};
+
+export type TRemarkGoalCandidate = {
+  source: "remarks";
+  side: "home" | "away";
+  teamId: string | null;
+  absoluteMinute: number;
+  half: number;
+  minute: number;
+  playerId: null;
+  playerName: string | null;
+  shirtNumber: string | null;
+  isOwnGoal: false;
+  rawSnippet: string;
+  mappingStatus: "player_unmapped" | "ready_for_review" | "duplicate_of_cell";
+  note?: string;
+  duplicateOfCell?: boolean;
+};
+
+export function isOwnGoalText(val: string | number): boolean {
   return /og/i.test(String(val));
 }
 
-/**
- * Extract absolute minute from a goal cell, then map to { half, minute }.
- * @param {string|number} val
- * @returns {{ half: number, minute: number } | null}
- */
-export function parseMinute(val) {
+export function parseMinute(val: string | number): THalfMinute | null {
   const match = String(val).match(/(\d+)/);
   if (!match) return null;
   const n = Number.parseInt(match[1], 10);
@@ -40,8 +90,11 @@ export function parseMinute(val) {
   return { half: 2, minute: 20 };
 }
 
-export function collectGoalValues(cells, $) {
-  const values = [];
+export function collectGoalValues(
+  cells: Cheerio<Element>,
+  $: CheerioAPI
+): string[] {
+  const values: string[] = [];
   for (let i = GOAL_COL_START; i < cells.length; i++) {
     const val = $(cells[i]).text().trim();
     if (val) values.push(val);
@@ -49,21 +102,35 @@ export function collectGoalValues(cells, $) {
   return values;
 }
 
-/**
- * Extract goals from one side's roster table.
- * Own-goal credit goes to opponentTeamId.
- */
 export function extractGoals(
-  $,
-  table,
-  teamId,
-  opponentTeamId,
-  resolvePlayer,
-  matchDate
-) {
-  const goals = [];
-  const created = [];
-  const rawGoalCells = [];
+  $: CheerioAPI,
+  table: Cheerio<AnyNode>,
+  teamId: string,
+  opponentTeamId: string,
+  resolvePlayer: TResolvePlayer,
+  matchDate: string
+): {
+  goals: TGoal[];
+  created: TPlayerResolveResult[];
+  rawGoalCells: Array<{
+    shirtNumber: string;
+    playerName: string;
+    teamId: string;
+    raw: string;
+    isOwnGoal: boolean;
+    parsed: THalfMinute | null;
+  }>;
+} {
+  const goals: TGoal[] = [];
+  const created: TPlayerResolveResult[] = [];
+  const rawGoalCells: Array<{
+    shirtNumber: string;
+    playerName: string;
+    teamId: string;
+    raw: string;
+    isOwnGoal: boolean;
+    parsed: THalfMinute | null;
+  }> = [];
 
   table.find("tr").each((_, row) => {
     const cells = $(row).find("td.record_text_bg2");
@@ -88,7 +155,7 @@ export function extractGoals(
         teamId,
         raw: val,
         isOwnGoal: ownGoal,
-        parsed
+        parsed,
       });
       if (!parsed) continue;
 
@@ -98,7 +165,7 @@ export function extractGoals(
         teamId: ownGoal && opponentTeamId ? opponentTeamId : teamId,
         half: parsed.half,
         minute: parsed.minute,
-        isOwnGoal: ownGoal
+        isOwnGoal: ownGoal,
       });
     }
   });
@@ -106,13 +173,8 @@ export function extractGoals(
   return { goals, created, rawGoalCells };
 }
 
-/**
- * Extract 비고 rows from home/away roster tables.
- * Label cell contains 비<br>고 (vertical text).
- * @returns {{ home: string, away: string, combined: string, rows: string[] }}
- */
-export function extractRemarks($) {
-  const rows = [];
+export function extractRemarks($: CheerioAPI): TRemarks {
+  const rows: string[] = [];
   $("tr").each((_, tr) => {
     const label = $(tr)
       .children("td")
@@ -137,61 +199,30 @@ export function extractRemarks($) {
   return { home, away, combined, rows };
 }
 
-/**
- * Parse card notes from a single 비고 string.
- * Example: "37번 장은현 25분경고"
- * These must NEVER be treated as goals.
- */
-export function extractRemarkCards(remarkText) {
+export function extractRemarkCards(remarkText: string): TRemarkCard[] {
   const text = String(remarkText || "");
-  const cards = [];
-  const re =
-    /(\d+)\s*번\s*([가-힣A-Za-z·]+)\s*(\d+)\s*분\s*(경고|퇴장)/g;
-  let match;
+  const cards: TRemarkCard[] = [];
+  const re = /(\d+)\s*번\s*([가-힣A-Za-z·]+)\s*(\d+)\s*분\s*(경고|퇴장)/g;
+  let match: RegExpExecArray | null;
   while ((match = re.exec(text)) !== null) {
     cards.push({
       shirtNumber: match[1],
       playerName: match[2],
       absoluteMinute: Number(match[3]),
-      kind: match[4]
+      kind: match[4],
     });
   }
   return cards;
 }
 
-/**
- * Parse unnamed/named goal mentions from a single 비고 string.
- *
- * Supported goal phrases:
- *   "21분, 38분 득점"
- *   "21분 38분 득점"
- *   "21분,38분득점"
- *
- * Team is taken from which side's 비고 row this text came from.
- * Player is set ONLY when the goal phrase itself names a scorer.
- * Nearby card notes (e.g. "37번 장은현 25분경고") are NOT used as scorers.
- *
- * @returns {Array<{
- *   source: 'remarks',
- *   side: 'home'|'away',
- *   teamId: string|null,
- *   absoluteMinute: number,
- *   half: number,
- *   minute: number,
- *   playerId: null,
- *   playerName: string|null,
- *   shirtNumber: string|null,
- *   isOwnGoal: false,
- *   rawSnippet: string,
- *   mappingStatus: 'player_unmapped'|'ready_for_review'
- * }>}
- */
 export function extractRemarkGoalCandidates(
-  remarkText,
-  side,
-  sideTeamId
-) {
-  const text = String(remarkText || "").replace(/\s+/g, " ").trim();
+  remarkText: string,
+  side: "home" | "away",
+  sideTeamId: string | null
+): TRemarkGoalCandidate[] {
+  const text = String(remarkText || "")
+    .replace(/\s+/g, " ")
+    .trim();
   if (!text) return [];
 
   const cards = extractRemarkCards(text);
@@ -199,10 +230,10 @@ export function extractRemarkGoalCandidates(
     cards.map((c) => `${c.shirtNumber}|${c.playerName}|${c.absoluteMinute}`)
   );
 
-  const candidates = [];
+  const candidates: TRemarkGoalCandidate[] = [];
   const goalPhraseRe =
     /(?:(\d+)\s*번\s*([가-힣A-Za-z·]+)\s+)?((?:\d+\s*분\s*,?\s*)+)\s*득점/g;
-  let match;
+  let match: RegExpExecArray | null;
   while ((match = goalPhraseRe.exec(text)) !== null) {
     const shirtNumber = match[1] ?? null;
     const playerName = match[2] ?? null;
@@ -211,7 +242,6 @@ export function extractRemarkGoalCandidates(
       Number(m[1])
     );
     for (const absoluteMinute of minutes) {
-      // Ignore if this minute+player is actually a card note only.
       if (
         shirtNumber &&
         playerName &&
@@ -237,32 +267,28 @@ export function extractRemarkGoalCandidates(
         mappingStatus: named ? "ready_for_review" : "player_unmapped",
         note: named
           ? "비고에 선수+득점이 함께 기재됨 — 등록 대조 후 반영 후보"
-          : "비고에 득점 분만 기재됨 — 선수 미지정 (경고 선수와 연결 금지)"
+          : "비고에 득점 분만 기재됨 — 선수 미지정 (경고 선수와 연결 금지)",
       });
     }
   }
   return candidates;
 }
 
-/**
- * Extract remark goal candidates from home/away 비고 rows.
- */
 export function extractRemarkGoalsFromSides(
-  remarks,
-  homeTeamId,
-  awayTeamId
-) {
+  remarks: TRemarks,
+  homeTeamId: string,
+  awayTeamId: string
+): TRemarkGoalCandidate[] {
   return [
     ...extractRemarkGoalCandidates(remarks.home, "home", homeTeamId),
-    ...extractRemarkGoalCandidates(remarks.away, "away", awayTeamId)
+    ...extractRemarkGoalCandidates(remarks.away, "away", awayTeamId),
   ];
 }
 
-/**
- * Drop remark candidates that already exist in cell goals
- * (same credited team + half + minute).
- */
-export function dedupeRemarkGoalsAgainstCellGoals(remarkGoals, cellGoals) {
+export function dedupeRemarkGoalsAgainstCellGoals(
+  remarkGoals: TRemarkGoalCandidate[],
+  cellGoals: Array<Pick<TGoal, "teamId" | "half" | "minute" | "isOwnGoal">>
+): TRemarkGoalCandidate[] {
   const cellKeys = new Set(
     (cellGoals || []).map(
       (g) => `${g.teamId}|${g.half}|${g.minute}|${Boolean(g.isOwnGoal)}`
@@ -274,20 +300,19 @@ export function dedupeRemarkGoalsAgainstCellGoals(remarkGoals, cellGoals) {
     return {
       ...g,
       duplicateOfCell,
-      mappingStatus: duplicateOfCell ? "duplicate_of_cell" : g.mappingStatus
+      mappingStatus: duplicateOfCell ? "duplicate_of_cell" : g.mappingStatus,
     };
   });
 }
 
-/** Notes-pattern OG: "청주 6번 박성민 24분 - OG" */
 export function extractOwnGoalsFromNotes(
-  $,
-  teams,
-  homeTeamId,
-  awayTeamId,
-  resolvePlayer,
-  matchDate
-) {
+  $: CheerioAPI,
+  teams: TTeamHint[],
+  homeTeamId: string,
+  awayTeamId: string,
+  resolvePlayer: TResolvePlayer,
+  matchDate: string
+): { goals: TGoal[]; created: TPlayerResolveResult[]; remarks: TRemarks } {
   const remarks = extractRemarks($);
   const text = [remarks.combined, $("body").text()]
     .join(" ")
@@ -295,9 +320,9 @@ export function extractOwnGoalsFromNotes(
     .replace(/\s+/g, " ");
   const re =
     /([가-힣A-Za-z0-9]+)\s+(\d+)번\s+([가-힣A-Za-z·]+)\s+(\d+)분\s*-\s*OG/gi;
-  const goals = [];
-  const created = [];
-  let match;
+  const goals: TGoal[] = [];
+  const created: TPlayerResolveResult[] = [];
+  let match: RegExpExecArray | null;
   while ((match = re.exec(text)) !== null) {
     const [, teamLabel, shirt, name, minuteRaw] = match;
     const scorerTeamId = resolveTeamIdByLabel(teamLabel, teams);
@@ -324,13 +349,16 @@ export function extractOwnGoalsFromNotes(
       teamId: creditedTeamId,
       half: parsed.half,
       minute: parsed.minute,
-      isOwnGoal: true
+      isOwnGoal: true,
     });
   }
   return { goals, created, remarks };
 }
 
-export function resolveTeamIdByLabel(label, teams) {
+export function resolveTeamIdByLabel(
+  label: string,
+  teams: TTeamHint[]
+): string | null {
   const raw = String(label).trim();
   const ranked = teams
     .map((t) => {
@@ -342,30 +370,32 @@ export function resolveTeamIdByLabel(label, teams) {
       if (raw.includes(t.name)) return { teamId: t.teamId, score: 40 };
       return null;
     })
-    .filter(Boolean)
+    .filter((row): row is { teamId: string; score: number } => row !== null)
     .sort((a, b) => b.score - a.score);
   return ranked[0]?.teamId ?? null;
 }
 
-export function extractMatchMeta($) {
+export function extractMatchMeta($: CheerioAPI): {
+  score: { home: number; away: number };
+  matchDate: string | null;
+  gameNumber: number | null;
+  teamNames: string[];
+} {
   const scores = $(".record_20")
     .map((_, el) => Number($(el).text().trim()))
     .get();
   const body = $("body").text().replace(/\s+/g, " ");
   const dateMatch = body.match(/(20\d{2}-\d{2}-\d{2})/);
   const gameNoMatch = body.match(/경기번호\s*(\d+)/);
-  const homeName =
-    $("td.record_text_bg")
-      .filter((_, el) => $(el).text().includes("클럽") || $(el).text().trim().length > 2)
-      .eq(0)
-      .text()
-      .trim() || null;
 
-  // Team names appear in the scoreboard block
-  const teamNames = [];
+  const teamNames: string[] = [];
   $("td.record_text_bg").each((_, el) => {
     const t = $(el).text().replace(/\s+/g, " ").trim();
-    if (t && /FS|풋살|불스|덴포스|제너|LBFS|WFS|위민|시민/.test(t) && t.length < 40) {
+    if (
+      t &&
+      /FS|풋살|불스|덴포스|제너|LBFS|WFS|위민|시민/.test(t) &&
+      t.length < 40
+    ) {
       teamNames.push(t);
     }
   });
@@ -374,15 +404,12 @@ export function extractMatchMeta($) {
     score: { home: scores[0] || 0, away: scores[1] || 0 },
     matchDate: dateMatch?.[1] ?? null,
     gameNumber: gameNoMatch ? Number(gameNoMatch[1]) : null,
-    teamNames: [...new Set(teamNames)].slice(0, 4)
+    teamNames: [...new Set(teamNames)].slice(0, 4),
   };
 }
 
-/**
- * Deduplicate goals that appear both in cells and notes (same player/half/minute/og).
- */
-export function mergeGoals(primary, extras) {
-  const key = (g) =>
+export function mergeGoals(primary: TGoal[], extras: TGoal[]): TGoal[] {
+  const key = (g: TGoal) =>
     `${g.playerId}|${g.teamId}|${g.half}|${g.minute}|${Boolean(g.isOwnGoal)}`;
   const seen = new Set(primary.map(key));
   const merged = [...primary];
