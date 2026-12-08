@@ -35,28 +35,34 @@ jobs:
       - name: Validate
         run: npx tsx scripts/validation/validate-all.ts
 
-      - name: Commit and push to develop + main if changed
+      - name: Push crawl to develop, then sync main
         run: |
-          if [ -z "$(git status --porcelain)" ]; then
-            echo "No data changes"
-            exit 0
-          fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/masters/players.json \
-            data/seasons/*/player_registrations.json \
-            data/seasons/*/division/*/matches.json
-          git commit -m "$(cat <<'EOF'
-          chore: 주간 경기 기록 자동 동기화
 
-          EOF
-          )"
-          git push origin develop
+          # 1) 새 크롤 결과가 있으면 develop에 커밋·푸시
+          if [ -n "$(git status --porcelain)" ]; then
+            git add data/masters/players.json \
+              data/seasons/*/player_registrations.json \
+              data/seasons/*/division/*/matches.json
+            git commit -m "$(cat <<'EOF'
+            chore: 주간 경기 기록 자동 동기화
 
-          # public은 main을 보므로 develop 동기화 후 main에도 반영
-          # (브랜치가 갈라진 경우 ff-only는 실패하므로 일반 merge 사용)
-          git fetch origin main
-          git checkout main
-          git merge develop -m "chore: merge weekly match sync from develop"
-          git push origin main
+            EOF
+            )"
+            git push origin develop
+          else
+            echo "No new crawl changes on working tree"
+          fi
+
+          # 2) 크롤 변경이 없어도 develop이 앞서면 main에 반영
+          #    (public은 main을 봄. 이전 실행이 develop만 반영하고 main 머지가 실패한 경우 대비)
+          git fetch origin main develop
+          git checkout -B main origin/main
+          if git merge-base --is-ancestor origin/develop HEAD; then
+            echo "main already contains develop — nothing to sync"
+          else
+            git merge origin/develop -m "chore: merge weekly match sync from develop"
+            git push origin main
+          fi
           git checkout develop
