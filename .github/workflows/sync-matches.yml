@@ -56,7 +56,6 @@ jobs:
           fi
 
           # 2) 크롤 변경이 없어도 develop이 앞서면 main에 반영
-          #    (public은 main을 봄. 이전 실행이 develop만 반영하고 main 머지가 실패한 경우 대비)
           git fetch origin main develop
           git checkout -B main origin/main
           if git merge-base --is-ancestor origin/develop HEAD; then
