@@ -1555,5 +1555,32 @@
     "shirtNumber": 6,
     "startDate": "2026-11-29",
     "endDate": null
+  },
+  {
+    "id": "pr_pl_0450_2026-2027_gunsan",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0450",
+    "teamId": "t_gunsan",
+    "shirtNumber": 21,
+    "startDate": "2026-12-05",
+    "endDate": null
+  },
+  {
+    "id": "pr_pl_0451_2026-2027_gumi",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0451",
+    "teamId": "t_gumi",
+    "shirtNumber": 16,
+    "startDate": "2026-12-05",
+    "endDate": null
+  },
+  {
+    "id": "pr_pl_0452_2026-2027_jecheon",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0452",
+    "teamId": "t_jecheon",
+    "shirtNumber": 14,
+    "startDate": "2026-12-05",
+    "endDate": null
   }
 ]
