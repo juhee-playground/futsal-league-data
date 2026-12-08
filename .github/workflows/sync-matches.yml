@@ -45,11 +45,7 @@ jobs:
             git add data/masters/players.json \
               data/seasons/*/player_registrations.json \
               data/seasons/*/division/*/matches.json
-            git commit -m "$(cat <<'EOF'
-            chore: 주간 경기 기록 자동 동기화
-
-            EOF
-            )"
+            git commit -m "chore: 주간 경기 기록 자동 동기화"
             git push origin develop
           else
             echo "No new crawl changes on working tree"
