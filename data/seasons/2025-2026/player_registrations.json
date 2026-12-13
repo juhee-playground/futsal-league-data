@@ -1737,9 +1737,9 @@
     "endDate": null
   },
   {
-    "id": "pr_pl_0171_2025-2026_gumi",
+    "id": "pr_pl_0474_2025-2026_gumi",
     "seasonId": "2025-2026",
-    "playerId": "pl_0171",
+    "playerId": "pl_0474",
     "teamId": "t_gumi",
     "shirtNumber": 6,
     "startDate": "2025-11-15",
@@ -2624,15 +2624,6 @@
     "playerId": "pl_0363",
     "teamId": "t_yongin",
     "shirtNumber": 14,
-    "startDate": "2025-11-15",
-    "endDate": null
-  },
-  {
-    "id": "pr_pl_0364_2025-2026_yongin",
-    "seasonId": "2025-2026",
-    "playerId": "pl_0364",
-    "teamId": "t_yongin",
-    "shirtNumber": 15,
     "startDate": "2025-11-15",
     "endDate": null
   },

@@ -32,7 +32,7 @@ export const TEAM_CLUB_IDS: Record<string, string> = {
   t_jecheon: "didfc",
   t_cheongju: "CHFS",
   t_incheon: "IncheonFS",
-  t_incheon_zd: "IncheonZD",
+  t_incheon_zd: "agonFutsal",
 };
 
 /**
