@@ -61,7 +61,8 @@
     "viceCaptainPlayerIds": [
       "pl_0374",
       "pl_0373"
-    ]
+    ],
+    "logo": "team_yongin_2026-2027.jpg"
   },
   {
     "id": "ts_2026-2027_hwaseong",
@@ -93,7 +94,8 @@
     "seasonId": "2026-2027",
     "divisionId": "fk2",
     "name": "군산FS",
-    "status": "ACTIVE"
+    "status": "ACTIVE",
+    "logo": "team_gunsan_2026-2027.jpg"
   },
   {
     "id": "ts_2026-2027_jecheon",
@@ -102,7 +104,7 @@
     "divisionId": "fk2",
     "name": "제천시민풋살구단",
     "status": "ACTIVE",
-    "logo": null
+    "logo": "team_jecheon_2026-2027.jpg"
   },
   {
     "id": "ts_2026-2027_cheongju",
