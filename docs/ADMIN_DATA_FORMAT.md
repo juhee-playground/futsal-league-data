@@ -92,9 +92,13 @@ data/
   "seasonId": "2026-2027",
   "divisionId": "fk1",
   "name": "용인지솔FS",
+  "logo": null,
   "status": "ACTIVE"
 }
 ```
+
+`logo`는 선택 필드이며 시즌별 엠블럼 파일명을 저장합니다. 값이 `null`이면 `masters/teams.json`의 기본 로고를 사용합니다. 시즌 도중 엠블럼이 바뀌어도 과거 시즌 로고를 보존하려면 각 `team_seasons` 행에 해당 시즌의 파일명을 기록합니다.
+시즌 팀에만 적용되는 리더십과 영구결번 정보는 선택 필드 `captainPlayerId`, `viceCaptainPlayerIds`, `retiredNumbers`에 기록할 수 있습니다. 등번호 영구결번은 선수 등록으로 만들지 않고 `retiredNumbers`에 둡니다.
 
 ### `player_registrations.json`
 
