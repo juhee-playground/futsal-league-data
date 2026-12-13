@@ -166,7 +166,7 @@
     "seasonId": "2026-2027",
     "playerId": "pl_0068",
     "teamId": "t_eunpyeong",
-    "shirtNumber": 30,
+    "shirtNumber": 22,
     "startDate": "2026-11-15",
     "endDate": null
   },
@@ -1481,7 +1481,7 @@
     "playerId": "pl_0171",
     "teamId": "t_daegu",
     "shirtNumber": 44,
-    "startDate": "2026-11-14",
+    "startDate": "2026-07-27",
     "endDate": null
   },
   {
@@ -1494,12 +1494,12 @@
     "endDate": null
   },
   {
-    "id": "pr_pl_0444_2026-2027_eunpyeong",
+    "id": "pr_pl_0343_2026-2027_eunpyeong",
     "seasonId": "2026-2027",
-    "playerId": "pl_0444",
+    "playerId": "pl_0343",
     "teamId": "t_eunpyeong",
     "shirtNumber": 9,
-    "startDate": "2026-11-21",
+    "startDate": "",
     "endDate": null
   },
   {
@@ -1581,6 +1581,915 @@
     "teamId": "t_jecheon",
     "shirtNumber": 14,
     "startDate": "2026-12-05",
+    "endDate": null
+  },
+  {
+    "id": "pr_pl_0453_2026-2027_gangwon",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0453",
+    "teamId": "t_gangwon",
+    "shirtNumber": 3,
+    "startDate": "2026-11-05",
+    "endDate": null
+  },
+  {
+    "id": "pr_pl_0346_2026-2027_gangwon",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0346",
+    "teamId": "t_gangwon",
+    "shirtNumber": 1,
+    "startDate": "2026-11-10",
+    "endDate": null
+  },
+  {
+    "id": "pr_pl_0018_2026-2027_gangwon",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0018",
+    "teamId": "t_gangwon",
+    "shirtNumber": 2,
+    "startDate": "2026-11-04",
+    "endDate": null
+  },
+  {
+    "id": "pr_pl_0454_2026-2027_incheon_zd",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0454",
+    "teamId": "t_incheon_zd",
+    "shirtNumber": 3,
+    "startDate": "2026-11-14",
+    "endDate": null
+  },
+  {
+    "id": "pr_pl_0455_2026-2027_incheon_zd",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0455",
+    "teamId": "t_incheon_zd",
+    "shirtNumber": 4,
+    "startDate": "2026-11-14",
+    "endDate": null
+  },
+  {
+    "id": "pr_pl_0456_2026-2027_incheon_zd",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0456",
+    "teamId": "t_incheon_zd",
+    "shirtNumber": 5,
+    "startDate": "2026-11-14",
+    "endDate": null
+  },
+  {
+    "id": "pr_pl_0213_2026-2027_incheon_zd",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0213",
+    "teamId": "t_incheon_zd",
+    "shirtNumber": 9,
+    "startDate": "2026-11-14",
+    "endDate": null
+  },
+  {
+    "id": "pr_pl_0076_2026-2027_incheon_zd",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0076",
+    "teamId": "t_incheon_zd",
+    "shirtNumber": 11,
+    "startDate": "2026-11-14",
+    "endDate": null
+  },
+  {
+    "id": "pr_pl_0296_2026-2027_incheon_zd",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0296",
+    "teamId": "t_incheon_zd",
+    "shirtNumber": 12,
+    "startDate": "2026-11-14",
+    "endDate": null
+  },
+  {
+    "id": "pr_pl_0457_2026-2027_incheon_zd",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0457",
+    "teamId": "t_incheon_zd",
+    "shirtNumber": 18,
+    "startDate": "2026-11-14",
+    "endDate": null
+  },
+  {
+    "id": "pr_pl_0301_2026-2027_incheon_zd",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0301",
+    "teamId": "t_incheon_zd",
+    "shirtNumber": 20,
+    "startDate": "2026-11-14",
+    "endDate": null
+  },
+  {
+    "id": "pr_pl_0308_2026-2027_incheon_zd",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0308",
+    "teamId": "t_incheon_zd",
+    "shirtNumber": 21,
+    "startDate": "2026-11-14",
+    "endDate": null
+  },
+  {
+    "id": "pr_pl_0297_2026-2027_incheon_zd",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0297",
+    "teamId": "t_incheon_zd",
+    "shirtNumber": 22,
+    "startDate": "2026-11-14",
+    "endDate": null
+  },
+  {
+    "id": "pr_pl_0458_2026-2027_incheon_zd",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0458",
+    "teamId": "t_incheon_zd",
+    "shirtNumber": 23,
+    "startDate": "2026-11-14",
+    "endDate": null
+  },
+  {
+    "id": "pr_pl_0295_2026-2027_incheon_zd",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0295",
+    "teamId": "t_incheon_zd",
+    "shirtNumber": 28,
+    "startDate": "2026-11-14",
+    "endDate": null
+  },
+  {
+    "id": "pr_pl_0459_2026-2027_incheon_zd",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0459",
+    "teamId": "t_incheon_zd",
+    "shirtNumber": 70,
+    "startDate": "2026-11-14",
+    "endDate": null
+  },
+  {
+    "id": "pr_pl_0088_2026-2027_cheongju",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0088",
+    "teamId": "t_cheongju",
+    "shirtNumber": 2,
+    "startDate": "2026-11-14",
+    "endDate": null
+  },
+  {
+    "id": "pr_pl_0460_2026-2027_cheongju",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0460",
+    "teamId": "t_cheongju",
+    "shirtNumber": 5,
+    "startDate": "2026-11-14",
+    "endDate": null
+  },
+  {
+    "id": "pr_pl_0033_2026-2027_cheongju",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0033",
+    "teamId": "t_cheongju",
+    "shirtNumber": 7,
+    "startDate": "2026-11-14",
+    "endDate": null
+  },
+  {
+    "id": "pr_pl_0361_2026-2027_cheongju",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0361",
+    "teamId": "t_cheongju",
+    "shirtNumber": 11,
+    "startDate": "2026-11-14",
+    "endDate": null
+  },
+  {
+    "id": "pr_pl_0019_2026-2027_cheongju",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0019",
+    "teamId": "t_cheongju",
+    "shirtNumber": 12,
+    "startDate": "2026-11-14",
+    "endDate": null
+  },
+  {
+    "id": "pr_pl_0461_2026-2027_cheongju",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0461",
+    "teamId": "t_cheongju",
+    "shirtNumber": 16,
+    "startDate": "2026-11-14",
+    "endDate": null
+  },
+  {
+    "id": "pr_pl_0462_2026-2027_cheongju",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0462",
+    "teamId": "t_cheongju",
+    "shirtNumber": 17,
+    "startDate": "2026-11-14",
+    "endDate": null
+  },
+  {
+    "id": "pr_pl_0463_2026-2027_cheongju",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0463",
+    "teamId": "t_cheongju",
+    "shirtNumber": 19,
+    "startDate": "2026-11-14",
+    "endDate": null
+  },
+  {
+    "id": "pr_pl_0464_2026-2027_cheongju",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0464",
+    "teamId": "t_cheongju",
+    "shirtNumber": 20,
+    "startDate": "2026-11-14",
+    "endDate": null
+  },
+  {
+    "id": "pr_pl_0465_2026-2027_cheongju",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0465",
+    "teamId": "t_cheongju",
+    "shirtNumber": 24,
+    "startDate": "2026-11-14",
+    "endDate": null
+  },
+  {
+    "id": "pr_pl_0027_2026-2027_cheongju",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0027",
+    "teamId": "t_cheongju",
+    "shirtNumber": 27,
+    "startDate": "2026-11-14",
+    "endDate": null
+  },
+  {
+    "id": "pr_pl_0466_2026-2027_cheongju",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0466",
+    "teamId": "t_cheongju",
+    "shirtNumber": 29,
+    "startDate": "2026-11-14",
+    "endDate": null
+  },
+  {
+    "id": "pr_pl_0467_2026-2027_cheongju",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0467",
+    "teamId": "t_cheongju",
+    "shirtNumber": 34,
+    "startDate": "2026-11-14",
+    "endDate": null
+  },
+  {
+    "id": "pr_pl_0468_2026-2027_cheongju",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0468",
+    "teamId": "t_cheongju",
+    "shirtNumber": 40,
+    "startDate": "2026-11-14",
+    "endDate": null
+  },
+  {
+    "id": "pr_pl_0469_2026-2027_cheongju",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0469",
+    "teamId": "t_cheongju",
+    "shirtNumber": 47,
+    "startDate": "2026-11-14",
+    "endDate": null
+  },
+  {
+    "id": "pr_pl_0470_2026-2027_cheongju",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0470",
+    "teamId": "t_cheongju",
+    "shirtNumber": 66,
+    "startDate": "2026-11-14",
+    "endDate": null
+  },
+  {
+    "id": "pr_pl_0471_2026-2027_cheongju",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0471",
+    "teamId": "t_cheongju",
+    "shirtNumber": 77,
+    "startDate": "2026-11-14",
+    "endDate": null
+  },
+  {
+    "id": "pr_pl_0036_2026-2027_cheongju",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0036",
+    "teamId": "t_cheongju",
+    "shirtNumber": 88,
+    "startDate": "2026-11-14",
+    "endDate": null
+  },
+  {
+    "id": "pr_pl_0472_2026-2027_cheongju",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0472",
+    "teamId": "t_cheongju",
+    "shirtNumber": 92,
+    "startDate": "2026-11-14",
+    "endDate": null
+  },
+  {
+    "id": "pr_pl_0473_2026-2027_cheongju",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0473",
+    "teamId": "t_cheongju",
+    "shirtNumber": 98,
+    "startDate": "2026-11-14",
+    "endDate": null
+  },
+  {
+    "id": "pr_pl_0160_2026-2027_gumi",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0160",
+    "teamId": "t_gumi",
+    "shirtNumber": 2,
+    "startDate": "2026-11-14",
+    "endDate": null
+  },
+  {
+    "id": "pr_pl_0474_2026-2027_gumi",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0474",
+    "teamId": "t_gumi",
+    "shirtNumber": 6,
+    "startDate": "",
+    "endDate": null
+  },
+  {
+    "id": "pr_pl_0165_2026-2027_gumi",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0165",
+    "teamId": "t_gumi",
+    "shirtNumber": 28,
+    "startDate": "2026-11-14",
+    "endDate": null
+  },
+  {
+    "id": "pr_pl_0170_2026-2027_gumi",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0170",
+    "teamId": "t_gumi",
+    "shirtNumber": 37,
+    "startDate": "2026-11-14",
+    "endDate": null
+  },
+  {
+    "id": "pr_pl_0175_2026-2027_gumi",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0175",
+    "teamId": "t_gumi",
+    "shirtNumber": 78,
+    "startDate": "2026-11-14",
+    "endDate": null
+  },
+  {
+    "id": "pr_pl_0178_2026-2027_gumi",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0178",
+    "teamId": "t_gumi",
+    "shirtNumber": 99,
+    "startDate": "2026-11-14",
+    "endDate": null
+  },
+  {
+    "id": "pr_pl_0039_2026-2027_daegu",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0039",
+    "teamId": "t_daegu",
+    "shirtNumber": 1,
+    "startDate": "",
+    "endDate": null
+  },
+  {
+    "id": "pr_pl_0050_2026-2027_daegu",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0050",
+    "teamId": "t_daegu",
+    "shirtNumber": 3,
+    "startDate": "",
+    "endDate": null
+  },
+  {
+    "id": "pr_pl_0049_2026-2027_daegu",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0049",
+    "teamId": "t_daegu",
+    "shirtNumber": 6,
+    "startDate": "",
+    "endDate": null
+  },
+  {
+    "id": "pr_pl_0475_2026-2027_daegu",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0475",
+    "teamId": "t_daegu",
+    "shirtNumber": 12,
+    "startDate": "",
+    "endDate": null
+  },
+  {
+    "id": "pr_pl_0477_2026-2027_daegu",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0477",
+    "teamId": "t_daegu",
+    "shirtNumber": 22,
+    "startDate": "",
+    "endDate": null
+  },
+  {
+    "id": "pr_pl_0055_2026-2027_daegu",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0055",
+    "teamId": "t_daegu",
+    "shirtNumber": 27,
+    "startDate": "",
+    "endDate": null
+  },
+  {
+    "id": "pr_pl_0032_2026-2027_daegu",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0032",
+    "teamId": "t_daegu",
+    "shirtNumber": 55,
+    "startDate": "",
+    "endDate": null
+  },
+  {
+    "id": "pr_pl_0478_2026-2027_daegu",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0478",
+    "teamId": "t_daegu",
+    "shirtNumber": 70,
+    "startDate": "",
+    "endDate": null
+  },
+  {
+    "id": "pr_pl_0263_2026-2027_jecheon",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0263",
+    "teamId": "t_jecheon",
+    "shirtNumber": 20,
+    "startDate": "",
+    "endDate": null
+  },
+  {
+    "id": "pr_pl_0117_2026-2027_goyang",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0117",
+    "teamId": "t_goyang",
+    "shirtNumber": 3,
+    "startDate": "",
+    "endDate": null
+  },
+  {
+    "id": "pr_pl_0479_2026-2027_goyang",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0479",
+    "teamId": "t_goyang",
+    "shirtNumber": 13,
+    "startDate": "",
+    "endDate": null
+  },
+  {
+    "id": "pr_pl_0110_2026-2027_goyang",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0110",
+    "teamId": "t_goyang",
+    "shirtNumber": 18,
+    "startDate": "",
+    "endDate": null
+  },
+  {
+    "id": "pr_pl_0480_2026-2027_goyang",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0480",
+    "teamId": "t_goyang",
+    "shirtNumber": 20,
+    "startDate": "",
+    "endDate": null
+  },
+  {
+    "id": "pr_pl_0116_2026-2027_goyang",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0116",
+    "teamId": "t_goyang",
+    "shirtNumber": 27,
+    "startDate": "",
+    "endDate": null
+  },
+  {
+    "id": "pr_pl_0481_2026-2027_goyang",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0481",
+    "teamId": "t_goyang",
+    "shirtNumber": 28,
+    "startDate": "",
+    "endDate": null
+  },
+  {
+    "id": "pr_pl_0305_2026-2027_goyang",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0305",
+    "teamId": "t_goyang",
+    "shirtNumber": 31,
+    "startDate": "",
+    "endDate": null
+  },
+  {
+    "id": "pr_pl_0120_2026-2027_goyang",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0120",
+    "teamId": "t_goyang",
+    "shirtNumber": 40,
+    "startDate": "",
+    "endDate": null
+  },
+  {
+    "id": "pr_pl_0482_2026-2027_goyang",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0482",
+    "teamId": "t_goyang",
+    "shirtNumber": 42,
+    "startDate": "",
+    "endDate": null
+  },
+  {
+    "id": "pr_pl_0118_2026-2027_goyang",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0118",
+    "teamId": "t_goyang",
+    "shirtNumber": 71,
+    "startDate": "",
+    "endDate": null
+  },
+  {
+    "id": "pr_pl_0290_2026-2027_goyang",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0290",
+    "teamId": "t_goyang",
+    "shirtNumber": 93,
+    "startDate": "",
+    "endDate": null
+  },
+  {
+    "id": "pr_pl_0483_2026-2027_goyang",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0483",
+    "teamId": "t_goyang",
+    "shirtNumber": 97,
+    "startDate": "",
+    "endDate": null
+  },
+  {
+    "id": "pr_pl_0357_2026-2027_nowon",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0357",
+    "teamId": "t_nowon",
+    "shirtNumber": 9,
+    "startDate": "",
+    "endDate": null
+  },
+  {
+    "id": "pr_pl_0086_2026-2027_nowon",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0086",
+    "teamId": "t_nowon",
+    "shirtNumber": 10,
+    "startDate": "",
+    "endDate": null
+  },
+  {
+    "id": "pr_pl_0484_2026-2027_nowon",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0484",
+    "teamId": "t_nowon",
+    "shirtNumber": 12,
+    "startDate": "",
+    "endDate": null
+  },
+  {
+    "id": "pr_pl_0348_2026-2027_nowon",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0348",
+    "teamId": "t_nowon",
+    "shirtNumber": 21,
+    "startDate": "",
+    "endDate": null
+  },
+  {
+    "id": "pr_pl_0094_2026-2027_nowon",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0094",
+    "teamId": "t_nowon",
+    "shirtNumber": 23,
+    "startDate": "",
+    "endDate": null
+  },
+  {
+    "id": "pr_pl_0354_2026-2027_nowon",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0354",
+    "teamId": "t_nowon",
+    "shirtNumber": 31,
+    "startDate": "",
+    "endDate": null
+  },
+  {
+    "id": "pr_pl_0486_2026-2027_gangwon",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0486",
+    "teamId": "t_gangwon",
+    "shirtNumber": 12,
+    "startDate": "",
+    "endDate": null
+  },
+  {
+    "id": "pr_pl_0487_2026-2027_gangwon",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0487",
+    "teamId": "t_gangwon",
+    "shirtNumber": 20,
+    "startDate": "",
+    "endDate": null
+  },
+  {
+    "id": "pr_pl_0488_2026-2027_eunpyeong",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0488",
+    "teamId": "t_eunpyeong",
+    "shirtNumber": 1,
+    "startDate": "",
+    "endDate": null
+  },
+  {
+    "id": "pr_pl_0489_2026-2027_eunpyeong",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0489",
+    "teamId": "t_eunpyeong",
+    "shirtNumber": 4,
+    "startDate": "",
+    "endDate": null
+  },
+  {
+    "id": "pr_pl_0082_2026-2027_eunpyeong",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0082",
+    "teamId": "t_eunpyeong",
+    "shirtNumber": 6,
+    "startDate": "",
+    "endDate": null
+  },
+  {
+    "id": "pr_pl_0080_2026-2027_eunpyeong",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0080",
+    "teamId": "t_eunpyeong",
+    "shirtNumber": 7,
+    "startDate": "",
+    "endDate": null
+  },
+  {
+    "id": "pr_pl_0069_2026-2027_eunpyeong",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0069",
+    "teamId": "t_eunpyeong",
+    "shirtNumber": 15,
+    "startDate": "",
+    "endDate": null
+  },
+  {
+    "id": "pr_pl_0490_2026-2027_eunpyeong",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0490",
+    "teamId": "t_eunpyeong",
+    "shirtNumber": 16,
+    "startDate": "",
+    "endDate": null
+  },
+  {
+    "id": "pr_pl_0065_2026-2027_eunpyeong",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0065",
+    "teamId": "t_eunpyeong",
+    "shirtNumber": 18,
+    "startDate": "",
+    "endDate": null
+  },
+  {
+    "id": "pr_pl_0226_2026-2027_eunpyeong",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0226",
+    "teamId": "t_eunpyeong",
+    "shirtNumber": 20,
+    "startDate": "",
+    "endDate": null
+  },
+  {
+    "id": "pr_pl_0491_2026-2027_eunpyeong",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0491",
+    "teamId": "t_eunpyeong",
+    "shirtNumber": 24,
+    "startDate": "",
+    "endDate": null
+  },
+  {
+    "id": "pr_pl_0228_2026-2027_eunpyeong",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0228",
+    "teamId": "t_eunpyeong",
+    "shirtNumber": 30,
+    "startDate": "",
+    "endDate": null
+  },
+  {
+    "id": "pr_pl_0057_2026-2027_eunpyeong",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0057",
+    "teamId": "t_eunpyeong",
+    "shirtNumber": 33,
+    "startDate": "",
+    "endDate": null
+  },
+  {
+    "id": "pr_pl_0492_2026-2027_eunpyeong",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0492",
+    "teamId": "t_eunpyeong",
+    "shirtNumber": 37,
+    "startDate": "",
+    "endDate": null
+  },
+  {
+    "id": "pr_pl_0493_2026-2027_eunpyeong",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0493",
+    "teamId": "t_eunpyeong",
+    "shirtNumber": 44,
+    "startDate": "",
+    "endDate": null
+  },
+  {
+    "id": "pr_pl_0494_2026-2027_eunpyeong",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0494",
+    "teamId": "t_eunpyeong",
+    "shirtNumber": 47,
+    "startDate": "",
+    "endDate": null
+  },
+  {
+    "id": "pr_pl_0495_2026-2027_eunpyeong",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0495",
+    "teamId": "t_eunpyeong",
+    "shirtNumber": 77,
+    "startDate": "",
+    "endDate": null
+  },
+  {
+    "id": "pr_pl_0126_2026-2027_eunpyeong",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0126",
+    "teamId": "t_eunpyeong",
+    "shirtNumber": 88,
+    "startDate": "",
+    "endDate": null
+  },
+  {
+    "id": "pr_pl_0496_2026-2027_eunpyeong",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0496",
+    "teamId": "t_eunpyeong",
+    "shirtNumber": 99,
+    "startDate": "",
+    "endDate": null
+  },
+  {
+    "id": "pr_pl_0369_2026-2027_yongin",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0369",
+    "teamId": "t_yongin",
+    "shirtNumber": 2,
+    "startDate": "",
+    "endDate": null
+  },
+  {
+    "id": "pr_pl_0497_2026-2027_yongin",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0497",
+    "teamId": "t_yongin",
+    "shirtNumber": 3,
+    "startDate": "",
+    "endDate": null
+  },
+  {
+    "id": "pr_pl_0368_2026-2027_yongin",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0368",
+    "teamId": "t_yongin",
+    "shirtNumber": 19,
+    "startDate": "",
+    "endDate": null
+  },
+  {
+    "id": "pr_pl_0112_2026-2027_hwaseong",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0112",
+    "teamId": "t_hwaseong",
+    "shirtNumber": 1,
+    "startDate": "",
+    "endDate": null
+  },
+  {
+    "id": "pr_pl_0306_2026-2027_hwaseong",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0306",
+    "teamId": "t_hwaseong",
+    "shirtNumber": 3,
+    "startDate": "",
+    "endDate": null
+  },
+  {
+    "id": "pr_pl_0498_2026-2027_hwaseong",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0498",
+    "teamId": "t_hwaseong",
+    "shirtNumber": 5,
+    "startDate": "",
+    "endDate": null
+  },
+  {
+    "id": "pr_pl_0499_2026-2027_hwaseong",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0499",
+    "teamId": "t_hwaseong",
+    "shirtNumber": 6,
+    "startDate": "",
+    "endDate": null
+  },
+  {
+    "id": "pr_pl_0061_2026-2027_hwaseong",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0061",
+    "teamId": "t_hwaseong",
+    "shirtNumber": 14,
+    "startDate": "",
+    "endDate": null
+  },
+  {
+    "id": "pr_pl_0500_2026-2027_hwaseong",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0500",
+    "teamId": "t_hwaseong",
+    "shirtNumber": 21,
+    "startDate": "",
+    "endDate": null
+  },
+  {
+    "id": "pr_pl_0227_2026-2027_hwaseong",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0227",
+    "teamId": "t_hwaseong",
+    "shirtNumber": 27,
+    "startDate": "",
+    "endDate": null
+  },
+  {
+    "id": "pr_pl_0501_2026-2027_hwaseong",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0501",
+    "teamId": "t_hwaseong",
+    "shirtNumber": 37,
+    "startDate": "",
+    "endDate": null
+  },
+  {
+    "id": "pr_pl_0232_2026-2027_hwaseong",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0232",
+    "teamId": "t_hwaseong",
+    "shirtNumber": 88,
+    "startDate": "",
+    "endDate": null
+  },
+  {
+    "id": "pr_pl_0029_2026-2027_hwaseong",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0029",
+    "teamId": "t_hwaseong",
+    "shirtNumber": 30,
+    "startDate": "",
     "endDate": null
   }
 ]

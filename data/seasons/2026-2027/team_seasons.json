@@ -5,7 +5,8 @@
     "seasonId": "2026-2027",
     "divisionId": "fk1",
     "name": "강원FS",
-    "status": "ACTIVE"
+    "status": "ACTIVE",
+    "captainPlayerId": "pl_0206"
   },
   {
     "id": "ts_2026-2027_goyang",
@@ -13,7 +14,15 @@
     "seasonId": "2026-2027",
     "divisionId": "fk1",
     "name": "고양불스풋살클럽",
-    "status": "ACTIVE"
+    "status": "ACTIVE",
+    "captainPlayerId": "pl_0115",
+    "viceCaptainPlayerIds": [
+      "pl_0109",
+      "pl_0122"
+    ],
+    "retiredNumbers": [
+      5
+    ]
   },
   {
     "id": "ts_2026-2027_nowon",
@@ -21,7 +30,11 @@
     "seasonId": "2026-2027",
     "divisionId": "fk1",
     "name": "노원제너 FS",
-    "status": "ACTIVE"
+    "status": "ACTIVE",
+    "captainPlayerId": "pl_0338",
+    "viceCaptainPlayerIds": [
+      "pl_0341"
+    ]
   },
   {
     "id": "ts_2026-2027_eunpyeong",
@@ -29,7 +42,13 @@
     "seasonId": "2026-2027",
     "divisionId": "fk1",
     "name": "서울은평덴포스",
-    "status": "ACTIVE"
+    "status": "ACTIVE",
+    "captainPlayerId": "pl_0080",
+    "viceCaptainPlayerIds": [
+      "pl_0082",
+      "pl_0074",
+      "pl_0221"
+    ]
   },
   {
     "id": "ts_2026-2027_yongin",
@@ -37,7 +56,12 @@
     "seasonId": "2026-2027",
     "divisionId": "fk1",
     "name": "용인지솔FS",
-    "status": "ACTIVE"
+    "status": "ACTIVE",
+    "captainPlayerId": "pl_0372",
+    "viceCaptainPlayerIds": [
+      "pl_0374",
+      "pl_0373"
+    ]
   },
   {
     "id": "ts_2026-2027_hwaseong",
@@ -76,8 +100,9 @@
     "teamId": "t_jecheon",
     "seasonId": "2026-2027",
     "divisionId": "fk2",
-    "name": "제천풋살클럽",
-    "status": "ACTIVE"
+    "name": "제천시민풋살구단",
+    "status": "ACTIVE",
+    "logo": null
   },
   {
     "id": "ts_2026-2027_cheongju",

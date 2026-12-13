@@ -548,7 +548,7 @@
     "youtube_url": "",
     "goals": [
       {
-        "id": "caf918ee-ccf0-42f1-8a5c-dbc307d91faa",
+        "id": "81da8f64-b277-4b96-a3a3-640243a7a1a6",
         "playerId": "pl_0446",
         "teamId": "t_gunsan",
         "half": 1,
@@ -556,7 +556,7 @@
         "isOwnGoal": false
       },
       {
-        "id": "8076517d-9849-48f8-9e08-95a1ebf36c3c",
+        "id": "af6eb254-c63c-4ff1-b383-1b854eb4d301",
         "playerId": "pl_0447",
         "teamId": "t_gunsan",
         "half": 1,
@@ -564,7 +564,7 @@
         "isOwnGoal": false
       },
       {
-        "id": "eece19cf-7601-41e2-92e7-1b14845528b4",
+        "id": "c208f28c-9392-4d47-bcea-2476f76a2c8e",
         "playerId": "pl_0448",
         "teamId": "t_gunsan",
         "half": 1,
@@ -572,11 +572,43 @@
         "isOwnGoal": false
       },
       {
-        "id": "587dcd86-b0b3-42c1-bb2b-412878c9b80f",
+        "id": "898eae25-f972-4003-8873-349be5de8c50",
         "playerId": "pl_0277",
         "teamId": "t_gunsan",
         "half": 2,
         "minute": 12,
+        "isOwnGoal": false
+      },
+      {
+        "id": "4af1bcc5-ddc2-4758-a6f5-8d4187a29639",
+        "playerId": "pl_0422",
+        "teamId": "t_incheon_zd",
+        "half": 2,
+        "minute": 7,
+        "isOwnGoal": false
+      },
+      {
+        "id": "18ee9478-9638-4035-a5fb-d9155b9067c2",
+        "playerId": "pl_0207",
+        "teamId": "t_incheon_zd",
+        "half": 1,
+        "minute": 1,
+        "isOwnGoal": false
+      },
+      {
+        "id": "74af424f-185d-4b7f-a888-14314c02ce16",
+        "playerId": "pl_0296",
+        "teamId": "t_incheon_zd",
+        "half": 1,
+        "minute": 17,
+        "isOwnGoal": false
+      },
+      {
+        "id": "4f47d51d-2cb9-4075-a4b9-091e25a6748f",
+        "playerId": "pl_0424",
+        "teamId": "t_incheon_zd",
+        "half": 1,
+        "minute": 4,
         "isOwnGoal": false
       }
     ],
@@ -698,7 +730,39 @@
     "youtube_url": "",
     "goals": [
       {
-        "id": "ce26dda0-9b3e-4fe8-8bc9-1446e3ea5fc6",
+        "id": "1ed10df3-abb3-41ea-92a1-e34752059ff1",
+        "playerId": "pl_0422",
+        "teamId": "t_incheon_zd",
+        "half": 1,
+        "minute": 10,
+        "isOwnGoal": false
+      },
+      {
+        "id": "8ee6e995-c79d-4945-89a3-73554c418d31",
+        "playerId": "pl_0423",
+        "teamId": "t_incheon_zd",
+        "half": 2,
+        "minute": 15,
+        "isOwnGoal": false
+      },
+      {
+        "id": "c3644bd1-6d14-445b-af89-c6d54d334c70",
+        "playerId": "pl_0423",
+        "teamId": "t_incheon_zd",
+        "half": 2,
+        "minute": 18,
+        "isOwnGoal": false
+      },
+      {
+        "id": "a01d46e2-e1cd-4b2a-be34-d8254c4f2404",
+        "playerId": "pl_0203",
+        "teamId": "t_incheon_zd",
+        "half": 1,
+        "minute": 5,
+        "isOwnGoal": false
+      },
+      {
+        "id": "a3c60d4a-7ee5-4af8-9954-e329b2f3fd5f",
         "playerId": "pl_0318",
         "teamId": "t_incheon",
         "half": 2,
@@ -706,7 +770,7 @@
         "isOwnGoal": false
       },
       {
-        "id": "59946e89-5d53-4116-b182-af853600aca6",
+        "id": "89d74b5c-c05f-4dbe-b120-2aaf64b6b0ae",
         "playerId": "pl_0426",
         "teamId": "t_incheon",
         "half": 1,
@@ -714,7 +778,7 @@
         "isOwnGoal": false
       },
       {
-        "id": "4f27868a-d499-4e56-82fb-0f7cbd3db666",
+        "id": "939839bd-3a41-4dc8-9197-e7301a17a735",
         "playerId": "pl_0426",
         "teamId": "t_incheon",
         "half": 1,

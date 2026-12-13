@@ -71,7 +71,7 @@
   {
     "id": "pl_0018",
     "name": "김동현",
-    "position": "ALA"
+    "position": "FIXO"
   },
   {
     "id": "pl_0019",
@@ -211,12 +211,12 @@
   {
     "id": "pl_0046",
     "name": "이상현",
-    "position": "PIVO"
+    "position": "FIXO"
   },
   {
     "id": "pl_0047",
     "name": "서지원",
-    "position": "UNKNOWN"
+    "position": "ALA"
   },
   {
     "id": "pl_0048",
@@ -351,7 +351,7 @@
   {
     "id": "pl_0074",
     "name": "윤창욱",
-    "position": "ALA"
+    "position": "FIXO"
   },
   {
     "id": "pl_0075",
@@ -441,7 +441,7 @@
   {
     "id": "pl_0092",
     "name": "이진혁",
-    "position": "FIXO"
+    "position": "PIVO"
   },
   {
     "id": "pl_0093",
@@ -820,7 +820,7 @@
   {
     "id": "pl_0171",
     "name": "이지호",
-    "position": "ALA"
+    "position": "PIVO"
   },
   {
     "id": "pl_0172",
@@ -1070,7 +1070,7 @@
   {
     "id": "pl_0221",
     "name": "김종문",
-    "position": "FIXO"
+    "position": "PIVO"
   },
   {
     "id": "pl_0222",
@@ -1245,7 +1245,7 @@
   {
     "id": "pl_0260",
     "name": "이수현",
-    "position": "PIVO"
+    "position": "ALA"
   },
   {
     "id": "pl_0261",
@@ -1285,7 +1285,7 @@
   {
     "id": "pl_0268",
     "name": "김준섭",
-    "position": "UNKNOWN"
+    "position": "ALA"
   },
   {
     "id": "pl_0269",
@@ -1748,11 +1748,6 @@
     "position": "FIXO"
   },
   {
-    "id": "pl_0364",
-    "name": "김동현",
-    "position": "ALA"
-  },
-  {
     "id": "pl_0365",
     "name": "손재영",
     "position": "ALA"
@@ -1780,7 +1775,7 @@
   {
     "id": "pl_0370",
     "name": "문희재",
-    "position": "UNKNOWN"
+    "position": "ALA"
   },
   {
     "id": "pl_0371",
@@ -1800,7 +1795,7 @@
   {
     "id": "pl_0374",
     "name": "강진수",
-    "position": "FIXO"
+    "position": "PIVO"
   },
   {
     "id": "pl_0375",
@@ -1825,7 +1820,7 @@
   {
     "id": "pl_0379",
     "name": "박재희",
-    "position": "PIVO"
+    "position": "ALA"
   },
   {
     "id": "pl_0380",
@@ -1932,23 +1927,28 @@
   },
   {
     "id": "pl_0405",
-    "name": "임승주"
+    "name": "임승주",
+    "position": "ALA"
   },
   {
     "id": "pl_0406",
-    "name": "송영우"
+    "name": "송영우",
+    "position": "PIVO"
   },
   {
     "id": "pl_0407",
-    "name": "김용진"
+    "name": "김용진",
+    "position": "PIVO"
   },
   {
     "id": "pl_0408",
-    "name": "김탁수"
+    "name": "김탁수",
+    "position": "ALA"
   },
   {
     "id": "pl_0409",
-    "name": "김동희"
+    "name": "김동희",
+    "position": "ALA"
   },
   {
     "id": "pl_0410",
@@ -1980,23 +1980,28 @@
   },
   {
     "id": "pl_0417",
-    "name": "허준호"
+    "name": "허준호",
+    "position": "ALA"
   },
   {
     "id": "pl_0418",
-    "name": "윤중현"
+    "name": "윤중현",
+    "position": "ALA"
   },
   {
     "id": "pl_0419",
-    "name": "최우빈"
+    "name": "최우빈",
+    "position": "PIVO"
   },
   {
     "id": "pl_0420",
-    "name": "최원창"
+    "name": "최원창",
+    "position": "GOLEIRO"
   },
   {
     "id": "pl_0421",
-    "name": "김재훈"
+    "name": "김재훈",
+    "position": "PIVO"
   },
   {
     "id": "pl_0422",
@@ -2076,19 +2081,18 @@
   },
   {
     "id": "pl_0441",
-    "name": "손영진"
+    "name": "손영진",
+    "position": "GOLEIRO"
   },
   {
     "id": "pl_0442",
-    "name": "정민성"
+    "name": "정민성",
+    "position": "PIVO"
   },
   {
     "id": "pl_0443",
-    "name": "이은석"
-  },
-  {
-    "id": "pl_0444",
-    "name": "안성혁"
+    "name": "이은석",
+    "position": "GOLEIRO"
   },
   {
     "id": "pl_0445",
@@ -2120,6 +2124,209 @@
   },
   {
     "id": "pl_0452",
-    "name": "허진석"
+    "name": "허진석",
+    "position": "ALA"
+  },
+  {
+    "id": "pl_0453",
+    "name": "이준희",
+    "position": "ALA"
+  },
+  {
+    "id": "pl_0454",
+    "name": "백서윤"
+  },
+  {
+    "id": "pl_0455",
+    "name": "신형민"
+  },
+  {
+    "id": "pl_0456",
+    "name": "이지원"
+  },
+  {
+    "id": "pl_0457",
+    "name": "김동혁"
+  },
+  {
+    "id": "pl_0458",
+    "name": "남우빈"
+  },
+  {
+    "id": "pl_0459",
+    "name": "유경민"
+  },
+  {
+    "id": "pl_0460",
+    "name": "김형준"
+  },
+  {
+    "id": "pl_0461",
+    "name": "이현준"
+  },
+  {
+    "id": "pl_0462",
+    "name": "김설민"
+  },
+  {
+    "id": "pl_0463",
+    "name": "박기현"
+  },
+  {
+    "id": "pl_0464",
+    "name": "이재광"
+  },
+  {
+    "id": "pl_0465",
+    "name": "권영학"
+  },
+  {
+    "id": "pl_0466",
+    "name": "위승헌"
+  },
+  {
+    "id": "pl_0467",
+    "name": "이수한"
+  },
+  {
+    "id": "pl_0468",
+    "name": "김재준"
+  },
+  {
+    "id": "pl_0469",
+    "name": "박승호"
+  },
+  {
+    "id": "pl_0470",
+    "name": "윤유승"
+  },
+  {
+    "id": "pl_0471",
+    "name": "이승민"
+  },
+  {
+    "id": "pl_0472",
+    "name": "강승호"
+  },
+  {
+    "id": "pl_0473",
+    "name": "이성은"
+  },
+  {
+    "id": "pl_0474",
+    "name": "이지호"
+  },
+  {
+    "id": "pl_0475",
+    "name": "고재현",
+    "position": "PIVO"
+  },
+  {
+    "id": "pl_0477",
+    "name": "이시훈",
+    "position": "ALA"
+  },
+  {
+    "id": "pl_0478",
+    "name": "김재현",
+    "position": "ALA"
+  },
+  {
+    "id": "pl_0479",
+    "name": "황준영"
+  },
+  {
+    "id": "pl_0480",
+    "name": "문상혁"
+  },
+  {
+    "id": "pl_0481",
+    "name": "박준규"
+  },
+  {
+    "id": "pl_0482",
+    "name": "전성진"
+  },
+  {
+    "id": "pl_0483",
+    "name": "조진혁"
+  },
+  {
+    "id": "pl_0484",
+    "name": "박수원"
+  },
+  {
+    "id": "pl_0486",
+    "name": "나르샤"
+  },
+  {
+    "id": "pl_0487",
+    "name": "최준희"
+  },
+  {
+    "id": "pl_0488",
+    "name": "임우성",
+    "position": "GOLEIRO"
+  },
+  {
+    "id": "pl_0489",
+    "name": "김영민",
+    "position": "ALA"
+  },
+  {
+    "id": "pl_0490",
+    "name": "김진수",
+    "position": "ALA"
+  },
+  {
+    "id": "pl_0491",
+    "name": "이지훈",
+    "position": "ALA"
+  },
+  {
+    "id": "pl_0492",
+    "name": "양지훈",
+    "position": "GOLEIRO"
+  },
+  {
+    "id": "pl_0493",
+    "name": "정우민",
+    "position": "FIXO"
+  },
+  {
+    "id": "pl_0494",
+    "name": "이상욱",
+    "position": "ALA"
+  },
+  {
+    "id": "pl_0495",
+    "name": "원혜연",
+    "position": "ALA"
+  },
+  {
+    "id": "pl_0496",
+    "name": "한경희",
+    "position": "PIVO"
+  },
+  {
+    "id": "pl_0497",
+    "name": "정성현",
+    "position": "PIVO"
+  },
+  {
+    "id": "pl_0498",
+    "name": "임찬욱"
+  },
+  {
+    "id": "pl_0499",
+    "name": "김태현"
+  },
+  {
+    "id": "pl_0500",
+    "name": "박지민"
+  },
+  {
+    "id": "pl_0501",
+    "name": "권상원"
   }
 ]
