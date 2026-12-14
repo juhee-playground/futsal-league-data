@@ -2491,5 +2491,14 @@
     "shirtNumber": 30,
     "startDate": "2026-11-15",
     "endDate": null
+  },
+  {
+    "id": "pr_pl_0502_2026-2027_gunsan",
+    "seasonId": "2026-2027",
+    "playerId": "pl_0502",
+    "teamId": "t_gunsan",
+    "shirtNumber": 9,
+    "startDate": "2026-12-13",
+    "endDate": null
   }
 ]
