@@ -800,12 +800,109 @@
     "place": "인천동남스포피아",
     "homeTeamId": "t_incheon_zd",
     "awayTeamId": "t_gumi",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "youtube_url": "",
-    "goals": [],
+    "goals": [
+      {
+        "id": "a9956054-6976-4c0b-9016-6d40dcfcbd8a",
+        "playerId": "pl_0422",
+        "teamId": "t_incheon_zd",
+        "half": 1,
+        "minute": 6,
+        "isOwnGoal": false
+      },
+      {
+        "id": "0479637e-8b38-4ab1-9b63-b9f1a4b03330",
+        "playerId": "pl_0422",
+        "teamId": "t_incheon_zd",
+        "half": 1,
+        "minute": 8,
+        "isOwnGoal": false
+      },
+      {
+        "id": "ca314bdd-59d2-43ec-87b3-810cd917d580",
+        "playerId": "pl_0422",
+        "teamId": "t_incheon_zd",
+        "half": 2,
+        "minute": 2,
+        "isOwnGoal": false
+      },
+      {
+        "id": "2f959eb3-44c3-49f2-920a-1ff4a47eca72",
+        "playerId": "pl_0207",
+        "teamId": "t_incheon_zd",
+        "half": 2,
+        "minute": 1,
+        "isOwnGoal": false
+      },
+      {
+        "id": "9b12484e-d9b6-48fb-bd5f-87e07c1faa33",
+        "playerId": "pl_0203",
+        "teamId": "t_incheon_zd",
+        "half": 1,
+        "minute": 10,
+        "isOwnGoal": false
+      },
+      {
+        "id": "7384b23f-f557-48f9-8fcd-d9c20386d4f5",
+        "playerId": "pl_0203",
+        "teamId": "t_incheon_zd",
+        "half": 2,
+        "minute": 14,
+        "isOwnGoal": false
+      },
+      {
+        "id": "a9f2f9b6-7ae1-499f-94fc-445bcee18d7c",
+        "playerId": "pl_0203",
+        "teamId": "t_incheon_zd",
+        "half": 2,
+        "minute": 18,
+        "isOwnGoal": false
+      },
+      {
+        "id": "6b4996dc-0e9a-47a9-aa87-d169087ac59e",
+        "playerId": "pl_0152",
+        "teamId": "t_gumi",
+        "half": 1,
+        "minute": 10,
+        "isOwnGoal": false
+      },
+      {
+        "id": "078ebcd9-ef28-4c42-b39d-0cb0841aa426",
+        "playerId": "pl_0152",
+        "teamId": "t_gumi",
+        "half": 2,
+        "minute": 15,
+        "isOwnGoal": false
+      },
+      {
+        "id": "fbdab3e1-bba3-40ad-b290-a7c05d092397",
+        "playerId": "pl_0451",
+        "teamId": "t_gumi",
+        "half": 1,
+        "minute": 6,
+        "isOwnGoal": false
+      },
+      {
+        "id": "ffe37606-8d73-4e9b-afba-224b05625c44",
+        "playerId": "pl_0153",
+        "teamId": "t_gumi",
+        "half": 1,
+        "minute": 5,
+        "isOwnGoal": false
+      },
+      {
+        "id": "72eb2f87-95c9-4cfe-bb3a-ac136aec8c45",
+        "playerId": "pl_0161",
+        "teamId": "t_gumi",
+        "half": 2,
+        "minute": 20,
+        "isOwnGoal": false
+      }
+    ],
     "score": {
-      "home": 0,
-      "away": 0
+      "home": 7,
+      "away": 5
     }
   },
   {
@@ -817,12 +914,61 @@
     "place": "군산대학교체육관",
     "homeTeamId": "t_gunsan",
     "awayTeamId": "t_cheongju",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "youtube_url": "",
-    "goals": [],
+    "goals": [
+      {
+        "id": "99d35b97-fe8c-4cf9-9c3f-77606f2a85ef",
+        "playerId": "pl_0448",
+        "teamId": "t_gunsan",
+        "half": 1,
+        "minute": 6,
+        "isOwnGoal": false
+      },
+      {
+        "id": "d5e01743-2491-4ff8-addd-4967b2f89891",
+        "playerId": "pl_0448",
+        "teamId": "t_gunsan",
+        "half": 1,
+        "minute": 17,
+        "isOwnGoal": false
+      },
+      {
+        "id": "48262981-ba5a-4257-abfc-9449364b7328",
+        "playerId": "pl_0448",
+        "teamId": "t_gunsan",
+        "half": 2,
+        "minute": 2,
+        "isOwnGoal": false
+      },
+      {
+        "id": "574e4dc3-c371-46b9-a00a-ef1b203032f9",
+        "playerId": "pl_0448",
+        "teamId": "t_gunsan",
+        "half": 2,
+        "minute": 6,
+        "isOwnGoal": false
+      },
+      {
+        "id": "e34a0db5-218a-4169-84ff-d41f419dda93",
+        "playerId": "pl_0502",
+        "teamId": "t_gunsan",
+        "half": 2,
+        "minute": 20,
+        "isOwnGoal": false
+      },
+      {
+        "id": "7523a60c-43e7-4ddd-a65d-a17525c4088d",
+        "playerId": "pl_0017",
+        "teamId": "t_cheongju",
+        "half": 2,
+        "minute": 16,
+        "isOwnGoal": false
+      }
+    ],
     "score": {
-      "home": 0,
-      "away": 0
+      "home": 5,
+      "away": 1
     }
   },
   {
