@@ -980,12 +980,45 @@
     "place": "군산대학교체육관",
     "homeTeamId": "t_gunsan",
     "awayTeamId": "t_daegu",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "youtube_url": "",
-    "goals": [],
+    "goals": [
+      {
+        "id": "7f064068-aece-4274-88f0-ccf552581b52",
+        "playerId": "pl_0171",
+        "teamId": "t_daegu",
+        "half": 1,
+        "minute": 6,
+        "isOwnGoal": false
+      },
+      {
+        "id": "658c5956-52db-4928-80b4-2d5f26bb435b",
+        "playerId": "pl_0171",
+        "teamId": "t_daegu",
+        "half": 2,
+        "minute": 18,
+        "isOwnGoal": false
+      },
+      {
+        "id": "28955111-6b91-4738-b818-46120ec7331e",
+        "playerId": "pl_0047",
+        "teamId": "t_daegu",
+        "half": 2,
+        "minute": 8,
+        "isOwnGoal": false
+      },
+      {
+        "id": "8bb3ca12-6d78-4348-a6b3-1b59220a3e1e",
+        "playerId": "pl_0093",
+        "teamId": "t_daegu",
+        "half": 2,
+        "minute": 11,
+        "isOwnGoal": false
+      }
+    ],
     "score": {
       "home": 0,
-      "away": 0
+      "away": 4
     }
   },
   {
@@ -997,12 +1030,45 @@
     "place": "구미스포츠파크",
     "homeTeamId": "t_gumi",
     "awayTeamId": "t_incheon",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "youtube_url": "",
-    "goals": [],
+    "goals": [
+      {
+        "id": "84abb318-e8fe-43e9-a23b-3cdf13f91cdf",
+        "playerId": "pl_0152",
+        "teamId": "t_gumi",
+        "half": 1,
+        "minute": 18,
+        "isOwnGoal": false
+      },
+      {
+        "id": "ac577635-f619-431a-a5f6-2794128bd062",
+        "playerId": "pl_0151",
+        "teamId": "t_gumi",
+        "half": 2,
+        "minute": 10,
+        "isOwnGoal": false
+      },
+      {
+        "id": "02ceb90d-53e6-4c20-a789-ca39e8453587",
+        "playerId": "pl_0153",
+        "teamId": "t_gumi",
+        "half": 2,
+        "minute": 18,
+        "isOwnGoal": false
+      },
+      {
+        "id": "5cb89729-4c78-4329-8230-f57b12a517ae",
+        "playerId": "pl_0427",
+        "teamId": "t_incheon",
+        "half": 1,
+        "minute": 15,
+        "isOwnGoal": false
+      }
+    ],
     "score": {
-      "home": 0,
-      "away": 0
+      "home": 3,
+      "away": 1
     }
   },
   {
