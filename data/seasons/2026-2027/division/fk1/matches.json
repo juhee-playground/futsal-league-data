@@ -1121,12 +1121,69 @@
     "place": "은평다목적체육관",
     "homeTeamId": "t_eunpyeong",
     "awayTeamId": "t_goyang",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "youtube_url": "",
-    "goals": [],
+    "goals": [
+      {
+        "id": "f3b659a0-b2c4-458e-91c4-541e497d4164",
+        "playerId": "pl_0221",
+        "teamId": "t_eunpyeong",
+        "half": 2,
+        "minute": 18,
+        "isOwnGoal": false
+      },
+      {
+        "id": "3804b1ab-b85e-40d6-b296-4e087dcc6d21",
+        "playerId": "pl_0222",
+        "teamId": "t_eunpyeong",
+        "half": 2,
+        "minute": 6,
+        "isOwnGoal": false
+      },
+      {
+        "id": "fd6f2a50-5d37-4215-a5ee-5258a5958ee7",
+        "playerId": "pl_0081",
+        "teamId": "t_eunpyeong",
+        "half": 1,
+        "minute": 16,
+        "isOwnGoal": false
+      },
+      {
+        "id": "2b8f274a-af5f-4a34-9341-4d740931503c",
+        "playerId": "pl_0109",
+        "teamId": "t_goyang",
+        "half": 2,
+        "minute": 4,
+        "isOwnGoal": false
+      },
+      {
+        "id": "5dd15b50-985f-4329-ae56-da4742844a5c",
+        "playerId": "pl_0105",
+        "teamId": "t_goyang",
+        "half": 1,
+        "minute": 19,
+        "isOwnGoal": false
+      },
+      {
+        "id": "96f79670-6976-45b7-9943-a8411f98791c",
+        "playerId": "pl_0106",
+        "teamId": "t_goyang",
+        "half": 1,
+        "minute": 11,
+        "isOwnGoal": false
+      },
+      {
+        "id": "25cb816e-1823-4b5f-8870-e52096f328c0",
+        "playerId": "pl_0307",
+        "teamId": "t_goyang",
+        "half": 2,
+        "minute": 10,
+        "isOwnGoal": false
+      }
+    ],
     "score": {
-      "home": 0,
-      "away": 0
+      "home": 3,
+      "away": 4
     }
   },
   {
